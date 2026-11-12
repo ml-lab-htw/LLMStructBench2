@@ -1,0 +1,20 @@
+# Dependencies for the dataset-quality evaluation only (kept out of the root
+# requirements.txt because they are heavy and optional). Install with:
+#   .venv/bin/pip install -r dataset-eval/requirements.txt
+#
+# Core plotting and data handling (already present in the project env):
+numpy
+pandas
+matplotlib
+seaborn
+ipywidgets
+jupyter
+python-dotenv         # reads RUN_NAME, the dataset to report on, from the project .env
+
+# Diversity and realism metrics:
+scikit-learn          # TF-IDF kernel for Vendi, pairwise metrics
+sacrebleu             # Self-BLEU
+sentence-transformers # embedder for Vendi and the realism encoders (pulls torch and transformers)
+mauve-text            # MAUVE distribution-level realism
+umap-learn            # UMAP map of the realism feature space
+datasets              # auto-download of the Enron reference corpus from the Hugging Face Hub

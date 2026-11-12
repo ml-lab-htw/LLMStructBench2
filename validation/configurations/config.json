@@ -1,0 +1,104 @@
+{
+  "borrowed_item_reminder": {
+    "name" : ["recipientName"],
+    "mail": [
+      "recipientEmail"
+    ],
+    "date": [
+      "borrowedDate",
+      "expectedReturnDate",
+      "newReturnDate",
+      "feeDueDate"
+    ],
+    "boolean": [
+      "isOverdue",
+      "pendingLateFees"
+    ],
+    "price": [
+      "feeAmount"
+    ],
+    "count": [
+      "quantity"
+    ]
+  },
+  "employee_sickleave_request": {
+    "name" : ["employeeName", "recipientName"],
+    "mail" : ["employeeEmail", "recipientEmail"],
+    "date" : ["firstSickDay", "lastSickDay"],
+    "time" : ["partialAbsenceStartTime", "partialAbsenceEndTime"],
+    "boolean": ["doctorNoteProvided", "workFromHome", "partialAbsenceDay"]
+  },
+  "employee_summit_requests": {
+    "name" : ["senderName"],
+    "mail" : ["senderEmail"],
+    "date" : ["summit_start_date", "summit_end_date"],
+    "boolean": ["virtual_attendance", "needs_travel"],
+    "count": ["participants_count"]
+  },
+  "invoice_payment_request": {
+    "name" : ["vendorName", "recipientName"],
+    "mail" : ["vendorEmail", "recipientEmail"],
+    "date" : ["invoiceDate", "dueDate", "lateFeeDueDate"],
+    "count" : ["quantity"],
+    "number" : ["vatRate"],
+    "currency" : ["currency"],
+    "iban" : ["iban"],
+    "price" : ["unitPrice", "lineTotal", "netAmount", "vatAmount", "grossAmount", "amountOutstanding", "lateFeeAmount"],
+    "enum" : [
+        {"paymentMethod": ["bank_transfer", "payment_portal", "both"]},
+        {"vatTreatment": ["standard", "zero_rated", "not_applicable"]},
+        {"paymentStatus": ["unpaid", "partially_paid", "paid"]}
+    ],
+    "boolean": ["isOverdue", "lateFeeApplies"]
+  },
+  "meeting_reschedule": {
+    "name" : ["senderName", "recipientName", "attendees"],
+    "mail" : ["senderEmail", "recipientEmail"],
+    "date" : ["date"],
+    "time" : ["time"],
+    "enum" : [
+      { "newDateStatus": ["none", "proposed", "confirmed"] },
+      { "recipientAction": ["none", "confirm_by_reply", "rsvp_on_invite"] }
+    ],
+    "boolean" : ["isCancelled", "linkChanged", "isVirtual"]
+  },
+  "permissions_change": {
+    "name" : ["senderName", "recipientName", "targetName", "requesterName"],
+    "mail": ["senderEmail", "recipientEmail", "requesterEmail", "targetEmail"],
+    "date" : ["startDate", "endDate"],
+    "enum" : [
+      { "emailType" : ["request", "decision"] },
+      { "durationType" : ["temporary", "permanent"] },
+      { "decisionStatus" : ["granted", "denied"] },
+      { "reasonCode": [
+              "project_need",
+              "role_change",
+              "onboarding",
+              "offboarding",
+              "coverage_support",
+              "audit_requirement",
+              "incident_response",
+              "temporary_assignment"
+        ]
+      }
+    ]
+  },
+  "shift_swap": {
+    "name" : ["employeeName", "recipientName", "coverPersonName"],
+    "mail" : ["employeeEmail", "recipientEmail", "coverPersonEmail"],
+    "date" : ["shiftDate"],
+    "time" : ["shiftStartTime", "shiftEndTime"],
+    "boolean" : ["coverFound"]
+  },
+  "visitor_access_notification": {
+    "name" : ["name", "visitor"],
+    "mail" : ["email"],
+    "date" : ["date"],
+    "enum" : [
+      { "type": ["passport", "id_card", "drivers_license"] },
+      { "mode": ["escorted", "unescorted"] }
+    ],
+    "time" : ["start", "end"],
+    "boolean" : ["required"]
+  }
+}

@@ -1,0 +1,1159 @@
+{
+  "scenario": "employee_sickleave_request",
+  "run_name": "D5",
+  "total_cases": 70,
+  "cases": [
+    {
+      "emailText": "To: hr@northforgeanalytics.com\nFrom: Aisha Khan <aisha.khan@northforgeanalytics.com>\nSubject: Sick leave notice 05/07 - 07/07\n\nHi HR team,\n\nJust letting you know I’m unwell and won’t be able to work starting 05.07.2026. At the moment I expect to be out through 07.07.2026 and, no, I won’t be working during those days.\n\nI know this is a bit last minute, sorry about that. I woke up feeling pretty rough and it’s one of those situations where it’s better if I step away completely rather than try to push through and do a half-job. I’ve already sent a quick note to the people waiting on me so nothing should be hanging without at least some context, but if HR needs anything specific from me for the leave record just send it over and I’ll reply when I’m feeling a bit more human.\n\nAt this point I’m expecting to be back after the 7th, assuming things improve as expected. If that changes I’ll follow up. Since this is only for a few days I’m hoping it stays straightforward.\n\nSorry again for the short notice, not ideal timing.\n\nThanks,\nAisha Khan",
+      "groundTruth": {
+        "employeeName": "Aisha Khan",
+        "employeeEmail": "aisha.khan@northforgeanalytics.com",
+        "recipientName": null,
+        "recipientEmail": "hr@northforgeanalytics.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: emily.carter@lumenharbor.io\nFrom: Hiro Tanaka <hiro.tanaka@lumenharbor.io>\nSubject: Re: sick today, working remote\n\nHi Emily,\n\nI’m feeling under the weather today, 05.07.2026, so I’m not going to come into the office. I should still be able to work remotely for now, just from home and probably a little slower than usual on calls / replies. If anything urgent comes up, email or Slack is best.\n\nI don’t have a clear end date yet, so please treat this as starting today and I’ll keep you posted depending on how I’m doing tomorrow. I’m hoping it’s just a short thing, but I’d rather flag it early than disappear and create confusion.\n\nI’ll focus on the priority items and stay reachable during the day, though maybe not super chatty. If my condition gets worse and I need to fully log off, I’ll send a follow-up note as soon as I can. For now the main point is: not onsite, but available remotely.\n\nSorry for the inconvenience. どうぞよろしくお願いします,\n\nHiro Tanaka",
+      "groundTruth": {
+        "employeeName": "Hiro Tanaka",
+        "employeeEmail": "hiro.tanaka@lumenharbor.io",
+        "recipientName": "Emily Carter",
+        "recipientEmail": "emily.carter@lumenharbor.io",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@cedarquillmedia.com\nFrom: Sofia Petrov <sofia.petrov@cedarquillmedia.com>\nSubject: Out sick this morning - 05.07\n\nHello People Ops,\n\nQuick note because I’m not feeling well today, 05.07.2026. This is only for part of the day: I need to be off sick from 08:30 until 12:30. I’m expecting to be back and available again after that, so this shouldn’t be logged as a full-day absence.\n\nApologies if this reads a little scrambled, I’m sending it before I go lie down for a bit. I woke up with a pretty bad headache and nausea and there’s no point pretending I can be functional for the first half of the day. The expectation, though, is that I’ll return around lunchtime and continue normally in the afternoon once I’ve had some rest.\n\nIf you need me to record it somewhere else too, let me know and I’ll do it when I’m back online later today.\n\nThanks,\nSofia Petrov",
+      "groundTruth": {
+        "employeeName": "Sofia Petrov",
+        "employeeEmail": "sofia.petrov@cedarquillmedia.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@cedarquillmedia.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": true,
+        "partialAbsenceStartTime": "08:30",
+        "partialAbsenceEndTime": "12:30"
+      }
+    },
+    {
+      "emailText": "To: laura.bennett@auroragrid.com\nFrom: Kwame Mensah <kwame.mensah@auroragrid.com>\nSubject: Medical leave 5th of July through 10th of July\n\nLaura,\n\nNeed to let you know I’ve been signed off sick and won’t be able to work from 05.07.2026 through 10.07.2026. I will be fully absent during this period and won’t be working remotely.\n\nI’ve attached the doctor’s note already so there shouldn’t be anything missing on that side. If there is some admin form HR wants done in addition, pls point me to it and I’ll sort it when I can, but the medical certificate itself has been provided.\n\nI realize this is a full workweek and not great timing. I held off for a minute this morning hoping I’d improve enough to manage, but that’s clearly not happening and the doctor advised rest, so I’m following that. Better to be straight about it now than do the fake “maybe I can still join” thing and then vanish halfway through.\n\nAt the moment the expected last day is 10.07.2026. If recovery is quicker or slower than that, I’ll update you, but for now please plan on me being out until then. Sorry for the disruption.\n\nThanks,\nKwame Mensah",
+      "groundTruth": {
+        "employeeName": "Kwame Mensah",
+        "employeeEmail": "kwame.mensah@auroragrid.com",
+        "recipientName": "Laura Bennett",
+        "recipientEmail": "laura.bennett@auroragrid.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "10.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@silverpinehealth.com\nFrom: Lucia Romano <lucia.romano@silverpinehealth.com>\nSubject: Sick leave / remote work for 05.07.2026-08.07.2026\n\nHello Management,\n\nI wanted to inform you that I’m currently unwell as of 05.07.2026. For the period from 05.07.2026 to 08.07.2026, I will not be coming into the office, but I do expect to work remotely during these days.\n\nJust to be clear because wording around this stuff can get weird: I’m not requesting a normal office presence and I’m also not fully unavailable. I’m sick, but still in a position to continue working from home, so that is the plan for now. I may be moving a bit slower than usual and I’ll try to avoid unnecessary meetings where a written update would do, but I should remain reachable online and able to keep things moving.\n\nAt this stage I expect 08.07.2026 to be the last day of this period. If I recover sooner, great, and if not I’ll send an update. Since it runs longer than just a day or two, if any formal documentation is needed later please let me know and I can arrange it, though I don’t have anything to send right now.\n\nSorry for the awkward timing, and thanks for understanding.\n\nBest,\nLucia Romano",
+      "groundTruth": {
+        "employeeName": "Lucia Romano",
+        "employeeEmail": "lucia.romano@silverpinehealth.com",
+        "recipientName": null,
+        "recipientEmail": "management@silverpinehealth.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@skylattice.com\nFrom: Jonas Fischer <jonas.fischer@skylattice.com>\nSubject: Sick leave / working from home 05.07 - 11.07\n\nHello management team,\n\nJust sending this over so it’s on record: I’ve been unwell since 05.07.2026 and I expect this to run through 11.07.2026.\n\nI’m not fit to come into the office, but I should still be able to work remotely during that period. So I’ll stay home and log in from there, keep an eye on email/Slack, and handle what I can without dragging anything down too much. If something urgent comes up that really needs me, please mail me directly and I’ll try to respond as fast as possible, though maybe a bit slower than usual depending how the day goes.\n\nAt the moment I don’t have a doctor’s note attached. If one ends up being needed for the full period, I can send it afterward once I’ve sorted that out. I didn’t want to wait before notifying you.\n\nI’ve already moved a couple of things around on my side and will continue to do that from home where possible. If there’s anything formal I need to complete for the absence, just point me to it. Sorry for the slightly messy note, not running at 100% today.\n\nThanks,\nJonas Fischer",
+      "groundTruth": {
+        "employeeName": "Jonas Fischer",
+        "employeeEmail": "jonas.fischer@skylattice.com",
+        "recipientName": null,
+        "recipientEmail": "management@skylattice.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "11.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: ryan.kelly@deepmarble.com\nFrom: Salma Bouraoui <salma.bouraoui@deepmarble.com>\nSubject: Out sick starting 5 July\n\nHi Ryan,\n\nI wanted to let you know that I’m sick and won’t be able to work starting today, 05.07.2026. Right now I can’t really say yet when I’ll be back, so for the moment please treat this as sick leave until further notice. I’ll send an update as soon as I have a clearer picture.\n\nI won’t be working from home while I’m out. I’ve attached the doctor’s note already so you have it for the file and there shouldn’t be any hold-up on the admin side.\n\nSorry for the short notice. I know timing isn’t ideal and I had meant to finish a few things this morning, but that’s not happening. If anyone needs context on the items I was handling, they can look at my latest notes and messages, which should mostly be up to date, more or less. If needed I can answer one quick clarification later, but I’m planning to rest and stay offline otherwise.\n\nThanks,\nSalma\n\nSalma Bouraoui",
+      "groundTruth": {
+        "employeeName": "Salma Bouraoui",
+        "employeeEmail": "salma.bouraoui@deepmarble.com",
+        "recipientName": "Ryan Kelly",
+        "recipientEmail": "ryan.kelly@deepmarble.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@bloomforgehealth.com\nFrom: Andrei Ionescu <andrei.ionescu@bloomforgehealth.com>\nSubject: Sick leave notice 05/07 to 07/07\n\nHi HR team,\n\nPlease note that I’m on sick leave from 05/07/2026 through 07/07/2026.\n\nI’m not available to work during these three days, so I won’t be online or coming in. At this point I expect to return after 07/07 if recovery goes normally, but if anything changes I’ll send another email right away. I just wanted to make sure the absence is recorded properly before the day gets away from me.\n\nThere isn’t a medical certificate attached with this note. Since this is currently only through 07/07, I’m simply informing you of the dates now. If you need anything else from me for payroll or attendance records, please let me know once I’m back, or send me the form and I’ll deal with it then.\n\nApologies, this is a bit bare-bones and maybe not the prettiest message, I’m writing it quickly while feeling pretty rough. Thank you for understanding.\n\nBest,\nAndrei Ionescu",
+      "groundTruth": {
+        "employeeName": "Andrei Ionescu",
+        "employeeEmail": "andrei.ionescu@bloomforgehealth.com",
+        "recipientName": null,
+        "recipientEmail": "hr@bloomforgehealth.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: julia.simmons@seabrightventures.com\nFrom: Chinelo Eze <chinelo.eze@seabrightventures.com>\nSubject: Sick leave 05.07.2026 - 08.07.2026\n\nHi Julia,\n\nQuick heads-up, though maybe not so quick because I’d rather include everything in one go: I’ve been signed off sick from 05.07.2026 until 08.07.2026, so I won’t be in and I won’t be working during those days.\n\nI’ve already provided the doctor’s note, so that part should be covered. If you need me to resend it or upload it somewhere else, tell me later and I can do that once I’m back on my feet. For now I’m trying to keep screen time to a minimum because I’m not doing great, honestly.\n\nI know there are a few moving pieces this week and I hate dropping out in the middle of them. I’ve left my recent files and comments in decent shape, I think, and anyone picking something up should at least have the latest versions. Sorry if one or two loose ends remain — I was fine-ish and then very much not fine.\n\nAssuming things improve as expected, I should be back after 08.07.2026. If my recovery takes longer, I’ll let you know before then so there are no surprises.\n\nThanks for understanding,\nChinelo Eze",
+      "groundTruth": {
+        "employeeName": "Chinelo Eze",
+        "employeeEmail": "chinelo.eze@seabrightventures.com",
+        "recipientName": "Julia Simmons",
+        "recipientEmail": "julia.simmons@seabrightventures.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@forgehollow.com\nFrom: Takumi Watanabe <takumi.watanabe@forgehollow.com>\nSubject: Sick, working remotely on 5th and 6th July\n\nHello People Ops,\n\nI’m writing to report that I’m unwell on 05.07.2026 and 06.07.2026. I do expect to work remotely during those two days rather than come into the office, so I’m not fully out, just not fit for being onsite.\n\nTo be clear, I’ll remain at home and handle my work from there across the full period. I should still be reachable by email and chat, and I’ll do my best to keep up with anything important, although maybe at a slower pace than usual if symptoms get worse at any point. If something needs a physical presence in the office, I obviously won’t be able to help with that until I’m back.\n\nBecause this is only expected to cover 05.07 and 06.07, I’m simply notifying you now and not sending any medical note with this message. If the illness stretches beyond that, I’ll update you and sort out any paperwork needed then.\n\nSorry, bit of a scrambled message and maybe repetitive, my head is foggy. Thanks for logging it.\n\nBest regards,\nTakumi Watanabe",
+      "groundTruth": {
+        "employeeName": "Takumi Watanabe",
+        "employeeEmail": "takumi.watanabe@forgehollow.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@forgehollow.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: david.powell@sunmeadowretail.com\nFrom: helena.sousa@sunmeadowretail.com\nSubject: Sick leave 05/07 - 10/07\n\nHi David,\n\nJust writing to let you know I’m off sick starting 05/07/2026 and, based on what the doctor told me this morning, I’m expected to be away until 10/07/2026 inclusive. I’m not in a state to work and I won’t be logging in from home either, so please treat me as fully absent during that period.\n\nI’ve attached the medical certificate already so you should have everything needed on your side. If there’s some internal form I still need to do once I’m back, please let me know later and I’ll sort it then. I had hoped it would just be a day or two, but it’s turned into one of those annoying things where the advice was basically: rest, no laptop, no trying to push through.\n\nSorry for the short notice and for any disruption with this week’s work. I know the timing isn’t ideal. I’ve sent a quick note to the team as well so they know I’ll be out through the 10th. If anything urgent comes up, best to reassign it rather than wait on me, because I really don’t expect to be available.\n\nThanks for understanding.\n\nHelena\n\nHelena Sousa\nsunmeadow retail",
+      "groundTruth": {
+        "employeeName": "Helena Sousa",
+        "employeeEmail": "helena.sousa@sunmeadowretail.com",
+        "recipientName": "David Powell",
+        "recipientEmail": "david.powell@sunmeadowretail.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "10.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@trailspire.com\nFrom: yusuf.demir@trailspire.com\nSubject: Out sick from 5th of July to 7th of July\n\nHello HR team,\n\nI need to report that I’m unwell and won’t be able to work from 5th of July through 7th of July. At the moment I expect to return after that, assuming things settle down normally. I’m not available during these days and won’t be working remotely.\n\nThere isn’t much more to add really, just wanted to make sure this is properly recorded. I started feeling rough over the weekend and it got worse overnight, so I’m taking the time off to recover instead of trying to drag myself through it and doing a bad job. If you need any routine follow-up once I’m back, I can deal with it then.\n\nI’ve also informed my team separately so they know I’ll be out until 07/07. Since it’s only a short absence I’m hoping that’s all straightforward. If there’s anything specific you need me to send afterward, just drop me a note.\n\nThanks,\n\nYusuf Demir\nTrailspire",
+      "groundTruth": {
+        "employeeName": "Yusuf Demir",
+        "employeeEmail": "yusuf.demir@trailspire.com",
+        "recipientName": null,
+        "recipientEmail": "hr@trailspire.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: abigail.cox@larkstoneit.com\nFrom: mina.rahman@larkstoneit.com\nSubject: Re: working remotely while sick, 05.07-12.07\n\nHi Abigail,\n\nBit of a weird one, but I wanted to let you know properly that I’m unwell from 05.07.2026 and currently expect this to run through 12.07.2026. I don’t feel fit to come into the office, however I should still be able to work remotely during that period, provided I keep things lighter than usual and avoid commuting / being around everyone while I’m like this.\n\nSo just to be clear: I’ll be at home for the whole stretch from the 5th to the 12th, and I will remain available online, on email and chat, and for the essentials that need me. I may be slower than normal and I’ll probably keep camera-off where possible, but I am planning to continue working from home rather than disappear entirely. If anything changes and I need to stop altogether, I’ll let you know right away.\n\nSince the period is more than just a couple of days, I can provide a doctor’s note if needed once I’ve got the follow-up sorted. I don’t have one attached right now. I know this is slightly messy and not ideal timing, sorry. I mainly wanted to avoid confusion in case people wonder why I’m not onsite all week.\n\nIf it helps, I can also send a short update to the rest of the team so they know I’m remote until 12/07 and not expected in the building.\n\nThanks for understanding,\n\nMina\n\nMina Rahman\nLarkstone IT",
+      "groundTruth": {
+        "employeeName": "Mina Rahman",
+        "employeeEmail": "mina.rahman@larkstoneit.com",
+        "recipientName": "Abigail Cox",
+        "recipientEmail": "abigail.cox@larkstoneit.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "12.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@cedarbrookworks.com\nFrom: dario.rossi@cedarbrookworks.com\nSubject: Sick leave notice - 05 Nov style actually 05.07 to 08.07\n\nHi Management team,\n\nSending this quickly to confirm I’m off sick starting 05.07.2026 and expect to remain absent until 08.07.2026 inclusive. I won’t be coming in and I won’t be available to work during that time.\n\nApologies if this note is a little blunt, I’m not feeling great and didn’t want to leave it unreported. I was hoping to wait and see whether I’d improve by the afternoon, but no such luck, so better to mark the absence properly now instead of creating confusion later. At this point I’m expecting to be back once the 8th has passed, but if recovery takes longer than expected I’ll send another update.\n\nI’ve let the immediate team know separately so any urgent items can be picked up without sitting in my inbox. Because this is more than a couple of days, if you need a medical certificate afterward I can provide it once I’ve been able to arrange it. I don’t have anything attached right now.\n\nThanks for noting it and sorry again for the inconvenience.\n\nRegards,\nDario\n\nDario Rossi\ncedarbrook works",
+      "groundTruth": {
+        "employeeName": "Dario Rossi",
+        "employeeEmail": "dario.rossi@cedarbrookworks.com",
+        "recipientName": null,
+        "recipientEmail": "management@cedarbrookworks.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: connor.bailey@silverarcdesign.com\nFrom: farah.mahmoud@silverarcdesign.com\nSubject: Sick today - will keep you posted\n\nHi Connor,\n\nI’m emailing to let you know I’m sick starting today, 05/07/2026, and I need to take sick leave from now. I can’t give you a firm return date yet, sorry, so for the moment please consider this open-ended until I know more. I’m not well enough to work and won’t be online.\n\nI wanted to send something before the day ran away from me, even though I don’t have much useful detail yet. Right now it’s a bit uncertain how quickly I’ll recover, and I’d rather not promise a date and then have to immediately revise it. I’ll update you as soon as I have a clearer picture from rest / if I need to see a doctor. If it does stretch on, I can send over a note later.\n\nSorry for the hassle and the vagueness. I know “I’ll keep you posted” is not the world’s most helpful line, but that honestly is where I’m at this morning. Please go ahead and treat anything due from me as needing to be reassigned or delayed for now, because I don’t want anyone waiting around for replies that probably won’t come.\n\nThanks for understanding,\n\nFarah\n\nFarah Mahmoud\nSilver Arc Design",
+      "groundTruth": {
+        "employeeName": "Farah Mahmoud",
+        "employeeEmail": "farah.mahmoud@silverarcdesign.com",
+        "recipientName": "Connor Bailey",
+        "recipientEmail": "connor.bailey@silverarcdesign.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@harborquill.com\nFrom: Mateusz Zielinski <mateusz.zielinski@harborquill.com>\nSubject: Sick leave + working from home 5/07 to 9/07\n\nHi People Ops,\n\nJust letting you know I’m unwell and won’t be coming into the office starting 05.07.2026. At the moment I expect this to run through 09.07.2026.\n\nI should still be able to work remotely during those days, so I’ll stay online from home and keep up with the urgent items as best I can, just not at my normal speed. If anything really time-sensitive comes up, email is probably best because I may step away now and then.\n\nI’ve already got the medical note and I’m attaching / sending it over with this message so you have it on file. If there’s some other internal form I need to fill in too, please point me to it and I’ll sort it.\n\nSorry for the short notice. Was hoping it would pass quickly but no such luck. I’ll send an update if anything changes before Friday, otherwise please assume I’m out of the office physically but reachable remotely until the 9th.\n\nThanks,\nMateusz Zielinski",
+      "groundTruth": {
+        "employeeName": "Mateusz Zielinski",
+        "employeeEmail": "mateusz.zielinski@harborquill.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@harborquill.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "09.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: lauren.jenkins@granitefieldlabs.com\nFrom: Keiko Mori <keiko.mori@granitefieldlabs.com>\nSubject: Out sick 5th-6th July\n\nHi Lauren,\n\nI woke up feeling pretty rough and need to take sick leave today, 05.07.2026, and likely tomorrow as well, so I’m expecting to be out through 06.07.2026.\n\nI won’t be working during that time and won’t be able to come in. I’ve already messaged the team separately so they know I’m offline and not to wait on me for replies. If something needs to move urgently, please feel free to reassign it for the next two days.\n\nSorry, this is a bit abrupt. I was trying to see if I could push through but honestly no chance, and probably better not to spread whatever this is around the office either. I should be back after that if all goes normally. I’ll send a quick note if recovery takes longer than expected.\n\nThanks,\nKeiko\nKeiko Mori",
+      "groundTruth": {
+        "employeeName": "Keiko Mori",
+        "employeeEmail": "keiko.mori@granitefieldlabs.com",
+        "recipientName": "Lauren Jenkins",
+        "recipientEmail": "lauren.jenkins@granitefieldlabs.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@blueemberfinance.com\nFrom: Omar Khalil <omar.khalil@blueemberfinance.com>\nSubject: Sick leave notification - 05.07 to 07.07\n\nHello HR team,\n\nPlease note that I’m sick and will need to be absent from work starting 05.07.2026. I currently expect to be away until 07.07.2026 and, assuming I recover as expected, I should return after that.\n\nI won’t be available for work during this period. I’ve informed my manager separately so day-to-day coverage can be handled there, but I wanted to make sure HR also has the dates recorded correctly. At the moment I’m hoping it stays limited to these three days.\n\nThere isn’t much more to add beyond that, other than apologies for the short notice. Not ideal timing, obviously. If you need me to complete any absence paperwork once I’m back, please let me know and I’ll take care of it then. If my condition changes and I need longer than currently expected, I’ll send an update as soon as I can.\n\nRegards,\nOmar Khalil",
+      "groundTruth": {
+        "employeeName": "Omar Khalil",
+        "employeeEmail": "omar.khalil@blueemberfinance.com",
+        "recipientName": null,
+        "recipientEmail": "hr@blueemberfinance.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: scott.phillips@pinecrestmobility.com\nFrom: Valentina Marino <valentina.marino@pinecrestmobility.com>\nSubject: Re: sick leave / remote work next week\n\nHi Scott,\n\nI wanted to let you know properly that I’ve been advised to take sick leave starting 05.07.2026, with the current expectation that this runs through 13.07.2026. It’s a bit longer than I hoped, unfortunately.\n\nThat said, I do expect to be able to work remotely during this period. I won’t come into the office, but I should remain available from home for calls, email, reviews, and the main items that can be handled without being onsite. I may need a little more flexibility around response time depending on how I’m feeling on a given day, but overall I’m planning to stay engaged and keep things moving where possible.\n\nI already have the doctor’s note and can confirm it’s been provided. If you need it resent directly as well, just say and I’ll forward it.\n\nFor planning purposes, please assume I’m out of office physically from 5 July until 13 July inclusive, while continuing remotely through that period. I’m also making sure the immediate priorities are covered and nothing gets stuck waiting on me. Sorry this lands in the middle of everything; really not my favorite timing. If my recovery is quicker, great, I’ll update you sooner. If anything changes the other way, I’ll let you know right away.\n\nThanks for understanding,\nValentina Marino",
+      "groundTruth": {
+        "employeeName": "Valentina Marino",
+        "employeeEmail": "valentina.marino@pinecrestmobility.com",
+        "recipientName": "Scott Phillips",
+        "recipientEmail": "scott.phillips@pinecrestmobility.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "13.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@brightharborfoods.com\nFrom: Ibrahim Suleiman <ibrahim.suleiman@brightharborfoods.com>\nSubject: Sick leave notice 05.07.2026 to 08.07.2026\n\nHello,\n\nI’m writing to let management know that I’m unwell and will be off sick starting 05.07.2026. At this stage I expect to remain absent up to and including 08.07.2026, then return once I’m fit again.\n\nI won’t be able to work remotely or attend on site during these days. I know this is more than just a day or two, so if needed I can provide medical documentation afterward; I don’t have that submitted yet, but if the company requires it for the full period I’ll arrange it and send it over when I’m able. Right now I mostly need to rest and recover.\n\nApologies for the inconvenience and the short notice. I’ve tried to give the best estimate I can for the dates. If I improve faster than expected, I’ll let you know. If I need additional time beyond 08.07.2026, I’ll also send an update as soon as possible so the absence record can be adjusted.\n\nThanks,\nIbrahim Suleiman",
+      "groundTruth": {
+        "employeeName": "Ibrahim Suleiman",
+        "employeeEmail": "ibrahim.suleiman@brightharborfoods.com",
+        "recipientName": null,
+        "recipientEmail": "management@brightharborfoods.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: molly.edwards@oakshorecapital.com\nFrom: anastasia.georgiou@oakshorecapital.com\nSubject: not feeling well this afternoon\n\nHi Molly,\n\nJust flagging that I’m not well today, 05/07/2026, and I need to log off sick for the second half of the day — from 13:00 until 17:00.\n\nI was hoping it would pass after lunch but it’s gotten worse a bit, so I’m going to step away and rest instead of trying to push through. I don’t expect this to run beyond today and I’m not planning to stay online this afternoon.\n\nI’ve already wrapped the urgent bits I could this morning and anything non-urgent will have to wait until tomorrow. If something comes up that absolutely can’t sit until then, please feel free to reassign it as needed. Sorry for the short notice, a little annoying timing-wise.\n\nI’ll check back in tomorrow morning and let you know if I’m okay to resume as normal.\n\nThanks,\nAnastasia\nAnastasia Georgiou",
+      "groundTruth": {
+        "employeeName": "Anastasia Georgiou",
+        "employeeEmail": "anastasia.georgiou@oakshorecapital.com",
+        "recipientName": "Molly Edwards",
+        "recipientEmail": "molly.edwards@oakshorecapital.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": true,
+        "partialAbsenceStartTime": "13:00",
+        "partialAbsenceEndTime": "17:00"
+      }
+    },
+    {
+      "emailText": "To: hr@cobaltgrove.com\nFrom: thiago.lima@cobaltgrove.com\nSubject: Sick leave 05.07 - 10.07\n\nHello HR team,\n\nI’m writing to let you know that I am unwell and will be on sick leave starting 05.07.2026. At the moment, the expected end date is 10.07.2026, so I anticipate being absent through Friday.\n\nI’ve seen a doctor already and the medical certificate has been provided. If anything additional is needed from my side for payroll or recordkeeping, please let me know and I’ll sort it once I’m feeling a bit more human again. Right now I’ve been advised to rest properly, so I won’t be working during this period and I won’t be available online except maybe briefly for any essential administrative reply.\n\nI have informed the relevant people on my side about the immediate work items so nothing urgent should be left hanging, though I may be slow in responding while I recover. Sorry, this is a bit blunt but my head is pounding and I’d rather send the details cleanly now than forget something later.\n\nPlease record my absence from 05 July to 10 July inclusive.\n\nBest,\nThiago\n\nThiago Lima",
+      "groundTruth": {
+        "employeeName": "Thiago Lima",
+        "employeeEmail": "thiago.lima@cobaltgrove.com",
+        "recipientName": null,
+        "recipientEmail": "hr@cobaltgrove.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "10.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: aaron.foster@meadowpeakventures.com\nFrom: nadine.chukwu@meadowpeakventures.com\nSubject: Re: working remotely while sick\n\nHi Aaron,\n\nQuick heads-up that I’m ill as of 5th of July and won’t be coming into the office for now. I did get checked and the doctor’s note has already been submitted.\n\nI should still be able to work remotely during this period, so I’m not going fully offline, but I do need to avoid commuting and keep things lighter than usual while I recover. Since I don’t yet know exactly how long this will last, I can’t give you a firm return-to-office date today. For now I’ll continue from home and keep you posted if my condition changes or if I need to stop entirely for a day or two.\n\nI’ll stay reachable on email and Teams and will keep moving the priority items, though maybe a little slower than normal. If there’s anything especially time-sensitive that you’d rather hand to someone else temporarily, that’s completely fine. I’d rather be realistic upfront than overpromise and then disappear midweek.\n\nSorry for the slightly messy note — not operating at 100%.\n\nThanks,\nNadine\nNadine Chukwu",
+      "groundTruth": {
+        "employeeName": "Nadine Chukwu",
+        "employeeEmail": "nadine.chukwu@meadowpeakventures.com",
+        "recipientName": "Aaron Foster",
+        "recipientEmail": "aaron.foster@meadowpeakventures.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@ivorydocklogistics.com\nFrom: sven.larsson@ivorydocklogistics.com\nSubject: out sick 05/07 and 06/07\n\nHello People Ops,\n\nJust sending this over to record that I’m off sick starting 05/07/2026 and I expect to remain absent through 06/07/2026, so two days in total if recovery goes as planned.\n\nI’m not fit to work and won’t be logging in during that time. I should be back after that, assuming no surprise plot twist with this thing. If my recovery takes longer than expected I’ll update you straight away, but for now the anticipated return would be after 06 July.\n\nThere isn’t any paperwork attached at this point. Since this is currently only a short absence, I’m just notifying you as early as I can so the records are right and no one is wondering where I vanished to. I’ve also let my side know that I’m unavailable, so operationally they shouldn’t be waiting on me today by mistake.\n\nApologies for the brief-ish message, feeling rough and trying not to stare at screens more than necessary.\n\nRegards,\nSven Larsson",
+      "groundTruth": {
+        "employeeName": "Sven Larsson",
+        "employeeEmail": "sven.larsson@ivorydocklogistics.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@ivorydocklogistics.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: madison.bryant@horizonquill.com\nFrom: layla.farouk@horizonquill.com\nSubject: sick leave from 05 July to 07 July\n\nHi Madison,\n\nI wanted to let you know that I’m sick and won’t be able to work starting today, 05 July 2026. Based on how I’m feeling now, I expect to be out until 07 July 2026 and would plan to return after that if everything settles down normally.\n\nI won’t be working from home during this period — I need to properly rest and stay away from the laptop for a bit. I know the timing isn’t ideal, sorry. I’ve done a quick handover on the most immediate items before sending this, but there may still be a couple of loose ends that need reshuffling across the next few days. If anything urgent comes up that was sitting with me, please go ahead and redirect it rather than waiting on an answer.\n\nSince this may run longer than a very short one-day thing, if documentation ends up being needed I can send that through afterward. Hopefully it won’t come to that and I’ll be back by the 8th, but I didn’t want to leave the gap unmentioned.\n\nI’ll send an update if anything changes before 07. Thanks for understanding.\n\nBest,\nLayla\nLayla Farouk",
+      "groundTruth": {
+        "employeeName": "Layla Farouk",
+        "employeeEmail": "layla.farouk@horizonquill.com",
+        "recipientName": "Madison Bryant",
+        "recipientEmail": "madison.bryant@horizonquill.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@everbranchtech.com\nFrom: bojan.petric@everbranchtech.com\nSubject: Sick leave / remote work 05.07-09.07\n\nHi Management team,\n\nJust letting you know I’m unwell and won’t be coming into the office starting 05.07.2026. Right now I expect this to run through 09.07.2026.\n\nI should still be able to keep up from home during that period, so I’ll be working remotely rather than being onsite. I may be a bit slower than usual depending how I feel on a given day, but I plan to stay reachable on email and Teams and handle the things that can be done without being physically in.\n\nIf anything urgent comes up that really needs me, please send it over by email first and I’ll respond as soon as I can. For in-person items, someone else may need to cover. Since this is expected to last several days, if documentation is needed afterward I can send it along once I have it sorted.\n\nSorry for the short notice. Hoping it passes quickly, but for now please mark me as out of office and remote only from 5th of July through 9th of July.\n\nThanks,\nBojan Petric\nbojan.petric@everbranchtech.com",
+      "groundTruth": {
+        "employeeName": "Bojan Petric",
+        "employeeEmail": "bojan.petric@everbranchtech.com",
+        "recipientName": null,
+        "recipientEmail": "management@everbranchtech.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "09.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: dylan.gray@whitestoneaero.com\nFrom: rina.das@whitestoneaero.com\nSubject: Out sick 05/07 to 08/07\n\nHi Dylan,\n\nI wanted to let you know that I’m sick and won’t be able to work from 05/07/2026 through 08/07/2026. I’ve seen a doctor and the medical note is attached / already submitted for the period, so there shouldn’t be anything else needed from my side, but if HR needs it sent another way I can do that once I’m back online properly.\n\nI’m not in a position to work during these days, so please treat this as full sick leave. I’ve already messaged the team chat quickly so they know I’ll be out, and anything pending with me will have to wait until I return unless you want to reassign it. Sorry, this came on pretty suddenly and I’m not very functional at the moment.\n\nAt the moment I expect to be back after 08.07, assuming recovery goes normally. If that changes for any reason, I’ll update you as soon as I know.\n\nThanks for understanding,\nRina Das\nrina.das@whitestoneaero.com",
+      "groundTruth": {
+        "employeeName": "Rina Das",
+        "employeeEmail": "rina.das@whitestoneaero.com",
+        "recipientName": "Dylan Gray",
+        "recipientEmail": "dylan.gray@whitestoneaero.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@springforgelegal.com\nFrom: emilio.navarro@springforgelegal.com\nSubject: Sick leave notice for 5-6 July\n\nHello HR,\n\nPlease record me as absent due to illness on 05.07.2026 and 06.07.2026. I’m not well enough to work and will need to take those two days off completely.\n\nThis only started getting worse late yesterday, otherwise I would have sent this earlier. I’m expecting to return after 06.07 if things settle down normally, which I think they should. Since it’s a short absence I’m just sending the notification now so it’s on file and the payroll/attendance side doesn’t get messed up. If there is some internal form I forgot, send it over later and I’ll deal with it when I’m back.\n\nApologies for the basic note, bit foggy today. Thank you for your help.\n\nBest,\nEmilio Navarro\nSpringforge Legal\nemilio.navarro@springforgelegal.com",
+      "groundTruth": {
+        "employeeName": "Emilio Navarro",
+        "employeeEmail": "emilio.navarro@springforgelegal.com",
+        "recipientName": null,
+        "recipientEmail": "hr@springforgelegal.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: sean.watson@cloudharvest.com\nFrom: adele.laurent@cloudharvest.com\nSubject: Re: sick leave and remote availability through 12 July\n\nHi Sean,\n\nI need to let you know that I’m currently unwell and, starting 05.07.2026, I won’t be able to come into the office for a while. At this stage the expectation is that this runs until 12.07.2026.\n\nThat said, I should still be able to continue working remotely during this period. So I’m not disappearing completely, just staying away from site and handling things from home while I recover. I expect my pace to be somewhat reduced, and I may need a little longer on non-urgent items, but I can still cover email, review work, calls, and the usual desk-based tasks. Anything that depends on me being physically present will need another arrangement for the week.\n\nI’ve already got the doctor’s note and can confirm it has been provided, so that piece is covered. If you need me to forward it again or copy someone else in, let me know and I’ll resend it.\n\nFor planning purposes, please treat 5 July through 12 July as sick leave with remote work only. I’ll keep you updated if I improve sooner than expected or, obviously, if the dates need to shift. Sorry, not ideal timing at all.\n\nThanks for understanding,\nAdele\nAdele Laurent\nCloudHarvest\nadele.laurent@cloudharvest.com",
+      "groundTruth": {
+        "employeeName": "Adele Laurent",
+        "employeeEmail": "adele.laurent@cloudharvest.com",
+        "recipientName": "Sean Watson",
+        "recipientEmail": "sean.watson@cloudharvest.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "12.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@willowridgecare.com\nFrom: moussa.diallo@willowridgecare.com\nSubject: sick today - 05.07.2026\n\nHello People Ops,\n\nJust sending this over to say I’m sick today, 05.07.2026, and I won’t be able to come in. It should only be for today and I’m expecting to be back tomorrow if all goes okay.\n\nThere’s not much more to add really, I just wanted to make sure it was reported properly and early enough. I’m taking the day fully off and won’t be available for work. If anything administrative needs doing on my side after I’m back, feel free to email me and I’ll sort it then. Sorry for the inconvenience and the blunt message, bit rough this morning.\n\nThank you,\nMoussa Diallo\nmoussa.diallo@willowridgecare.com",
+      "groundTruth": {
+        "employeeName": "Moussa Diallo",
+        "employeeEmail": "moussa.diallo@willowridgecare.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@willowridgecare.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: daniel.brooks@brightcaskstudios.com\nFrom: mateo.alvarez@brightcaskstudios.com\nSubject: not making it in today\n\nHi Daniel,\n\nJust a heads-up before the day gets too far along — I’m sick and won’t be able to come in starting 05.07.2026. It came on pretty suddenly overnight and I’m definitely not in shape to be at work today. For now I need to mark myself out, and I’ll let you know as soon as I have a clearer idea of when I can return. I don’t want to guess and then have to change it again tomorrow.\n\nI’m not going to be working from home either, I need to properly rest and stay offline as much as possible. Sorry for the short notice. I know there were a couple of things in motion this week, so if anything really urgent comes up maybe the team can check the latest files/notes from yesterday — I wrapped up what I could before logging off, though my brain was already a bit foggy tbh.\n\nI’ve already got the doctor’s note and am attaching / sending that through as well so there’s something on file from day one.\n\nApologies again for the disruption. I’ll keep you posted when I know more.\n\nThanks,\nMateo Alvarez",
+      "groundTruth": {
+        "employeeName": "Mateo Alvarez",
+        "employeeEmail": "mateo.alvarez@brightcaskstudios.com",
+        "recipientName": "Daniel Brooks",
+        "recipientEmail": "daniel.brooks@brightcaskstudios.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: jason.reed@orbitnestlabs.com\nFrom: anika.muller@orbitnestlabs.com\nSubject: Sick leave 05/07 - 06/07\n\nHello Jason,\n\nI wanted to let you know that I’m unwell and will be out sick from 05/07/2026 through 06/07/2026. I was hoping it would settle quickly, but it’s clear this is not one of those \"sleep it off and carry on\" things, unfortunately.\n\nSo I won’t be available in the office on Sunday or Monday, and I also won’t be working remotely during that time. I need to rest properly and step away for the full period. At the moment I expect to be back after 06/07, assuming recovery goes normally, but if anything changes I’ll send a quick update right away.\n\nI know the timing isn’t ideal and I’m sorry for that. I’ve tried to leave things in a decent place, and anything that was already scheduled should at least have the latest version in the shared folders. If there’s something especially time-sensitive, please feel free to redirect it without waiting on me.\n\nThanks for understanding.\n\nBest,\nAnika Müller",
+      "groundTruth": {
+        "employeeName": "Anika Müller",
+        "employeeEmail": "anika.muller@orbitnestlabs.com",
+        "recipientName": "Jason Reed",
+        "recipientEmail": "jason.reed@orbitnestlabs.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@glassriverlogistics.com\nFrom: nia.okafor@glassriverlogistics.com\nSubject: medical leave notification\n\nHi HR team,\n\nI’m writing to formally notify you that I am on sick leave beginning 05.07.2026, with my current expected return date after 17.07.2026. My doctor has advised that I take the full period away from work, so I will be absent through 17 July and not available for duties during that time.\n\nThis is a longer stretch than I would ever prefer to request, and I know it creates admin work on your side, sorry about that. I wanted to make sure the dates were clearly stated from the start so payroll / attendance records etc. don’t end up needing to be corrected later. As of now, the leave covers 05.07.2026 to 17.07.2026 inclusive.\n\nI will not be working from home while off sick. The intention is a full medical absence so I can recover properly. If my situation changes earlier than expected, or if the doctor extends the period, I’ll notify you as soon as I know. But at the moment the plan is exactly up to and including 17.07.2026.\n\nI have already obtained the doctor’s note and can confirm it has been provided / is attached for your records. If there is any additional formality you need from me once I’m back on my feet, please let me know and I’ll sort it out.\n\nThank you for your understanding.\n\nRegards,\nNia Okafor",
+      "groundTruth": {
+        "employeeName": "Nia Okafor",
+        "employeeEmail": "nia.okafor@glassriverlogistics.com",
+        "recipientName": null,
+        "recipientEmail": "hr@glassriverlogistics.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "17.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: olivia.hayes@maplecrestenergy.com\nFrom: kenji.sato@maplecrestenergy.com\nSubject: Re: working remotely today, 05.07\n\nHi Olivia,\n\nJust letting you know I’m not well today, 05.07.2026. It’s mild enough that I can still work, but I shouldn’t come into the office, so I’ll be working remotely for the day instead.\n\nI wanted to send this early so there’s no confusion about where I am. I’m planning to stay online and handle my normal tasks from home, and I should be reachable by email/chat the usual way. If something comes up that really needs me on-site, I probably won’t be able to help with that today, but anything that can be done remotely should be fine.\n\nAt this point I only expect this to apply for today, 05.07.2026. Hopefully I’ll be back in person tomorrow if I’m feeling normal again. No doctor’s note on this one since it’s just the one day and I’m still able to work, only not from the office.\n\nSorry, a bit annoying and bad timing, but wanted to flag it clearly.\n\nThanks,\nKenji Sato",
+      "groundTruth": {
+        "employeeName": "Kenji Sato",
+        "employeeEmail": "kenji.sato@maplecrestenergy.com",
+        "recipientName": "Olivia Hayes",
+        "recipientEmail": "olivia.hayes@maplecrestenergy.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@frostmeadowtech.com\nFrom: zara.elmasri@frostmeadowtech.com\nSubject: out sick from 5 July\n\nHello People Ops,\n\nI’m emailing to let you know that I’m unwell and need to report sick leave starting 5 July 2026. At the moment I can’t yet confirm an end date, so this is open for now and I’ll send an update as soon as I know more after I’ve had a bit of rest and, if needed, another medical check.\n\nI won’t be working during this period and I’m not available from home either. I need to properly step away and recover, so please record me as absent from 05.07.2026 until further notice. Sorry this message is a little blunt/short on details — I’m writing it while feeling pretty rough and wanted to make sure notice went in promptly rather than waiting.\n\nSince I don’t yet know how long this will last, I also wanted to mention that if documentation is needed for a longer absence, I can provide that once I’ve seen the doctor and have the paperwork in hand. Right now I don’t have a note submitted yet, but if this goes beyond the short term I’ll make sure it’s sent over.\n\nPlease let me know if there’s anything specific you need from me administratively, though I may be slow replying today.\n\nThanks,\nZara El Masri",
+      "groundTruth": {
+        "employeeName": "Zara El Masri",
+        "employeeEmail": "zara.elmasri@frostmeadowtech.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@frostmeadowtech.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: megan.foster@redbayventures.com\nFrom: luca.bianchi@redbayventures.com\nSubject: Re: out sick 05/07 - 09/07\n\nHi Megan,\n\nJust letting you know I’m unwell and won’t be able to work from 05/07/2026 through 09/07/2026. Started feeling pretty rough last night and it’s not really something I can push through, so I’ll need to be off for the week.\n\nAt this point I’m planning to return after the 9th, assuming things improve normally. I won’t be online or working from home during these days. If anything urgent comes up that absolutely can’t wait, feel free to text me, but I may be slow to respond.\n\nSince this is several days, I know paperwork may be needed. I don’t have a note to send over right now, but if one is required I can provide it once I’ve seen the doctor / when I’m back, depending on what they say. Sorry for the short notice.\n\nI’ve already dropped a quick message to a couple of people I’m directly working with so nothing just disappears into the void. There are a few things in progress, but most of it should be easy enough to pick up from the shared files and Slack threads.\n\nApologies again, bit of a bad timing.\n\nThanks,\nLuca Bianchi",
+      "groundTruth": {
+        "employeeName": "Luca Bianchi",
+        "employeeEmail": "luca.bianchi@redbayventures.com",
+        "recipientName": "Megan Foster",
+        "recipientEmail": "megan.foster@redbayventures.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "09.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@wildferndigital.com\nFrom: priya.nair@wildferndigital.com\nSubject: Sick leave for part of today\n\nHello HR team,\n\nI’m writing to let you know I’m not feeling well today, 05.07.2026, and need to log sick leave for part of the day only. I’ll be away from 09:00 until 13:00, so basically out this morning and then back after lunch if all goes to plan.\n\nThis isn’t for the full day, just that window. I’m not planning to work during those hours, but I should be reachable again later this afternoon once I’m back online. No attachment or anything from my side for this one.\n\nSorry it’s a bit last minute - woke up feeling awful and figured it was better to send this early rather than pretend I’d be fine in an hour. Please record it accordingly for today only.\n\nThanks,\nPriya Nair",
+      "groundTruth": {
+        "employeeName": "Priya Nair",
+        "employeeEmail": "priya.nair@wildferndigital.com",
+        "recipientName": null,
+        "recipientEmail": "hr@wildferndigital.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": true,
+        "partialAbsenceStartTime": "09:00",
+        "partialAbsenceEndTime": "13:00"
+      }
+    },
+    {
+      "emailText": "To: rachel.morgan@sunvaultsystems.com\nFrom: tomasz.kowalski@sunvaultsystems.com\nSubject: FW: sick leave / remote work 5th-11th July\n\nHi Rachel,\n\nNeed to flag that I’m dealing with a health issue and, starting 05.07.2026, I won’t be coming into the office through 11.07.2026. I should still be able to work remotely during that period, though obviously not at 100% the whole time, so I wanted to be upfront about that before the week gets too busy.\n\nI’ll remain available from home for email, Teams, and the main items already on my plate. Anything that requires me physically onsite will need to be covered by someone else or pushed a bit. For the desk-based work, reviews, approvals, and follow-ups, I can continue remotely and expect to do so across the sick-leave period.\n\nI’ve already got the medical note and can confirm it’s attached / submitted with this message. So that part should be covered. If my condition changes before 11 July, either better or worse, I’ll send you another update, but right now that’s the expected timeframe.\n\nSorry for the disruption. I know the timing is not ideal with everything moving at once. I’ll do my best to keep things from bottlenecking and will prioritize the urgent stuff first while staying home.\n\nBest,\nTomasz Kowalski",
+      "groundTruth": {
+        "employeeName": "Tomasz Kowalski",
+        "employeeEmail": "tomasz.kowalski@sunvaultsystems.com",
+        "recipientName": "Rachel Morgan",
+        "recipientEmail": "rachel.morgan@sunvaultsystems.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "11.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@oakstrandfoods.com\nFrom: mei.lin@oakstrandfoods.com\nSubject: Absence due to illness 05.07.2026 to 08.07.2026\n\nHello Management team,\n\nI wanted to inform you that I am unwell and will need to be on sick leave from 05.07.2026 until 08.07.2026 inclusive. Unfortunately I’m not in a condition to work during these days, so I will be fully absent and not available for normal duties.\n\nI have already obtained the doctor’s certificate and it is included with this message / has been provided, so there shouldn’t be anything further needed from me on that side. At the moment, I expect to return after 08 July if recovery stays on track. If there is any change and the dates need to be extended, I will send an update as soon as possible.\n\nI know this creates inconvenience, and I’m sorry about that. I’ve tried to leave things in decent order before stepping away, but I may not be able to respond while I’m off sick. Please treat this email as my formal notice of absence for those dates.\n\nThank you for understanding.\n\nRegards,\nMei Lin",
+      "groundTruth": {
+        "employeeName": "Mei Lin",
+        "employeeEmail": "mei.lin@oakstrandfoods.com",
+        "recipientName": null,
+        "recipientEmail": "management@oakstrandfoods.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: sarah.collins@ivorypeaklegal.com\nFrom: diego.ferreira@ivorypeaklegal.com\nSubject: Sick today - working remotely for now\n\nHi Sarah,\n\nQuick note because I’ve been feeling pretty bad since early this morning. As of 05.07.2026 I’m sick and won’t be able to come into the office. I don’t yet know how long this is going to last, so for now please treat it as open-ended and I’ll keep you posted once I have a clearer idea.\n\nThat said, I should still be able to work remotely while I recover, at least for the time being. I’ll stay home and handle what I can by email and phone, so I’m not disappearing completely, just not coming in physically. If something needs me in person, though, I won’t be able to do that until I’m better.\n\nI don’t have any medical note to send at the moment. If this drags on longer than expected and one is needed, I’ll sort that out and forward it over later. Hoping it’s short-lived, but didn’t want to overpromise before I know.\n\nSorry, bit messy and not ideal timing. I’ll update you again when I know whether tomorrow is the same story or not.\n\nThanks,\nDiego Ferreira",
+      "groundTruth": {
+        "employeeName": "Diego Ferreira",
+        "employeeEmail": "diego.ferreira@ivorypeaklegal.com",
+        "recipientName": "Sarah Collins",
+        "recipientEmail": "sarah.collins@ivorypeaklegal.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: thomas.green@novacircuitworks.com\nFrom: yara.haddad@novacircuitworks.com\nSubject: Out sick 5-6 July\n\nHi Thomas,\n\nJust letting you know I’m unwell and won’t be in on 05.07.2026 or 06.07.2026. I woke up feeling pretty rough and it’s one of those things where I probably shouldn’t try to push through and make it worse. So I’ll be off both days and not online.\n\nAt the moment I expect to be back after that, on the 7th, assuming this settles down as expected. Since it’s only the two days I’m not sending anything extra right now, but if anything changes I’ll update you. I know this is a bit last-minute, sorry about that.\n\nIf there’s anything urgent in the meantime, I’d rather someone else pick it up because I won’t be available today or tomorrow. I’ve already sent a quick note to the people waiting on my side for replies so nobody is left hanging too badly.\n\nApologies again for the short notice.\n\nYara Haddad",
+      "groundTruth": {
+        "employeeName": "Yara Haddad",
+        "employeeEmail": "yara.haddad@novacircuitworks.com",
+        "recipientName": "Thomas Green",
+        "recipientEmail": "thomas.green@novacircuitworks.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: payroll@evertidefinance.com\nFrom: marek.nowak@evertidefinance.com\nSubject: Sick leave notification and certificate\n\nHello Payroll team,\n\nI’m writing to notify you that I am on sick leave starting 05.07.2026 and currently expected to remain absent through 14.07.2026. Unfortunately I’m not fit for work during this period, so I will not be working or available.\n\nA doctor’s note has already been provided for the leave period. If you need it resent, or if there is some internal form I missed, please let me know and I can forward it once I’m back at my laptop properly. I think everything should already be in place, but better to say it twice than have payroll chase me later :)\n\nPlease record the absence from 5 July to 14 July inclusive. If the dates change after a follow-up appointment, I will send an update as soon as I have confirmed information.\n\nSorry for the fairly dry message, I just wanted to make sure the dates are clear and there’s no confusion on processing. Thanks in advance for taking care of it.\n\nBest,\nMarek Nowak",
+      "groundTruth": {
+        "employeeName": "Marek Nowak",
+        "employeeEmail": "marek.nowak@evertidefinance.com",
+        "recipientName": null,
+        "recipientEmail": "payroll@evertidefinance.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "14.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: nathan.price@pinewharfdesign.com\nFrom: amara.ndlovu@pinewharfdesign.com\nSubject: Sick leave 5th-7th July\n\nHey Nathan,\n\nNeed to let you know I’m sick and will need to be off from 5th of July through 7th of July. I was hoping it would pass overnight, didn’t happen, and I’m definitely not in shape to come in. I also won’t be logging on from home, just to be clear, because I need to properly rest and get rid of this thing instead of doing the half-working/half-dying routine.\n\nRight now the plan is to return after the 7th if I’m better as expected. If somehow it drags on longer, I’ll send another note before then so you’re not guessing. I’ve tried to tidy up a couple of loose ends in my inbox this morning before fully stepping away, but I may have missed something obvious, sorry if so.\n\nBit annoying timing-wise, I know. Thanks for understanding.\n\nAmara\nAmara Ndlovu",
+      "groundTruth": {
+        "employeeName": "Amara Ndlovu",
+        "employeeEmail": "amara.ndlovu@pinewharfdesign.com",
+        "recipientName": "Nathan Price",
+        "recipientEmail": "nathan.price@pinewharfdesign.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@clearhorizonaviation.com\nFrom: riku.yamamoto@clearhorizonaviation.com\nSubject: Sick today - 05/07\n\nHi HR team,\n\nJust sending this quickly to let you know I’m unwell today, 05/07/2026, and I need to take the day as sick leave. I’m expecting this to be only for today and should be back tomorrow if things improve normally. I won’t be available during the day.\n\nSorry it’s a very plain email, I’m writing this before going back to bed and my brain is not really cooperating. There isn’t anything more complicated around the dates though: absent on 05/07 only. If for some reason it turns into more than one day, I’ll follow up with another message so the record stays correct.\n\nThanks,\nRiku Yamamoto",
+      "groundTruth": {
+        "employeeName": "Riku Yamamoto",
+        "employeeEmail": "riku.yamamoto@clearhorizonaviation.com",
+        "recipientName": null,
+        "recipientEmail": "hr@clearhorizonaviation.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: andrew.scott@stonefieldpartners.com\nFrom: isabella.costa@stonefieldpartners.com\nSubject: Working remotely due to illness\n\nHi Andrew,\n\nI wanted to let you know that from 05.07.2026 I’m dealing with a health issue and won’t be coming into the office for the time being. I can still work remotely during this period, so I’m not fully stepping away, but I do need to avoid being onsite until I’ve recovered properly. At this stage I can’t give you a reliable end date yet, so please treat it as ongoing for now and I’ll keep you posted as soon as I have more clarity.\n\nI’ve already provided the doctor’s note, so that part should be covered. If you need me to resend it or upload it somewhere else, just say. I should remain reachable by email and Teams while working from home, although I may be a little slower than usual depending on how the day goes. I’m planning to keep things moving as steadily as I can from home without making a bigger problem for myself.\n\nNot ideal, obviously, and sorry for the uncertainty. I’ll send an update once I know when I can return to the office.\n\nThanks,\nIsabella Costa",
+      "groundTruth": {
+        "employeeName": "Isabella Costa",
+        "employeeEmail": "isabella.costa@stonefieldpartners.com",
+        "recipientName": "Andrew Scott",
+        "recipientEmail": "andrew.scott@stonefieldpartners.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@moonbridgelearning.com\nFrom: fatima.zahra@moonbridgelearning.com\nSubject: sick leave starting 05/07 + note attached\n\nHello People Ops,\n\nI wanted to let you know that I’m currently unwell and won’t be able to work from 05/07/2026 through 19/08/2026. This is a longer absence than I first hoped for, unfortunately, and I’ve been advised to properly rest and stay off work during that period instead of trying to push through it.\n\nI’m not planning to work remotely while I recover, so please treat the full period as sick leave. I’ve already attached / submitted the doctor’s note covering the leave, but if you need it sent again in a different format or uploaded somewhere specific, just let me know and I can sort that once I’m able.\n\nI know this is a significant stretch of time and not ideal timing, sorry about that. If there are any forms, internal steps, or payroll things I need to complete on my side for the leave to be recorded correctly, please email me and I’ll respond when I can. My replies may be slower than usual while I’m recovering.\n\nThanks for your understanding.\n\nBest,\nFatima Zahra\nfatima.zahra@moonbridgelearning.com",
+      "groundTruth": {
+        "employeeName": "Fatima Zahra",
+        "employeeEmail": "fatima.zahra@moonbridgelearning.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@moonbridgelearning.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "19.08.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: grace.turner@coppertrailmotors.com\nFrom: noah.wilson@coppertrailmotors.com\nSubject: Out sick 5th of July to 12th of July\n\nHi Grace,\n\nJust letting you know I’m off sick starting 5th of July and I expect to be away until 12th of July. I’m feeling rough enough that I won’t be logging in or working from home during that time.\n\nAt the moment I don’t have a note yet, but if one’s needed for the week I can send it over once I’ve seen the doctor / got the paperwork back. I figured better to message you now rather than leave it hanging.\n\nSorry for the disruption. I know there are a few things moving at once, which is annoying timing tbh. If there’s anything urgent that needs to be handed over, please redirect it for now as I probably won’t be checking messages much. I’ll update you if I’m able to come back earlier, but for now please assume I’m out through 12/07.\n\nThanks,\nNoah\n\nNoah Wilson\ncoppertrailmotors.com",
+      "groundTruth": {
+        "employeeName": "Noah Wilson",
+        "employeeEmail": "noah.wilson@coppertrailmotors.com",
+        "recipientName": "Grace Turner",
+        "recipientEmail": "grace.turner@coppertrailmotors.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "12.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@hollowbrookretail.com\nFrom: leila.benali@hollowbrookretail.com\nSubject: Working remotely while sick - 05.07 to 07.07\n\nHi HR team,\n\nQuick heads-up from my side: I’m not feeling well and won’t be coming into the office from 05.07.2026 until 07.07.2026. It seems manageable enough that I can still keep working, but I need to do it from home during those three days rather than come on site.\n\nSo, to be clear, I will be working remotely during this period and should still be reachable by email and Teams, just maybe a little slower than normal if I step away to rest. I’m hoping a couple of quiet days at home will stop this from becoming something worse. No need to mark me as fully unavailable, just not physically in the building.\n\nI don’t think any medical paperwork is needed for such a short stretch, but if there’s some internal process I should follow because I’m switching to home working while sick, please tell me. I’d rather log it right than have it wrong in the system later.\n\nThanks a lot,\nLeila\n\nLeila Benali\nHollowbrook Retail",
+      "groundTruth": {
+        "employeeName": "Leila Benali",
+        "employeeEmail": "leila.benali@hollowbrookretail.com",
+        "recipientName": null,
+        "recipientEmail": "hr@hollowbrookretail.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: chloe.adams@verdantspark.com\nFrom: jin.woo.park@verdantspark.com\nSubject: Re: sick leave for 05/07 and 06/07\n\nHi Chloe,\n\nI’m emailing to say I’m sick and won’t be in on 05/07/2026 or 06/07/2026. I woke up feeling pretty awful and it’s one of those things where trying to work anyway would probably just make it drag on longer, so I’m going to take the two days properly and rest.\n\nI won’t be available online and I’m not planning to work from home during those dates. Since it’s only a short absence I haven’t attached anything medical, I just wanted to let you know as early as possible so the team isn’t wondering where I disappeared to.\n\nSorry, not ideal timing. If someone could cover anything that lands with me over those two days, I’d appreciate it. I should be back after that if recovery goes normally, and if for some reason that changes I’ll send another note before the end of the second day.\n\nThanks,\nJin Woo\n\nJin Woo Park\nverdantspark.com",
+      "groundTruth": {
+        "employeeName": "Jin Woo Park",
+        "employeeEmail": "jin.woo.park@verdantspark.com",
+        "recipientName": "Chloe Adams",
+        "recipientEmail": "chloe.adams@verdantspark.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@driftstonecapital.com\nFrom: elena.popescu@driftstonecapital.com\nSubject: Sick leave from 05 July - will update\n\nHello,\n\nI need to report that I’m unwell and will be out sick starting 05 July 2026. At this point I can’t give a confirmed return date yet, so please consider the absence open for now until I have clearer advice and can update you properly.\n\nI won’t be working from home while I’m off. Today it became obvious I’m not in a fit state to do that, and I’d rather be upfront about it than promise patchy availability and then disappear. For the moment, please treat me as fully absent.\n\nI don’t have a doctor’s note to send yet. I’m arranging the appointment / paperwork and will provide documentation as soon as I have it, especially if the absence runs beyond the next few days, which it may. I know that’s not the neatest answer, sorry, but I don’t want to guess at dates and then keep changing the story.\n\nIf there is anything specific you need from me in the meantime for internal records, let me know by email and I’ll reply when I’m able. Otherwise I will send a follow-up as soon as I know more about how long I need to be away.\n\nRegards,\nElena Popescu\nDriftstone Capital",
+      "groundTruth": {
+        "employeeName": "Elena Popescu",
+        "employeeEmail": "elena.popescu@driftstonecapital.com",
+        "recipientName": null,
+        "recipientEmail": "management@driftstonecapital.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: rebecca.long@amberdockshipping.com\nFrom: carlos.mendes@amberdockshipping.com\nSubject: Re: sick leave / working remote 05.07-15.07\n\nHi Rebecca,\n\nJust letting you know I’ve been signed off sick starting 05.07.2026 and at this stage the period runs through 15.07.2026. I saw the doctor over the weekend because things were getting worse rather than better, and I’ve already sent the medical note through, so that part should be covered. If you need it resent for any reason, tell me and I’ll forward it again.\n\nI won’t be coming into the office during that time. That said, I do expect to keep working remotely while I recover, mainly from home and with a lighter pace where needed. I should still be reachable by email and Teams for anything important, and I can keep moving the shipping updates and urgent follow-ups so nothing fully stalls. I may be a bit slower than usual, not gonna pretend otherwise, but I’m planning to remain available remotely throughout the period.\n\nI’ve already started noting down what is time-sensitive and what can wait until I’m back on site. If anything changes before 15 July, either shorter or longer, I’ll update you straight away. Sorry for the disruption here.\n\nThanks,\nCarlos Mendes\ncarlos.mendes@amberdockshipping.com",
+      "groundTruth": {
+        "employeeName": "Carlos Mendes",
+        "employeeEmail": "carlos.mendes@amberdockshipping.com",
+        "recipientName": "Rebecca Long",
+        "recipientEmail": "rebecca.long@amberdockshipping.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "15.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@starlineloft.com\nFrom: amina.yusuf@starlineloft.com\nSubject: Out sick 5th of July to 9th of July\n\nHello People Ops,\n\nI’m writing to report that I’m unwell and won’t be able to work from 5th of July 2026 through 9th of July 2026. I’ve been advised to take the full period to rest, so I’ll be off and not available during those days.\n\nAt the moment I haven’t attached any medical documentation. Since this is expected to run for several days, I can send a doctor’s note afterward if needed, or as soon as I have it ready from the clinic. Please just let me know the preferred way to submit it because I always forget if it should go by email reply or the portal, sorry.\n\nI’ve informed the relevant people on my side that I’ll be out this week so there shouldn’t be confusion about my absence. If my recovery takes less or more time than expected, I’ll send an update, but for now please mark me as sick from 05.07.2026 to 09.07.2026.\n\nThanks for your help.\n\nBest,\nAmina Yusuf\namina.yusuf@starlineloft.com",
+      "groundTruth": {
+        "employeeName": "Amina Yusuf",
+        "employeeEmail": "amina.yusuf@starlineloft.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@starlineloft.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "09.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hannah.ward@bluehollowbio.com\nFrom: oliver.smith@bluehollowbio.com\nSubject: Sick today - 05/07\n\nHi Hannah,\n\nQuick note because I’m feeling pretty rough this morning and won’t be able to come in today, 05/07/2026. I’m planning to take the day fully off and rest, so I won’t be online much, if at all. It seems like a one-day thing for now, but obviously if it turns into something more than today I’ll send another email and let you know.\n\nI’ve already messaged the immediate team chat so they know I’m out and nothing gets missed in the lab schedule. Sorry for the short notice and the inconvenience. Hopefully I’ll be back tomorrow and fine again, fingers crossed.\n\nThanks,\nOliver Smith\noliver.smith@bluehollowbio.com",
+      "groundTruth": {
+        "employeeName": "Oliver Smith",
+        "employeeEmail": "oliver.smith@bluehollowbio.com",
+        "recipientName": "Hannah Ward",
+        "recipientEmail": "hannah.ward@bluehollowbio.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: benjamin.ross@quartzmeadow.com\nFrom: ines.duarte@quartzmeadow.com\nSubject: FW: sick leave this week, working from home\n\nHi Benjamin,\n\nNeed to flag that I’m sick and won’t be able to come into the office from 05.07.2026 until 08.07.2026. It’s not serious-serious, but enough that I shouldn’t be onsite and probably should keep things quieter for a few days.\n\nI do expect to work remotely during that period rather than disappear completely. So just to be clear, I’ll be home and online, not in the office. I can still cover email, scheduled check-ins, and the items that need moving, although I may be a bit slower and might keep my camera off if we have calls. If something is really urgent, send me a message and I’ll pick it up as quickly as I can.\n\nRight now the plan is those four days only: 05.07, 06.07, 07.07 and 08.07. If I improve faster, great; if not, I’ll update you before the end of that period. Since this is only expected to be through the 8th, I’m not attaching anything else at the moment.\n\nSorry, a bit fuzzy while writing this, but wanted to make sure you had the dates clearly.\n\nBest,\nInes Duarte\nines.duarte@quartzmeadow.com",
+      "groundTruth": {
+        "employeeName": "Ines Duarte",
+        "employeeEmail": "ines.duarte@quartzmeadow.com",
+        "recipientName": "Benjamin Ross",
+        "recipientEmail": "benjamin.ross@quartzmeadow.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@cloudreefsolutions.com\nFrom: samuel.brown@cloudreefsolutions.com\nSubject: sick leave notice 05.07.2026 - 06.07.2026\n\nHi HR team,\n\nJust sending this over to let you know I’m off sick from 05.07.2026 to 06.07.2026. I’m not in shape to work and won’t be logging in during those two days.\n\nI expect to return after that if things settle down normally. I’ve also let my manager know separately so the absence is covered from both sides. There’s not much more to add really, except sorry for the late-ish email; I wanted to see first whether it was something that would pass quickly, and it didn’t.\n\nPlease record the absence for 5 July and 6 July.\n\nRegards,\nSamuel Brown\ncloudreef solutions",
+      "groundTruth": {
+        "employeeName": "Samuel Brown",
+        "employeeEmail": "samuel.brown@cloudreefsolutions.com",
+        "recipientName": null,
+        "recipientEmail": "hr@cloudreefsolutions.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peter.hughes@elmforgeworks.com\nFrom: noura.saleh@elmforgeworks.com\nSubject: Sick today - 05/07\n\nHi Peter,\n\nJust letting you know I woke up properly unwell this morning and I won't be able to come in starting today, 05/07/2026. I don't want to guess too much on when I'll be back because I'm waiting to see how things go after the appointment, so for now I'm off sick until further notice and I'll update you as soon as I know more.\n\nI have attached the medical note already so you should have what you need on file. If there is any issue opening it, let me know and I can resend when I'm feeling a bit more human. I won't be working from home today or during this absence, I really need to rest and stay offline.\n\nSorry for the short notice. I know this lands awkwardly at the start of the week. If anyone needs context on anything urgent, please feel free to point them to the latest files and messages I left yesterday; I don't expect to be reachable much, maybe only briefly later if absolutely necessary, but ideally not. I will send another note once I have a clearer idea whether this is just a couple of days or something longer.\n\nThanks,\nNoura Saleh",
+      "groundTruth": {
+        "employeeName": "Noura Saleh",
+        "employeeEmail": "noura.saleh@elmforgeworks.com",
+        "recipientName": "Peter Hughes",
+        "recipientEmail": "peter.hughes@elmforgeworks.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@radiantquarry.com\nFrom: gabriel.silva@radiantquarry.com\nSubject: Out sick 5th-7th July\n\nHello management team,\n\nI'm writing to report that I'm unwell and need to be off sick from 05.07.2026 through 07.07.2026. At the moment I expect to be back after that, assuming things settle down normally, but if anything changes I'll send an update before the end of the period.\n\nI won't be available to work during these days and I won't be logging in from home either. I've tried to tie off the most immediate items, though I'm sure there will be a couple of loose ends because this came on a bit suddenly last night and got worse this morning. Sorry, not ideal timing.\n\nFor anything urgent, please redirect as needed across the team. I haven't attached any medical certificate at this stage. Since this should only be a short absence, I wanted to notify you quickly first and avoid delaying the message.\n\nI've copied the general mailbox because I wasn't sure who would be picking these up today. If there is a specific process I need to follow after I return, please let me know and I'll sort it then.\n\nRegards,\nGabriel Silva",
+      "groundTruth": {
+        "employeeName": "Gabriel Silva",
+        "employeeEmail": "gabriel.silva@radiantquarry.com",
+        "recipientName": null,
+        "recipientEmail": "management@radiantquarry.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: sophie.bennett@mistwoodtravel.com\nFrom: aya.nakamura@mistwoodtravel.com\nSubject: Re: working remotely while recovering (5 Jul-13 Jul)\n\nHi Sophie,\n\nA quick note, though maybe not so quick, to let you know I'm dealing with a health issue and I need to avoid coming into the office starting 05/07/2026. My doctor advised rest and to keep things low-key for a bit, but I should still be able to keep working remotely during this period. For planning purposes, please count me as working from home from 5 July until 13 July.\n\nI want to be clear that I'm not taking this as office attendance with a few adjustments - I will not be onsite at all during those dates. I will remain available online, check email and messages, and continue with the work I can manage from home. If something comes up that really requires physical presence, I'd need someone else to cover it. Most of what I have this week can be handled remotely anyway, so hopefully disruption stays pretty low.\n\nAt this point I don't have a note attached. Since the period runs longer than a couple of days, I can send supporting documentation afterward if needed once I have the paperwork in hand. Please let me know if HR wants it directly or if sending it to you is enough.\n\nI've already started reorganising a few priorities on my side so the urgent bookings and client follow-ups don't stall. Sorry this is a bit messy in timing. どうぞよろしくお願いします, and thanks for understanding.\n\nBest,\nAya Nakamura",
+      "groundTruth": {
+        "employeeName": "Aya Nakamura",
+        "employeeEmail": "aya.nakamura@mistwoodtravel.com",
+        "recipientName": "Sophie Bennett",
+        "recipientEmail": "sophie.bennett@mistwoodtravel.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "13.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@crystalharbortech.com\nFrom: petar.ivanov@crystalharbortech.com\nSubject: sick leave notice 05.07-08.07\n\nHi HR team,\n\nPlease record me as absent due to illness from 05.07.2026 until 08.07.2026 inclusive. I started feeling rough over the weekend, hoped it would pass, didn't, and this morning it's clear I shouldn't be in. So I'm sending this now before I disappear back under a blanket.\n\nI have already provided the doctor's note and it should be included with this message / in the system already, depending on which version actually lands first. If for some reason it doesn't show up on your side, tell me and I'll resend it once I can look at a screen properly again.\n\nI will not be working from home during this period and I don't expect to be reachable except maybe briefly for an unavoidable clarification. Please treat me as fully off sick through 08 July. If recovery takes longer, I will send another email with an update before the expected return date.\n\nApologies if this is a little scrambled. I'm trying to make sure the dates are clear at least: first day 05 July 2026, expected return after 08 July 2026.\n\nThanks,\nPetar Ivanov",
+      "groundTruth": {
+        "employeeName": "Petar Ivanov",
+        "employeeEmail": "petar.ivanov@crystalharbortech.com",
+        "recipientName": null,
+        "recipientEmail": "hr@crystalharbortech.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: mark.ellis@riveroakpharma.com\nFrom: thandiwe.dlamini@riveroakpharma.com\nSubject: Off sick 05/07 to 06/07\n\nHi Mark,\n\nJust a heads-up that I'm sick and won't be able to work on 05.07.2026 and 06.07.2026. I was hoping I'd improve enough overnight not to send one of these emails, but no luck, so better to be clear early.\n\nI don't expect to be online or working from home during those two days. At the moment I should be back after 06/07, but if I'm still not right by then I'll message again with an update. Since it's only a short absence I haven't included any medical paperwork here.\n\nI've left my current items in a reasonably understandable state, I think, though maybe \"reasonably\" is doing a lot of work there. If something urgent comes up, please have someone on the team pick it up rather than waiting on me. Sorry for the disruption and the somewhat blunt email - not feeling very elegant today.\n\nThanks,\nThandiwe Dlamini",
+      "groundTruth": {
+        "employeeName": "Thandiwe Dlamini",
+        "employeeEmail": "thandiwe.dlamini@riveroakpharma.com",
+        "recipientName": "Mark Ellis",
+        "recipientEmail": "mark.ellis@riveroakpharma.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@stonewaveconsulting.com\nFrom: Julien Moreau <julien.moreau@stonewaveconsulting.com>\nSubject: sick leave / working remote 05.07 - 16.07\n\nHi People Ops,\n\nNeed to log that I'm out sick starting 05.07.2026 and, as things stand now, through 16.07.2026.\n\nI’m not well enough to come into the office, so I won’t be onsite during that period, but I can still work remotely and will do that across these days where needed. I may be a bit slower than usual and probably less chatty on calls, but I should still be reachable by email/Teams for anything important. If something really urgent comes up, message me directly and I’ll pick it up as soon as I can.\n\nDoctor's note is already provided / attached for the full period.\n\nSorry for the messy timing with this. I’d rather stay home and not spread whatever this is around the floor. If you need me to fill any internal absence form separately let me know, though I assume this email + note should cover it.\n\nI expect to resume normally after 16 July unless the doctor advises otherwise, in which case I’ll send an update.\n\nThanks,\nJulien Moreau\nStonewave Consulting",
+      "groundTruth": {
+        "employeeName": "Julien Moreau",
+        "employeeEmail": "julien.moreau@stonewaveconsulting.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@stonewaveconsulting.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "16.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: ethan.cooper@harborleafinteriors.com\nFrom: Camila Rojas <camila.rojas@harborleafinteriors.com>\nSubject: out sick for a few hours today\n\nHi Ethan,\n\nJust letting you know I’m sick today, 05/07/2026, and need to be out from 10:00 to 15:00. I should be back online / available after 3pm if I’m feeling a bit more human by then. Right now I’ve got a fever-ish thing and honestly I’m not going to be useful in meetings before that.\n\nSince this is only for part of the day, I’m planning to pick back up this afternoon and catch anything urgent then. If someone needs something immediate before 10, send it over now and I’ll try to look quickly, otherwise I’ll handle it later when I’m back.\n\nSorry, kind of rough timing and short notice.\n\nThanks,\nCamila",
+      "groundTruth": {
+        "employeeName": "Camila Rojas",
+        "employeeEmail": "camila.rojas@harborleafinteriors.com",
+        "recipientName": "Ethan Cooper",
+        "recipientEmail": "ethan.cooper@harborleafinteriors.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": true,
+        "partialAbsenceStartTime": "10:00",
+        "partialAbsenceEndTime": "15:00"
+      }
+    },
+    {
+      "emailText": "To: hr@opalridgefoods.com\nFrom: Milan Jovanovic <milan.jovanovic@opalridgefoods.com>\nSubject: Sick leave notice 5th of July to 10th of July\n\nHello HR team,\n\nI need to report that I will be absent due to illness from 05.07.2026 until 10.07.2026 inclusive. I woke up feeling pretty bad and after trying to push through this morning, it’s clear I shouldn’t be coming in at all. I won’t be available for work during this time.\n\nAt the moment I’m expecting to return on 11 July, assuming recovery goes normally. If that changes, I’ll send another note as soon as I know more. Because this is several days, I can provide a medical certificate shortly if required under policy; I haven’t sent one yet, but I can forward it once I’ve seen the doctor properly.\n\nApologies for the inconvenience and the abrupt message. Please record the absence starting today. If there’s anything administrative you need from me beyond that, let me know and I’ll take care of it when I’m able.\n\nRegards,\nMilan Jovanovic",
+      "groundTruth": {
+        "employeeName": "Milan Jovanovic",
+        "employeeEmail": "milan.jovanovic@opalridgefoods.com",
+        "recipientName": null,
+        "recipientEmail": "hr@opalridgefoods.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "10.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: victoria.bell@ironmeadowsystems.com\nFrom: Lina Chen <lina.chen@ironmeadowsystems.com>\nSubject: unwell today - staying remote until I know more\n\nHi Victoria,\n\nI wanted to let you know I’m sick starting today, 05.07.2026. I don’t have a clear end date yet, so for now please treat it as open-ended and I’ll keep you posted once I know whether this clears quickly or turns into something longer.\n\nI won’t come into the office while I’m dealing with this, but I can work remotely in the meantime. So I am still planning to stay reachable online and handle what I can from home, just not be onsite. Realistically I may be slower than usual and may need to keep camera-off etc., but I should still be able to manage priority items remotely.\n\nIf this drags on beyond just the immediate period, I can send over a doctor’s note once I’ve had a proper appointment. I haven’t got that yet because this only started now and I’m still figuring out whether it’s something that will pass in a day or two or not.\n\nSorry for the uncertainty, bit annoying. I didn’t want to leave it vague without flagging it early.\n\nThanks,\nLina",
+      "groundTruth": {
+        "employeeName": "Lina Chen",
+        "employeeEmail": "lina.chen@ironmeadowsystems.com",
+        "recipientName": "Victoria Bell",
+        "recipientEmail": "victoria.bell@ironmeadowsystems.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": null,
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: management@echovistaevents.com\nFrom: Rafael Ortega <rafael.ortega@echovistaevents.com>\nSubject: sick leave 05.07.2026 to 07.07.2026\n\nHello Management,\n\nI’m writing to report that I’m unwell and will need to be off sick from 05.07.2026 through 07.07.2026. I’m not in a condition to work and won’t be available during those three days.\n\nAt this point I expect to return on 08.07, provided symptoms settle down as expected. Since the absence is only until the 7th, I’m just sending the notice now so it’s on record and so scheduling can be adjusted without waiting around for me. I know the timing is not great, especially with current event prep, but I’d rather not come in and make things worse for myself or anyone else.\n\nIf anything changes and I need additional time, I’ll update you right away. Otherwise please mark me absent for 5, 6, and 7 July.\n\nSorry again for the disruption.\n\nRegards,\nRafael Ortega",
+      "groundTruth": {
+        "employeeName": "Rafael Ortega",
+        "employeeEmail": "rafael.ortega@echovistaevents.com",
+        "recipientName": null,
+        "recipientEmail": "management@echovistaevents.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "07.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: jacob.murphy@willowcrown.com\nFrom: sana.siddiqui@willowcrown.com\nSubject: Re: out sick next week\n\nHi Jacob,\n\nJust letting you know I’m sick and won’t be in from 05.07.2026 through 09.07.2026. I was hoping it would pass over the weekend but no luck, and the doctor told me to rest properly instead of trying to push through it. So I’ll be out the whole period and not logging in.\n\nI’ve already got the medical note and I’m attaching/sending that along as well so there’s something on file. If there’s any admin thing I forgot, please tell me when you get a sec. I’m a bit out of it today so sorry if this is blunt.\n\nI’ve dropped a quick message to the team too so they know I’m offline and not just disappearing. If anything changes and I recover earlier than expected I’ll update you, but right now I should assume I’m away until 09.07.2026 inclusive.\n\nThanks,\nSana Siddiqui",
+      "groundTruth": {
+        "employeeName": "Sana Siddiqui",
+        "employeeEmail": "sana.siddiqui@willowcrown.com",
+        "recipientName": "Jacob Murphy",
+        "recipientEmail": "jacob.murphy@willowcrown.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "09.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: hr@greenfablemedia.com\nFrom: tariq.hassan@greenfablemedia.com\nSubject: sick leave / working remote 5-6 July\n\nHi HR team,\n\nI wanted to flag that I’m unwell on 05.07.2026 and 06.07.2026. It’s not serious enough that I need to be fully absent, but I shouldn’t come into the office, so I’ll be working remotely during both days instead.\n\nI may be a little slower than usual, especially this morning and maybe with calls if my voice keeps acting up, but I do expect to stay online and keep things moving from home. If anything gets worse and I need to switch to full leave, I’ll send another note. For now please record it as me being sick but working from home for those two dates.\n\nSorry for the late-ish heads up — I was trying to see whether I’d improve overnight and clearly that was optimistic lol. Thanks for noting it.\n\nBest,\nTariq Hassan",
+      "groundTruth": {
+        "employeeName": "Tariq Hassan",
+        "employeeEmail": "tariq.hassan@greenfablemedia.com",
+        "recipientName": null,
+        "recipientEmail": "hr@greenfablemedia.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "06.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": true,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: liam.parker@brookstoneengineering.com\nFrom: eva.novak@brookstoneengineering.com\nSubject: sick leave 05/07 to 08/07\n\nHi Liam,\n\nI need to let you know I’m off sick starting 05/07 and, based on what the doctor said at the clinic, I should expect to be away until 08/07. I’m not in shape to work and won’t be available during that period.\n\nAt the moment I’m mostly trying to sleep and get this sorted, so I haven’t written a clever handover note or anything fancy, sorry. I did send a short message to the immediate project folks so they know I’m out and don’t sit waiting on me. If something urgent comes up they’ll probably need to reroute it for a few days.\n\nSince this runs longer than just a day or two, if you need a medical certificate for records I can send that once I’ve got the paperwork together. I don’t have it attached right now. Hopefully I’ll be back after 08/07 as planned, but if recovery drags on even a bit longer I’ll update you before then.\n\nSorry for the disruption.\n\nEva\nEva Novak",
+      "groundTruth": {
+        "employeeName": "Eva Novak",
+        "employeeEmail": "eva.novak@brookstoneengineering.com",
+        "recipientName": "Liam Parker",
+        "recipientEmail": "liam.parker@brookstoneengineering.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "08.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: peopleops@northcoveanalytics.com\nFrom: arjun.patel@northcoveanalytics.com\nSubject: medical leave notification - 05.07.2026 to 18.07.2026\n\nHello People Ops,\n\nI’m writing to notify you that I am on sick leave from 05.07.2026 through 18.07.2026. Unfortunately this is not something I can manage while continuing to work, so I will be fully absent for the entire period and won’t be working remotely.\n\nI have already obtained the doctor’s note and can confirm it has been provided with this notification / sent through for the record. If there is a preferred internal process beyond this email, please let me know once convenient and I’ll make sure it is completed when I’m able. At the moment I’m trying to keep admin to the minimum because I’ve been advised to rest and avoid stretching things out.\n\nI’ve also informed the relevant people on my side that I’ll be out until 18.07.2026, so there shouldn’t be confusion about my availability. If the recovery timeline changes after review, I will send an update as soon as I know more, but for now those are the dates I’ve been signed off for.\n\nApologies for the inconvenience and thanks in advance for recording this correctly.\n\nRegards,\nArjun Patel",
+      "groundTruth": {
+        "employeeName": "Arjun Patel",
+        "employeeEmail": "arjun.patel@northcoveanalytics.com",
+        "recipientName": null,
+        "recipientEmail": "peopleops@northcoveanalytics.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "18.07.2026",
+        "doctorNoteProvided": true,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    },
+    {
+      "emailText": "To: ella.richardson@cindergrove.com\nFrom: maya.haddad@cindergrove.com\nSubject: out sick today\n\nHi Ella,\n\nJust a quick note to say I’m sick today, 05.07.2026, and won’t be coming in. I was trying to convince myself I could still make it and that was... not a good plan, so I’m calling it now before the morning gets any further.\n\nIt should only be for today as far as I can tell. I’m going offline to rest and won’t be available, but if things turn into something longer I’ll send another email later or tomorrow so you’re not guessing. I also didn’t want this to look like a random no-show, hence the message even though my brain feels like soup rn.\n\nSorry for the short notice and the mess.\n\nThanks,\nMaya Haddad",
+      "groundTruth": {
+        "employeeName": "Maya Haddad",
+        "employeeEmail": "maya.haddad@cindergrove.com",
+        "recipientName": "Ella Richardson",
+        "recipientEmail": "ella.richardson@cindergrove.com",
+        "firstSickDay": "05.07.2026",
+        "lastSickDay": "05.07.2026",
+        "doctorNoteProvided": false,
+        "workFromHome": false,
+        "partialAbsenceDay": false,
+        "partialAbsenceStartTime": null,
+        "partialAbsenceEndTime": null
+      }
+    }
+  ],
+  "configs": {
+    "gt": {
+      "tier_id": "config_long_messy",
+      "tier_name": "Long Messy Configuration",
+      "general": {
+        "base_date": "05.07.2026",
+        "name_diversity": 1,
+        "p_recipient_name_null": 0.5,
+        "p_sender_name_null": 0,
+        "number_of_jsons": 70,
+        "output_format": 0
+      },
+      "scenario": {
+        "pWorkFromHome": 0.3,
+        "pOpenEndedSickness": 0.3,
+        "pVeryLongAbsence": 0.1,
+        "pPartialAbsenceDay": 0.15
+      }
+    },
+    "json_message": {
+      "general": {
+        "e_tone": 4,
+        "e_length": 5,
+        "e_structure": 3,
+        "p_noise": 1,
+        "p_signature": 1,
+        "output_format": "json",
+        "language": "English"
+      },
+      "scenario": {}
+    }
+  }
+}

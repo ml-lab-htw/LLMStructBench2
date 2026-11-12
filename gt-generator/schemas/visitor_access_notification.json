@@ -1,0 +1,124 @@
+{
+  "title": "visitor_access_notification_batch",
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "items": {
+        "title": "visitor_access_notification",
+        "type": "object",
+        "properties": {
+          "sender": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "email": { "type": "string", "format": "email" }
+            },
+            "required": ["name", "email"],
+            "additionalProperties": false
+          },
+          "visit": {
+            "type": "object",
+            "properties": {
+              "who": {
+                "type": "object",
+                "properties": {
+                  "visitor": { "type": "string" },
+                  "id": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "enum": ["passport", "id_card", "drivers_license"]
+                      },
+                      "last4": {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}$"
+                      }
+                    },
+                    "required": ["type", "last4"],
+                    "additionalProperties": false
+                  }
+                },
+                "required": ["visitor", "id"],
+                "additionalProperties": false
+              },
+              "details": {
+                "type": "object",
+                "properties": {
+                  "when": {
+                    "type": "object",
+                    "properties": {
+                      "date": {
+                        "type": "string",
+                        "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+                      },
+                      "time": {
+                        "type": "object",
+                        "properties": {
+                          "start": {
+                            "type": "string",
+                            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+                          },
+                          "end": {
+                            "type": "string",
+                            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+                          }
+                        },
+                        "required": ["start", "end"],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": ["date", "time"],
+                    "additionalProperties": false
+                  },
+                  "access": {
+                    "type": "object",
+                    "properties": {
+                      "escort": {
+                        "type": "object",
+                        "properties": {
+                          "required": {
+                            "type": "boolean",
+                            "description": "Whether the visitor requires an assigned or continuing personal escort during the visit. This is independent of individual area access modes such as escorted entry through a lobby."
+                          },
+                          "name": { "type": ["string", "null"] }
+                        },
+                        "required": ["required", "name"],
+                        "additionalProperties": false
+                      },
+                      "areas": {
+                        "type": "array",
+                        "minItems": 1,
+                        "maxItems": 4,
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "area": { "type": "string" },
+                            "mode": { "type": "string", "enum": ["escorted", "unescorted"] }
+                          },
+                          "required": ["area", "mode"],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": ["escort", "areas"],
+                    "additionalProperties": false
+                  }
+                },
+                "required": ["when", "access"],
+                "additionalProperties": false
+              }
+            },
+            "required": ["who", "details"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["sender", "visit"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requests"],
+  "additionalProperties": false
+}

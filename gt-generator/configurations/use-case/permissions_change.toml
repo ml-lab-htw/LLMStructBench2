@@ -1,0 +1,87 @@
+name = "Permissions Change (Request + Decision)"
+
+# probabilities
+pDecisionEmail = 0.35
+pDecisionGranted = 0.80
+pTargetIsRequester = 0.75
+pTemporary = 0.55
+maxSystems = 3
+emailDirectionMode = "mixed" # "request_only" | "decision_only" | "mixed"
+
+
+
+name_logic = """
+Email direction:
+- If emailType = request:
+  - sender is requester:
+    - senderName = requesterName (never null)
+    - senderEmail = requesterEmail
+  - recipient is a specific access-management contact person:
+    - recipientName must be a concrete person name (never a department label, team name, or null)
+    - recipientEmail must be that person's email address
+    - do NOT use shared inboxes like access@domain, ithelp@domain, servicedesk@domain, iam@domain for recipientEmail in this use case
+
+- If emailType = decision:
+  - sender is a specific access-management contact person:
+    - senderName must be a concrete person name (never null, never a department label)
+    - senderEmail must be that person's email address
+  - recipient is requester:
+    - recipientEmail = requesterEmail
+    - recipientName = requesterName
+
+Target logic:
+- With probability pTargetIsRequester:
+  - target == requester
+- Otherwise:
+  - target is another employee
+"""
+
+date_logic = """
+- startDate must be on or after base_date.
+- If durationType = temporary:
+  - endDate must be 1–60 days after startDate.
+- If durationType = permanent:
+  - endDate must be null.
+- Dates use DD.MM.YYYY.
+"""
+
+use_case_logic = """
+Email type (direction control):
+- If emailDirectionMode = "request_only":
+  - emailType must always be "request".
+- If emailDirectionMode = "decision_only":
+  - emailType must always be "decision".
+- If emailDirectionMode = "mixed":
+  - emailType = "decision" with probability pDecisionEmail; otherwise "request".
+
+
+Decision rules:
+- If emailType = request:
+  - decisionStatus must be null.
+- If emailType = decision:
+  - decisionStatus = granted with probability pDecisionGranted, else denied.
+
+Systems:
+- systems length must be 1..maxSystems.
+- Each system must include:
+  - systemName (e.g., Jira, SAP, GitLab, Salesforce, Workday, ServiceNow)
+  - currentAccessLevel (e.g., None, Viewer, User)
+  - requestedAccessLevel (e.g., User, Contributor, Admin)
+
+Request semantics:
+- Always a modification of access (change from currentAccessLevel to requestedAccessLevel).
+- Do NOT include new account creation or password resets.
+"""
+
+use_case_parameters = """
+- emailDirectionMode: controls email direction
+  - "request_only": only permission requests
+  - "decision_only": only granted/denied responses
+  - "mixed": mix of both (uses pDecisionEmail)
+- pDecisionEmail: probability the email is a decision when mode = mixed
+- pDecisionGranted: probability a decision is granted
+- pTargetIsRequester: probability requester == target
+- pTemporary: probability durationType = temporary
+- maxSystems: max number of systems per email
+"""
+

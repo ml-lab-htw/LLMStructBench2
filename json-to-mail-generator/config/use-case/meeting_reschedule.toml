@@ -1,0 +1,159 @@
+use_case_name = "Meeting Reschedule Emails"
+use_case_sentance = "emails between employees (or an employee and a department mailbox) to reschedule or cancel a meeting, sometimes proposing alternative time slots, and handling virtual vs in-person details"
+use_case_direction = "between internal coworkers or an internal department mailbox and an employee (either side can be the sender)"
+
+use_case_fields = """
+Interpret and include all relevant fields from the JSON object:
+
+- sentFrom (sender information)
+  - senderName: Full name of the sender. May be null (department mailbox).
+  - senderEmail: Sender email address (used in the From: line).
+  - department: Sender department/team; use to ground voice and signature.
+  - company: Company name; must appear verbatim in the emailText somewhere (signature/footer/header).
+
+- sentTo (recipient information)
+  - recipientName: Full name of the recipient. May be null (department mailbox).
+  - recipientEmail: Recipient email address (used in the To: line).
+  - department: Recipient department/team; can be referenced.
+  - company: Same company name as sender; must appear verbatim in the emailText somewhere.
+
+- meetingId: Stable meeting identifier; MUST be included in every email (e.g., “Meeting ID: …” or “Ref: …”). Do not omit it.
+- meetingTitle: Meeting subject/title; should appear clearly (subject line and/or body).
+- attendees: List of attendee names (display names only); optionally mention “others invited” or list a few names. Do NOT turn this into a full roster every time.
+
+- oldStart (original date/time)
+  - date/time: The previous scheduled slot; should be referenced clearly so the reschedule makes sense.
+
+- isCancelled:
+  - If true: the email must explicitly state that the meeting or booking is cancelled / is being cancelled.
+  - Good natural patterns include:
+    - "The meeting has been cancelled."
+    - "We are cancelling this session."
+    - "This booking is cancelled."
+  - If the recipient is an operational mailbox (for example Facilities), the email may additionally ask them to cancel the room setup / booking / invite, but only AFTER clearly stating the cancellation as a fact.
+  - If false: do not describe the meeting as cancelled.
+
+- newDateStatus:
+  - "confirmed": state the new fixed slot (newStart) clearly.
+  - "proposed": present the options from proposedStarts and make clear the time is not final yet.
+  - "none": only for cancellations; do not invent a replacement slot.
+
+- newStart:
+  - When newDateStatus="confirmed": must be mentioned as the new slot.
+  - Otherwise: do not mention a confirmed new time.
+
+- proposedStarts:
+  - When newDateStatus="proposed": include all options (or at minimum all dates/times) clearly.
+  - Otherwise: do not mention extra options.
+
+- isVirtual / physicalLocation / zoomLink / linkChanged:
+  - If virtual: include the Zoom link in the body when it exists; if linkChanged=true, explicitly note the link changed.
+  - If in-person: include the physical location; do not mention Zoom links or link changes.
+  - Do NOT output raw JSON field names.
+
+- recipientAction:
+  - "confirm_by_reply": ask the recipient to reply with their preference or confirm whether a proposed slot works.
+  - "rsvp_on_invite": ask the recipient to accept/decline or otherwise respond on the updated calendar invite.
+  - "none": do not ask for a reply, confirmation, RSVP, or invite response.
+
+Important: These field names (sentFrom, sentTo, meetingId, meetingTitle, oldStart, newStart, proposedStarts, isVirtual, zoomLink, physicalLocation, newDateStatus, isCancelled, recipientAction, linkChanged) must NEVER appear verbatim in emailText.
+"""
+
+use_case_logic = """
+Content & realism rules (specific to this use case)
+
+1) Core intent:
+   - Make it clear what meeting is being moved (use meeting title).
+   - Reference the previous slot (date + time) so the recipient can orient themselves.
+   - Then either:
+     a) provide the new confirmed slot, or
+     b) provide multiple options and ask which works, or
+     c) cancel the meeting.
+
+2) Subject line rules:
+   - Use one subject line only.
+   - Often include the meeting title or a shorthand (“Sync”, “Catch-up”, “Review”).
+   - Optional “Re:” for realism.
+
+3) Cancellation handling:
+   - If the meeting is cancelled:
+     - Say it’s being cancelled and optionally give a light reason (“a conflict came up”, “we’ll regroup”).
+     - Do not include a replacement time.
+     - Do not ask for confirmation or RSVP.
+
+4) Confirmed reschedule:
+   - If newDateStatus="confirmed":
+     - State the new date/time clearly and naturally.
+     - If recipientAction="rsvp_on_invite": ask the recipient to accept/decline or respond on the updated invite.
+     - If recipientAction="none": treat it as informational only and do not ask for a reply.
+
+5) Proposal reschedule:
+   - If newDateStatus="proposed":
+     - List all proposed options clearly (bullets or inline).
+     - Make it clear the new time is not final yet.
+     - recipientAction must be expressed as a reply-based action:
+       ask the recipient to reply with their preference / say which option works / confirm by reply.
+     - Do NOT ask them to RSVP on a calendar invite in this state.
+
+6) Virtual vs in-person:
+   - Virtual:
+     - Include the Zoom link naturally.
+     - If the link changed, mention it explicitly (e.g., “new link below”).
+   - In-person:
+     - Include the location (room/floor/building).
+     - Do not mention online links.
+
+7) Meeting ID usage (hard rule):
+   - The meeting identifier MUST appear in every email.
+   - Format naturally: “Meeting ID: …” or “Ref: …” (do not use JSON key names).
+
+
+8) Attendees handling:
+   - Do not dump the full list every time.
+   - Sometimes reference a few names (“Looping in Alex and Priya as well”) or “the rest of the group”.
+
+9) Date rendering:
+   - You may rewrite dates/times into natural formats (“11 Jan”, “11.01”, “Tue 11/01 at 14:30”),
+     but preserve the exact calendar meaning from the ground truth.
+
+10) Company name visibility (exact match):
+    - The full company name string from the JSON (including legal suffixes like “Inc.”, “Ltd.”, “GmbH”, “LLC”) must appear verbatim somewhere in the emailText.
+    - Do not abbreviate or alter it.
+
+11) Department visibility (hard requirement):
+    - If sentFrom.department is not null, it MUST be referenced at least once in the emailText
+      (e.g., in the signature, sender description, or opening line).
+    - If sentTo.department is not null, it MUST ALSO be referenced at least once in the emailText
+      (e.g., “looping in the <department> team”, “for <department>”, “Hi <department> team” when recipientName is null).
+    - If both departments are present, BOTH must be referenced at least once.
+    - The reference must be natural (no labels like “Department:”).
+    - This requirement applies regardless of email length.
+
+
+
+12) Schema hygiene:
+    - Do NOT include any JSON key names or snake_case identifiers in emailText.
+    - Forbidden examples include (but are not limited to):
+      sentFrom, sentTo, meetingId, meetingTitle, oldStart, newStart, proposedStarts,
+      isVirtual, zoomLink, physicalLocation, newDateStatus, isCancelled,
+      recipientAction, linkChanged.
+
+
+13) Name rendering (hard rule):
+    - If the sender name is not null, you MUST render it as a full name in the email body/signature:
+        - Convert identifiers like "linda.wilson" to "Linda Wilson" (replace separators '.' '_' '-' with spaces, then Title Case).
+        - Do not drop the last name.
+    - every name from the json must appear at least once in the mail address, the body or the signature.
+    - You may still use first name only in follow-up sentences, but the full name must appear at least once.
+
+Self-check before finalizing:
+    - Verify sentTo.department (if not null) is explicitly referenced in the email text.
+    - If missing, rewrite the email and include it naturally once.
+
+...
+"""
+
+use_case_parameters = """
+# No additional mail-generation parameters beyond the shared base parameters.
+# (Tone/length/structure/noise/signature are controlled by the base template parameters.)
+"""

@@ -1,0 +1,2444 @@
+{
+  "scenario": "borrowed_item_reminder",
+  "run_name": "D5",
+  "total_cases": 79,
+  "cases": [
+    {
+      "emailText": "To: amina.diallo@lumenforge.ai\nFrom: tools.room@lumenforge.ai\nSubject: Re: thermal camera + calibration kit still out\n\nHi Amina,\n\nTrying to close the loop on a couple of Field Engineering items that are still checked out under your name at LumenForge Robotics.\n\nWhat I have here is:\n- 1 Thermal Imaging Camera, checked out on 18.06.2026, originally due back 03.07.2026\n- 1 Calibration Toolkit, checked out on 20.06.2026, originally due back 01.07.2026\n\nBoth are now outstanding past the original return dates. We noted the extension on our side, so the revised return deadline is 14.07.2026.\n\nAlso, there is a late charge attached to this checkout now: USD 86, payable by 17.07.2026. Admin will clear it once payment posts; if there’s something we missed and the gear was already dropped off, just send over a quick note and we’ll reconcile it. Happens.\n\nPlease return the camera and toolkit to the equipment room on the ground floor, or leave them with reception if you’re coming in after hours and they’ll log it for us in the morning. If either item is still needed for a live site job, let us know before end of day so we can update the record instead of chasing you again.\n\nSorry for the nag, but we’ve had a queue on thermal gear this week and another team is waiting on this unit.\n\nThanks,\nMarta\nEquipment Control\nLumenForge Robotics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Amina Diallo",
+          "recipientEmail": "amina.diallo@lumenforge.ai",
+          "department": "Field Engineering",
+          "company": "LumenForge Robotics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Thermal Imaging Camera",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          },
+          {
+            "itemName": "Calibration Toolkit",
+            "quantity": 1,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "14.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 86,
+        "feeDueDate": "17.07.2026"
+      }
+    },
+    {
+      "emailText": "To: hiro.tanaka@northquarrysystems.com\nFrom: itassets@northquarrysystems.com\nSubject: Quick reminder before this week’s returns\n\nHi Hiro,\n\nSmall heads-up from the asset side at NorthQuarry Systems — just checking in before the due dates roll around for a couple of IT Operations items.\n\nI’ve got these logged to you:\n\n• 1 Laptop Docking Station — picked up 29.06.2026, due on 05.07.2026\n• 1 Spare Access Badge — picked up 27.06.2026, due on 12.07.2026\n\nNo issue on our end, this is only a reminder so they make it back to the right place on time. The dock can go to the IT service desk on level 2, and the spare badge should be handed either to Security or the front reception counter so it gets deactivated properly. Please don’t leave the badge in an envelope on a desk somewhere; we’ve lost track of a few that way, not ideal.\n\nIf you still need either item for ongoing work, send us a quick reply before the listed date and we can note it. Otherwise, if you’re already planning to bring them in, you can ignore this and we’ll close the checkout once received.\n\nThanks — appreciate it.\n\nKen\nIT Asset Desk\nNorthQuarry Systems",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Hiro Tanaka",
+          "recipientEmail": "hiro.tanaka@northquarrysystems.com",
+          "department": "IT Operations",
+          "company": "NorthQuarry Systems"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Laptop Docking Station",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "05.07.2026"
+          },
+          {
+            "itemName": "Spare Access Badge",
+            "quantity": 1,
+            "borrowedDate": "27.06.2026",
+            "expectedReturnDate": "12.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: logistics@verdantaxislabs.com\nFrom: labassets@verdantaxislabs.com\nSubject: FW: return of analyzer / antennas\n\nHello,\n\nSending this to the Logistics mailbox because we don’t have a named contact attached on the checkout, and I’m trying to get two lab items back onto the shelf at Verdant Axis Labs.\n\nCurrent record shows:\n- 1 Portable Spectrum Analyzer, taken on 06.06.2026, first return date was 18.06.2026\n- 2 RF Test Antennas, taken on 09.06.2026, first return date was 29.06.2026\n\nThese are still out from the original dates, but we’ve put in an extension and are not adding any charge at the moment. New deadline is 11.07.2026. So, please use that date as the cut-off and have everything sent back to the test equipment room, or at minimum dropped with reception clearly marked for Lab Assets. If couriering internally, put my name on it because otherwise it tends to wander for a day or two.\n\nMostly we just need confirmation of where the gear is. If the analyzer is still being used for a field shipment or validation run, a one-line reply is enough. If it has already been returned and this crossed in transit, let me know and I’ll correct the log manually. Our inventory sheet is a bit fussy, sorry.\n\nAppreciate the help.\n\nNadia\nLab Assets / Inventory\nVerdant Axis Labs",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "logistics@verdantaxislabs.com",
+          "department": "Logistics",
+          "company": "Verdant Axis Labs"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Portable Spectrum Analyzer",
+            "quantity": 1,
+            "borrowedDate": "06.06.2026",
+            "expectedReturnDate": "18.06.2026"
+          },
+          {
+            "itemName": "RF Test Antenna",
+            "quantity": 2,
+            "borrowedDate": "09.06.2026",
+            "expectedReturnDate": "29.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "11.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: sofia.herrera@cobaltreefmedia.com\nFrom: gearroom@cobaltreefmedia.com\nSubject: mic kits + light panel return reminder\n\nHey Sofía,\n\nJust a note from the gear room at Cobalt Reef Media before the next round of Production bookings stacks up.\n\nYou currently have:\n- 2 Wireless Microphone Kits, collected 01.07.2026, scheduled back on 06.07.2026\n- 1 Portable LED Light Panel, collected 30.06.2026, scheduled back on 09.07.2026\n\nNothing wrong here — this is just the usual reminder in advance so the handoff doesn’t get missed. When you’re done, please bring the mic kits and the light panel back to the equipment cage, or leave them at studio reception if you wrap after the gear room closes. Please make sure the light panel comes back with the power lead as well; people forget that all the time and then we spend half the day hunting cables. tiny rant, sorry.\n\nIf one of the kits is still tied to an active shoot, reply and say which one, and we’ll note it rather than pinging again.\n\nThanks a lot,\nJess\nEquipment Room\nCobalt Reef Media",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Sofía Herrera",
+          "recipientEmail": "sofia.herrera@cobaltreefmedia.com",
+          "department": "Production",
+          "company": "Cobalt Reef Media"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Wireless Microphone Kit",
+            "quantity": 2,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "06.07.2026"
+          },
+          {
+            "itemName": "Portable LED Light Panel",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "09.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: luca.bianchi@auroragridenergy.com\nFrom: stores@auroragridenergy.com\nSubject: Return needed: safety gear and test tools\n\nHi Luca,\n\nI’m writing from central stores because we still show several Grid Maintenance items checked out to you at AuroraGrid Energy, and the original return dates have all gone by.\n\nThe list on my side is:\n- 1 Voltage Tester — borrowed 14.06.2026, original return date 28.06.2026\n- 1 Arc Flash Face Shield — borrowed 16.06.2026, original return date 04.07.2026\n- 1 Insulated Tool Set — borrowed 15.06.2026, original return date 22.06.2026\n\nWe’ve already updated the file with an extended return window, so the revised date for getting these back is 23.07.2026. Please work to that date and return everything to the maintenance stores counter. If you’re off-site when finished, reception can accept the face shield and tester, but the insulated tool set really should come straight to stores so we can inspect it before reissue.\n\nThere is also a late-use charge on this checkout: EUR 41.5, due by 19.07.2026. That gets handled separately from the physical return, so even if the items come back sooner, please still make sure the charge is cleared unless Finance has already advised otherwise.\n\nIf any of this kit is still locked into a live outage job, send me a quick update with expected handback and I’ll note it. I’m not trying to be difficult, we just have limited stock and another crew asked for the tester this morning.\n\nThanks,\nPaolo R.\nStores & Asset Control\nAuroraGrid Energy",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Luca Bianchi",
+          "recipientEmail": "luca.bianchi@auroragridenergy.com",
+          "department": "Grid Maintenance",
+          "company": "AuroraGrid Energy"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Voltage Tester",
+            "quantity": 1,
+            "borrowedDate": "14.06.2026",
+            "expectedReturnDate": "28.06.2026"
+          },
+          {
+            "itemName": "Arc Flash Face Shield",
+            "quantity": 1,
+            "borrowedDate": "16.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          },
+          {
+            "itemName": "Insulated Tool Set",
+            "quantity": 1,
+            "borrowedDate": "15.06.2026",
+            "expectedReturnDate": "22.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "23.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 41.5,
+        "feeDueDate": "19.07.2026"
+      }
+    },
+    {
+      "emailText": "To: diego.fernandez@lakesideprintmedia.com\nFrom: Equipment Room <equipment.room@lakesideprintmedia.com>\nSubject: Re: quick check on the photo meter + printer key\n\nHi Diego,\n\nJust chasing this before the week gets too cluttered.\n\nWe still have two Studio Operations items showing out under your name at Lakeside Print Media:\n- 1 Photo Light Meter — taken on 27.06.2026, due back on 10.07.2026\n- 1 Large Format Printer Key — taken on 29.06.2026, due back on 16.07.2026\n\nNothing dramatic here, this is just a reminder ahead of the dates. If you're finished with either one earlier, could you drop them to the equipment room by the print floor reception? That helps us avoid the usual last-minute scramble when someone else needs the same gear.\n\nIf the light meter is still in active use for a shoot setup, no issue, just send me a quick note so I can mark it. Same for the printer key. We mainly need visibility because access items tend to wander and then everybody swears they returned them :) You know how it goes.\n\nAlso, tiny favor: when you bring back the key, please hand it directly to someone on the desk instead of leaving it in the tray. We had one nearly disappear last month, not ideal.\n\nThanks — appreciate it.\n\nMarta\nStudio Equipment Desk\nLakeside Print Media",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Diego Fernández",
+          "recipientEmail": "diego.fernandez@lakesideprintmedia.com",
+          "department": "Studio Operations",
+          "company": "Lakeside Print Media"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Photo Light Meter",
+            "quantity": 1,
+            "borrowedDate": "27.06.2026",
+            "expectedReturnDate": "10.07.2026"
+          },
+          {
+            "itemName": "Large Format Printer Key",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "16.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: facilities@copperleafresidences.com\nFrom: Building Admin Desk <admin.support@copperleafresidences.com>\nSubject: FW: return timing for access key and programmer\n\nHello,\n\nSending a follow-up from the admin side because we still have two Facilities items at CopperLeaf Residences showing beyond the original return dates.\n\nOn record we have:\n- 1 Boiler Room Access Key, checked out on 18.06.2026, originally due back 26.06.2026\n- 1 Thermostat Programmer, checked out on 21.06.2026, originally due back 04.07.2026\n\nPer the latest note, we have extended the return deadline to 20.07.2026. Please make sure both items are brought back to the facilities office or signed in with front reception by end of day on that date. If someone else on the team is holding them, that's fine, but we do need them physically returned or at least accounted for properly this time.\n\nAlso, there is a late charge pending for this checkout: $35, payable by 08.07.2026. This is just the standard administrative charge for the delay, nothing personal. If payment is already in process, feel free to ignore that part and send over a quick confirmation so we can stop pestering everybody.\n\nOne more thing, and sorry, slightly annoying admin detail: if the boiler room key is dropped after hours, please do not leave it loose in the mailbox slot. Put it in an envelope marked for the building office. We had a similar key turn up in the wrong drawer last quarter, complete mess.\n\nThanks for sorting it.\n\nR. Cole\nBuilding Administration\nCopperLeaf Residences",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "facilities@copperleafresidences.com",
+          "department": "Facilities",
+          "company": "CopperLeaf Residences"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Boiler Room Access Key",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "26.06.2026"
+          },
+          {
+            "itemName": "Thermostat Programmer",
+            "quantity": 1,
+            "borrowedDate": "21.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "20.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 35,
+        "feeDueDate": "08.07.2026"
+      }
+    },
+    {
+      "emailText": "To: arjun.malhotra@silversprucetelecom.com\nFrom: Field Tools Desk <toolsdesk@silversprucetelecom.com>\nSubject: quick reminder before the splicing kit date comes up\n\nHi Arjun,\n\nBit of a messy one from me because I'm clearing the tracker before lunch.\n\nFor the Network Deployment team at SilverSpruce Telecom, I still have the following signed out to you:\n- 1 Splicing Tool Kit — collected on 03.07.2026, due on 14.07.2026\n- 1 Optical Power Meter — collected on 01.07.2026, due on 26.07.2026\n\nThis is only a return reminder before the due dates roll around. If you are done with the splicing kit first, you can send that back separately rather than waiting and returning both together. In fact that probably helps us more, because kits get requested constantly and somehow there are never enough of them when crews ask at 7:30 in the morning.\n\nPlease drop any completed item back to the field tools counter on level 1, or hand it to stores if you're coming in through the loading side. If the optical meter is still needed for testing, all good, just keep the case and leads together when you return it — we've had meters come back minus one cable, then everyone spends 20 mins looking at each other.\n\nNo action beyond the normal return needed right now, just wanted to flag the dates while they are still coming up and not buried under ten other emails.\n\nThanks,\nJen\nField Tools Desk\nSilverSpruce Telecom",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Arjun Malhotra",
+          "recipientEmail": "arjun.malhotra@silversprucetelecom.com",
+          "department": "Network Deployment",
+          "company": "SilverSpruce Telecom"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Splicing Tool Kit",
+            "quantity": 1,
+            "borrowedDate": "03.07.2026",
+            "expectedReturnDate": "14.07.2026"
+          },
+          {
+            "itemName": "Optical Power Meter",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "26.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: noura.benali@crystalforgeglass.com\nFrom: Shop Floor Equipment Control <equipment.control@crystalforgeglass.com>\nSubject: face shield / logger return - please by 19 July\n\nHi Noura,\n\nI meant to send this yesterday, sorry.\n\nWe still show two Kiln Operations items out on your checkout record at CrystalForge Glass, and both are now beyond the original return dates:\n- 1 Heat-Resistant Face Shield — taken on 14.06.2026, original return date 24.06.2026\n- 1 Annealing Temperature Logger — taken on 16.06.2026, original return date 02.07.2026\n\nWe've updated the return window and can allow you until 19.07.2026 to bring them back. Please return them to the equipment cage beside the hot shop office, or leave them with the shift coordinator if you're coming off-hours. As of now we're not adding any charge for the delay — consider this a courtesy extension — but we do need the gear back by the revised date so it can be checked, cleaned, and put back into circulation.\n\nIf the face shield has any visible wear or the logger was used near a hotter cycle than usual, just mention it when dropping them off. Doesn't have to be a full report, even a scribbled note is enough. It saves us from guessing whether something needs inspection before the next person takes it.\n\nPlease also avoid leaving the logger on a bench in the annealing area \"for someone to grab later\". That keeps happening, and then naturally nobody knows whose someone that was.\n\nThanks for taking care of it.\n\nMila\nEquipment Control\nCrystalForge Glass",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Noura Benali",
+          "recipientEmail": "noura.benali@crystalforgeglass.com",
+          "department": "Kiln Operations",
+          "company": "CrystalForge Glass"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Heat-Resistant Face Shield",
+            "quantity": 1,
+            "borrowedDate": "14.06.2026",
+            "expectedReturnDate": "24.06.2026"
+          },
+          {
+            "itemName": "Annealing Temperature Logger",
+            "quantity": 1,
+            "borrowedDate": "16.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "19.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: admin@harborvieweducation.org\nFrom: Campus Office Support <office.support@harborvieweducation.org>\nSubject: Re: AV / cabinet key return dates coming up\n\nHello,\n\nJust a friendly nudge from campus support for the Administration side at HarborView Education.\n\nWe currently have these items still signed out:\n- 1 Lecture Hall Microphone — checked out on 04.07.2026, due on 06.07.2026\n- 1 Tablet Charging Cabinet Key — checked out on 02.07.2026, due on 12.07.2026\n\nPlease return each item to the main reception desk once it's no longer needed. If the microphone is being used for a session that runs close to the due date, that's okay, just make sure it comes back promptly afterward and isn't left in the hall AV drawer, because those drawers become black holes. The cabinet key can be handed over in a labeled envelope if no one from the office is free when you stop by.\n\nMostly this is just us trying to keep a clean trail before the next round of room bookings and device distribution starts. Small things, yes, but they cause outsized chaos when missing, esp the key. If someone else in the office has them at the moment, no problem — please just pass this along so they know the return dates coming up.\n\nThank you,\nLena\nCampus Office Support\nHarborView Education",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "admin@harborvieweducation.org",
+          "department": "Administration",
+          "company": "HarborView Education"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Lecture Hall Microphone",
+            "quantity": 1,
+            "borrowedDate": "04.07.2026",
+            "expectedReturnDate": "06.07.2026"
+          },
+          {
+            "itemName": "Tablet Charging Cabinet Key",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "12.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: tariq.hassan@obsidianfreight.com\nFrom: yard.assets@obsidianfreight.com\nSubject: Re: still waiting on the Cross-Dock gear\n\nHi Tariq,\n\nNeed to chase this up again from the equipment side at Obsidian Freight.\n\nWe still have two items showing out under your name from Cross-Dock Operations:\n- 1 Forklift Battery Tester, checked out on 12.06.2026, originally due back 18.06.2026\n- 1 Dock Door Remote, checked out on 22.06.2026, originally due back 30.06.2026\n\nBoth are now outstanding past the original dates. We’ve updated the return deadline and need both items back no later than 18.07.2026. If they’re already sitting in the dock office or with another shift lead, just reply and say where, because right now the log still has them with you.\n\nPlease drop them at the equipment cage by the yard office, or hand them to the shift admin so they can book them back in. Small thing but the battery tester is being requested by another crew this week.\n\nAlso, there is a late charge attached on this one: USD 64.50. That needs to be cleared by 24.07.2026. Admin will tie it off once the return is processed, but until then it stays open on the record.\n\nThanks — appreciate you sorting it.\n\nMarta\nAsset Control\nObsidian Freight",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Tariq Hassan",
+          "recipientEmail": "tariq.hassan@obsidianfreight.com",
+          "department": "Cross-Dock Operations",
+          "company": "Obsidian Freight"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Forklift Battery Tester",
+            "quantity": 1,
+            "borrowedDate": "12.06.2026",
+            "expectedReturnDate": "18.06.2026"
+          },
+          {
+            "itemName": "Dock Door Remote",
+            "quantity": 1,
+            "borrowedDate": "22.06.2026",
+            "expectedReturnDate": "30.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "18.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 64.5,
+        "feeDueDate": "24.07.2026"
+      }
+    },
+    {
+      "emailText": "To: mila.petrovic@greenhollowagri.com\nFrom: field.equipment@greenhollowagri.com\nSubject: quick reminder before the sensor returns come up\n\nHi Mila,\n\nJust sending a reminder from the equipment room at GreenHollow Agri before the return dates sneak up on us.\n\nWe still have the following listed with your Field Research kit:\n\n- 2 Soil Moisture Sensors, picked up on 28.06.2026, due back on 07.07.2026\n- 1 Handheld Weather Station, picked up on 29.06.2026, due back on 20.07.2026\n\nCould you send them back to the field equipment counter by those dates, or let us know if they’re being transferred to another researcher so we can update the log? The sensors have the earlier turnaround, so those are the main ones we’re watching first. The weather station can come later, by 20 July.\n\nIf you’re coming in from a site visit, reception can also take the handoff and we’ll collect from there. No paperwork drama, just note your name on the tray because things go walkabout sometimes.\n\nThanks for keeping it tidy.\n\nLena\nField Stores\nGreenHollow Agri",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Mila Petrović",
+          "recipientEmail": "mila.petrovic@greenhollowagri.com",
+          "department": "Field Research",
+          "company": "GreenHollow Agri"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Soil Moisture Sensor",
+            "quantity": 2,
+            "borrowedDate": "28.06.2026",
+            "expectedReturnDate": "07.07.2026"
+          },
+          {
+            "itemName": "Handheld Weather Station",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "20.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: operations@whitelanternmuseums.org\nFrom: facilities@whitelanternmuseums.org\nSubject: FW: museum access items still out\n\nHello,\n\nFollowing up from Facilities at White Lantern Museums because two items signed out by the Operations team are still showing as not returned.\n\nThe list we have is:\n- 1 Exhibit Case Key, taken on 19.06.2026, with an original return date of 27.06.2026\n- 1 Portable Humidity Meter, taken on 20.06.2026, with an original return date of 01.07.2026\n\nAs of this morning they’re both still open in the register. We’ve put in an extension and need them back by 10.07.2026. Please send them to the main facilities desk behind collections receiving, or if easier, have Security log the handover and we’ll collect. Either works.\n\nAt the moment we are not adding any charge for the delay — this is just a courtesy extension so we can close the loop without more back-and-forth. If the key is circulating between exhibit prep and floor staff, could someone in Operations confirm who physically has it? Same for the meter. We keep losing time on these because the shared mailbox gets the note but not the location, sorry, bit of a broken process.\n\nA quick reply is enough if return is happening today.\n\nThanks,\nNora Pike\nFacilities & Building Access\nWhite Lantern Museums",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "operations@whitelanternmuseums.org",
+          "department": "Operations",
+          "company": "White Lantern Museums"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Exhibit Case Key",
+            "quantity": 1,
+            "borrowedDate": "19.06.2026",
+            "expectedReturnDate": "27.06.2026"
+          },
+          {
+            "itemName": "Portable Humidity Meter",
+            "quantity": 1,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "10.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: ren.ito@sterlingwavecapital.com\nFrom: workplace.support@sterlingwavecapital.com\nSubject: meeting room tablet return coming up\n\nHi Ren,\n\nSmall reminder from Workplace Services at SterlingWave Capital.\n\nWe have one Meeting Room Tablet checked out to you, collected on 01.07.2026, and it’s due back on 11.07.2026. When you’re done with it, please bring it to the reception-side service cabinet on level 2 so we can reassign it for the next room setup.\n\nNo issue at all, just trying to stay ahead of the room inventory before next week gets busy. If it’s already been handed to someone from office support, let me know the name and I’ll fix the record. These tablets tend to bounce around a bit once installs start.\n\nAppreciate it,\nDev\nWorkplace Support\nSterlingWave Capital",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Ren Ito",
+          "recipientEmail": "ren.ito@sterlingwavecapital.com",
+          "department": "Workplace Services",
+          "company": "SterlingWave Capital"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Meeting Room Tablet",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "11.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: gabriela.silva@ironrootmining.com\nFrom: safety.assets@ironrootmining.com\nSubject: please clear outstanding safety gear return\n\nHi Gabriela,\n\nI’m writing from the gear room at IronRoot Mining because we still have several Safety items marked out on your record and they need to be closed out asap.\n\nCurrent list:\n- 1 Gas Detector, collected 10.06.2026, original return date 16.06.2026\n- 1 Cap Lamp Charger, collected 18.06.2026, original return date 29.06.2026\n- 1 Blast Area Radio, collected 20.06.2026, original return date 04.07.2026\n\nAll three are now beyond the original dates. We’ve already extended the return window to 15.07.2026, and that’s the updated cutoff we need you to work to. Please bring the items back to the safety equipment room at the main admin building, or leave them with dispatch for signed transfer if you’re coming off shift late. If any of this kit has been moved to another supervisor, just tell us who has it; right now it still sits under your checkout.\n\nThere is also an open late charge on the file for 88.8, shown as EUR 88.80, with payment due by 09.07.2026. Finance asked us to mention it in the reminder so nobody gets surprised later. Return of the equipment and payment handling are tracked separately, even though yes, I know that’s annoyingly clunky.\n\nPlease reply with either: returning today / returning by 15.07 / already transferred. Anything clear is fine.\n\nthanks,\nMarcos Vale\nSafety Stores\nIronRoot Mining",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Gabriela Silva",
+          "recipientEmail": "gabriela.silva@ironrootmining.com",
+          "department": "Safety",
+          "company": "IronRoot Mining"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Gas Detector",
+            "quantity": 1,
+            "borrowedDate": "10.06.2026",
+            "expectedReturnDate": "16.06.2026"
+          },
+          {
+            "itemName": "Cap Lamp Charger",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "29.06.2026"
+          },
+          {
+            "itemName": "Blast Area Radio",
+            "quantity": 1,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "15.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 88.8,
+        "feeDueDate": "09.07.2026"
+      }
+    },
+    {
+      "emailText": "To: engineering@violetpeaksoftware.com\nFrom: Asset Room <assets@violetpeaksoftware.com>\nSubject: quick nudge on the device kit + SSDs\n\nHi there,\n\nSending a reminder over to the Engineering team at VioletPeak Software before these checkouts sneak up on us.\n\nWe still have the following listed under your group:\n- 1 Test Device Kit, checked out on 30.06.2026, scheduled back on 06.07.2026\n- 2 Portable SSDs, checked out on 01.07.2026, scheduled back on 17.07.2026\n\nIf the kit has already made its way back and I just haven’t seen the handoff logged yet, ignore this and we’ll sort it out on our side. Otherwise, could someone from Engineering drop the Test Device Kit at the IT equipment desk as soon as practical, and return the two SSDs by 17 July at the latest? If you still need either item for test work, just reply before the due date and we can check whether an extension is possible.\n\nNot trying to be fussy, we just have a few overlapping reservations this month and the shared pool is getting thin. Also, for the SSDs, please make sure they’re labeled or packed together when they come back so intake doesn’t split them by mistake. That happened once last quarter and it was a whole thing.\n\nThanks much,\nMara\nAsset Room\nVioletPeak Software",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "engineering@violetpeaksoftware.com",
+          "department": "Engineering",
+          "company": "VioletPeak Software"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Test Device Kit",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "06.07.2026"
+          },
+          {
+            "itemName": "Portable SSD",
+            "quantity": 2,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "17.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: hana.kim@redmesaarchaeology.org\nFrom: Lab Equipment Coordination <equipment@redmesaarchaeology.org>\nSubject: Re: return follow-up for field lab equipment\n\nHi Hana,\n\nI’m following up from Lab Equipment Coordination at RedMesa Archaeology about two items still showing as out with you from the Field Lab.\n\nOur log shows:\n- 1 Artifact Photography Light, taken on 13.06.2026, originally due back 21.06.2026\n- 1 Portable Microscope, taken on 17.06.2026, originally due back 03.07.2026\n\nBoth are now beyond the original return dates. Per the extension we noted, the revised deadline is 12.07.2026. Please return both items to the Field Lab intake bench or, if you’re coming in after hours, leave them with reception in a sealed equipment tote and email us so we can mark it.\n\nAlso, there is a late charge currently pending for this checkout: USD 142.20. Please arrange payment by 19.07.2026. This is just the admin side of the extension process, not a disciplinary note or anything dramatic. If there’s an active dig handoff, transport issue, or the microscope is still needed for catalog verification, let me know today so I can note that before finance starts nudging me again.\n\nOne small ask: when the light comes back, include the power adapter. Last time with a similar unit the adapter got separated and it took forever to find. If you’ve already returned one of the items and this message crossed in transit, sorry about the duplicate chase.\n\nThanks,\nLeena Ortiz\nLab Equipment Coordination\nRedMesa Archaeology",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Hana Kim",
+          "recipientEmail": "hana.kim@redmesaarchaeology.org",
+          "department": "Field Lab",
+          "company": "RedMesa Archaeology"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Artifact Photography Light",
+            "quantity": 1,
+            "borrowedDate": "13.06.2026",
+            "expectedReturnDate": "21.06.2026"
+          },
+          {
+            "itemName": "Portable Microscope",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "12.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 142.2,
+        "feeDueDate": "19.07.2026"
+      }
+    },
+    {
+      "emailText": "To: amir.rahimi@seabrightfisheries.com\nFrom: Operations Gear Desk <gear.desk@seabrightfisheries.com>\nSubject: Sonar unit / deck radio return dates coming up\n\nHi Amir,\n\nJust a heads-up from the gear desk at SeaBright Fisheries so this doesn’t get buried under vessel prep.\n\nWe’ve still got these signed out to you for the Vessel Support side:\n- 1 Sonar Display Unit, checked out 29.06.2026, due on 18.07.2026\n- 1 Deck Radio, checked out 01.07.2026, due on 23.07.2026\n\nNo issue at the moment — this is only a reminder ahead of the dates. When they’re no longer needed, please bring both items back to the marine equipment room at the dock office. If the sonar display is being handed over directly from one crew to another, send me a quick note so I can keep the record straight; otherwise it looks like it vanished into the sea, which, honestly, does happen sometimes but I’d rather not assume that.\n\nPlease return the display unit by 18 July and the radio by 23 July. The radio should come back charged if possible, though don’t stress if it’s dead, we can deal. Mostly we just want the kit back complete and not rattling around in someone’s truck.\n\nAppreciate it,\nDev\nOperations Gear Desk\nSeaBright Fisheries",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Amir Rahimi",
+          "recipientEmail": "amir.rahimi@seabrightfisheries.com",
+          "department": "Vessel Support",
+          "company": "SeaBright Fisheries"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Sonar Display Unit",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "18.07.2026"
+          },
+          {
+            "itemName": "Deck Radio",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "23.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: maintenance@bronzebridgehotels.com\nFrom: Facilities Control <facilities@bronzebridgehotels.com>\nSubject: FW: overdue return items - camera and utility key\n\nHello,\n\nFollowing up from Facilities Control at BronzeBridge Hotels regarding two items still showing as out with the Maintenance group.\n\nCurrent record says:\n- 1 Plumbing Inspection Camera, signed out on 11.06.2026, originally to be returned on 22.06.2026\n- 1 Master Utility Key, signed out on 14.06.2026, originally to be returned on 28.06.2026\n\nBoth items are now outstanding beyond those original dates. We’ve noted an extension and the updated deadline is 17.07.2026. Please have both returned to Facilities at the service office by that date. If the key needs to be dropped after desk hours, reception can place it in the secured lock envelope box, but please email us right after so we can clear the record first thing next morning.\n\nAt this point we are not charging any fee; consider this a courtesy extension while we get the inventory back in line. That said, the master key especially can’t stay floating around much longer because of access control and shift handoffs. If it has already been passed between techs, just tell us who has it now. We’re less worried about blame than about knowing where the thing actually is.\n\nFor the inspection camera, please return the full kit, including cable head and case. Last note in the log just says “used in lower mechanical,” which, not to complain, is not super specific.\n\nThanks for sorting it,\nNina Perez\nFacilities Control\nBronzeBridge Hotels",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "maintenance@bronzebridgehotels.com",
+          "department": "Maintenance",
+          "company": "BronzeBridge Hotels"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Plumbing Inspection Camera",
+            "quantity": 1,
+            "borrowedDate": "11.06.2026",
+            "expectedReturnDate": "22.06.2026"
+          },
+          {
+            "itemName": "Master Utility Key",
+            "quantity": 1,
+            "borrowedDate": "14.06.2026",
+            "expectedReturnDate": "28.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "17.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: olivia.brown@pioneeratlasresearch.com\nFrom: Ops Checkout Desk <checkout@pioneeratlasresearch.com>\nSubject: small reminder before your equipment return dates\n\nHi Olivia,\n\nJust sending a quick reminder from the checkout desk at Pioneer Atlas Research for your Research Operations equipment.\n\nI have the following still on the list:\n- 1 Digital Voice Recorder, borrowed on 04.07.2026, due on 07.07.2026\n- 1 Portable Scanner, borrowed on 02.07.2026, due on 15.07.2026\n\nIf you’re finished with the recorder first, feel free to return that separately rather than waiting and bringing both together. Either way works. Drop-off can go to the operations counter on level 2, or reception can hold it if you arrive before the desk opens. Please just put your name on the pouch or leave a quick note, because unlabeled returns become a guessing game embarrassingly fast.\n\nNo action needed other than making sure each item comes back by its listed date. If the scanner is still being used for intake packets or archive prep, a heads-up before 15 July is helpful and we can check availability. The recorder date is sooner, on 07 July, so that one is the main thing I wanted to flag.\n\nThank you!\nR. Singh\nOps Checkout Desk\nPioneer Atlas Research",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Olivia Brown",
+          "recipientEmail": "olivia.brown@pioneeratlasresearch.com",
+          "department": "Research Operations",
+          "company": "Pioneer Atlas Research"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Digital Voice Recorder",
+            "quantity": 1,
+            "borrowedDate": "04.07.2026",
+            "expectedReturnDate": "07.07.2026"
+          },
+          {
+            "itemName": "Portable Scanner",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "15.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: kofi.boateng@monarchbeverageworks.com\nFrom: Lab Equipment Desk <labassets@monarchbeverageworks.com>\nSubject: Re: return of QA loaned gear + fee note\n\nHi Kofi,\n\nQuick nudge from the lab side for the Quality Assurance team. We still have two Monarch BeverageWorks items showing out under your name, and both are now past the original return dates.\n\nWhat we have on record:\n- 1 CO2 Pressure Gauge, picked up on 09.06.2026, originally due back 17.06.2026\n- 1 Brix Refractometer, picked up on 16.06.2026, originally due back 04.07.2026\n\nPer the extension that was logged, please return both items no later than 08.07.2026. If they are already back and this crossed with drop-off, ignore me and I’ll straighten the register.\n\nBecause the return window ran over, there is also a late charge pending: USD 52, due by 22.07.2026. Admin will clear it once the equipment is checked in, but the payment line still needs to be settled by that date unless there’s a correction needed. Not trying to be dramatic here, just keeping the equipment book tidy.\n\nPlease drop the gauge and refractometer at the QA equipment room or hand them to the lab coordinator at reception if you’re between shifts.\n\nIf one of the units is still in active testing, send me a note today so we can update the log rather than keep chasing it around. thanks.\n\nBest,\nRina\nLab Equipment Desk\nMonarch BeverageWorks",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Kofi Boateng",
+          "recipientEmail": "kofi.boateng@monarchbeverageworks.com",
+          "department": "Quality Assurance",
+          "company": "Monarch BeverageWorks"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "CO2 Pressure Gauge",
+            "quantity": 1,
+            "borrowedDate": "09.06.2026",
+            "expectedReturnDate": "17.06.2026"
+          },
+          {
+            "itemName": "Brix Refractometer",
+            "quantity": 1,
+            "borrowedDate": "16.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "08.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 52,
+        "feeDueDate": "22.07.2026"
+      }
+    },
+    {
+      "emailText": "To: facilities@northstarresorts.com\nFrom: Mountain Ops Stores <opsstores@northstarresorts.com>\nSubject: snowcat radio / lift key return reminder\n\nHello,\n\nJust sending a reminder for the Facilities group at NorthStar Resorts about a couple of items still checked out from Mountain Ops Stores. Nothing urgent-urgent, just trying to get ahead of due dates before the week gets away from everybody.\n\nCurrently showing out:\n\n* 1 Snowcat Radio — collected on 03.07.2026, due back on 09.07.2026\n* 1 Lift Maintenance Key — collected on 01.07.2026, due back on 27.07.2026\n\nIf the radio is still being used on the hill, that’s fine, just reply and let us know who has it at the moment. For the maintenance key, same thing; we mainly need visibility because access items tend to wander and then we spend half a morning asking around. a bit painful honestly.\n\nWhen you’re finished with either item, please return them to the facilities counter in the service building, or leave them with dispatch in a labeled envelope if you’re dropping off after hours. The radio should come back powered down if possible.\n\nIf our log is off and one of these has already been handed back, send over a quick note and we’ll fix it.\n\nThanks,\nMarta\nMountain Ops Stores\nNorthStar Resorts",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "facilities@northstarresorts.com",
+          "department": "Facilities",
+          "company": "NorthStar Resorts"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Snowcat Radio",
+            "quantity": 1,
+            "borrowedDate": "03.07.2026",
+            "expectedReturnDate": "09.07.2026"
+          },
+          {
+            "itemName": "Lift Maintenance Key",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "27.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: salma.youssef@echobridgeaudio.com\nFrom: Studio Asset Control <assets@echobridgeaudio.com>\nSubject: FW: still need the reference mic/interface/headphone amp back\n\nHi Salma,\n\nFollowing up from Studio Asset Control for the Audio Engineering department at EchoBridge Audio. We still show three pieces of gear checked out to you, and all three ran past their original return dates.\n\nHere’s what is still on the sheet:\n- 1 Reference Microphone, signed out 08.06.2026, original return date 19.06.2026\n- 1 Audio Interface, signed out 15.06.2026, original return date 01.07.2026\n- 1 Studio Headphone Amp, signed out 17.06.2026, original return date 03.07.2026\n\nThe revised return date we have agreed on is 09.07.2026. Please get the full set back to the equipment room by then, ideally together so the intake check is faster. If one item is in a different studio rack than the others, just note that in your reply and we’ll stop guessing where it went.\n\nAt the moment we are not adding any late charge for this extension, so no payment is needed right now. This is basically a courtesy extension while we close out the June/July gear list. Still, we do need the equipment physically checked in by 09.07.2026 so it can be cleared for the next booking block.\n\nDrop-off is best at the studio equipment cage on level 2, or with front reception if you’re coming in after the asset desk closes. Please make sure the microphone is packed in its case before return. tiny ask, but it saves us headaches.\n\nThanks,\nNate\nStudio Asset Control\nEchoBridge Audio",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Salma Youssef",
+          "recipientEmail": "salma.youssef@echobridgeaudio.com",
+          "department": "Audio Engineering",
+          "company": "EchoBridge Audio"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Reference Microphone",
+            "quantity": 1,
+            "borrowedDate": "08.06.2026",
+            "expectedReturnDate": "19.06.2026"
+          },
+          {
+            "itemName": "Audio Interface",
+            "quantity": 1,
+            "borrowedDate": "15.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          },
+          {
+            "itemName": "Studio Headphone Amp",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "09.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: tomas.dvorak@elmstonecivics.org\nFrom: Program Support Desk <support@elmstonecivics.org>\nSubject: reminder before headset set return date\n\nHello Tomáš,\n\nA quick reminder from Program Support at ElmStone Civics for your Community Programs work: we still show the Portable Translation Headset Set checked out to you.\n\nThe record shows 1 set collected on 30.06.2026, with return due on 12.07.2026. Since that date is coming up, could you please plan to bring it back to the program equipment cabinet by reception once the event use is wrapped? If the headset set needs to stay out a little longer for a scheduled session, just let me know before the 12.07.2026 date and we can look at availability.\n\nMostly sending this now because these kits get re-booked pretty quickly and we’ve had a few near misses this month. no panic, just trying to stay organized.\n\nPlease return it with the charger pouch and receiver case if you have them together.\n\nThanks,\nLea\nProgram Support Desk\nElmStone Civics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Tomáš Dvořák",
+          "recipientEmail": "tomas.dvorak@elmstonecivics.org",
+          "department": "Community Programs",
+          "company": "ElmStone Civics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Portable Translation Headset Set",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "12.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: fieldteam@highridgeecology.com\nFrom: Field Equipment Office <equipment@highridgeecology.com>\nSubject: return extension ending 13.07 + admin fee on open field gear\n\nHi team,\n\nI’m writing from the Field Equipment Office at HighRidge Ecology because we still have several items assigned to the Field Team that have not yet been checked back in. These were due earlier, and the extension window on them is nearly done.\n\nCurrent list from the checkout log:\n- 2 Trail Camera units, taken on 07.06.2026, original return date 20.06.2026\n- 1 GPS Beacon, taken on 12.06.2026, original return date 02.07.2026\n\nThe updated deadline we have on file is 13.07.2026. Please return all three items by that date to the equipment room, or leave them with reception in a marked hard case if you are coming back from fieldwork after office hours. If one trail camera is still deployed, tell us which site and which unit number, otherwise we can’t reconcile inventory properly and it turns into a bit of a mess.\n\nThere is also an administrative late fee pending for this checkout: EUR 126.30. That amount is due on 16.07.2026. This isn’t meant as a warning-letter situation, just the standard charge once gear remains out beyond the original dates and extension period. If you believe the amount is incorrect, reply before the payment date and we’ll review the sign-out history.\n\nPlease also make sure the GPS Beacon comes back powered off and the trail cameras are returned with memory cards removed only if that was required for survey handling. If cards are still inside, label them, please.\n\nThanks for sorting this,\nJules\nField Equipment Office\nHighRidge Ecology",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "fieldteam@highridgeecology.com",
+          "department": "Field Team",
+          "company": "HighRidge Ecology"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Trail Camera",
+            "quantity": 2,
+            "borrowedDate": "07.06.2026",
+            "expectedReturnDate": "20.06.2026"
+          },
+          {
+            "itemName": "GPS Beacon",
+            "quantity": 1,
+            "borrowedDate": "12.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "13.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 126.3,
+        "feeDueDate": "16.07.2026"
+      }
+    },
+    {
+      "emailText": "To: aya.nakamura@auroravaleinteriors.com\nFrom: tools.room@auroravaleinteriors.com\nSubject: Quick nudge on the Laser Level + Stud Finder\n\nHi Aya,\n\nJust sending a friendly reminder from the tools room at AuroraVale Interiors before these slip anyone's mind.\n\nWe still have the following checked out under your name for the Installation team:\n- 1 Laser Level, taken on 29.06.2026, due on 08.07.2026\n- 1 Stud Finder, taken on 01.07.2026, due on 18.07.2026\n\nNeither one needs any special paperwork to come back. If you're finished with them, could you drop them at the equipment room on the ground floor, or leave them with reception and ping us after? If the Laser Level is still needed on-site for a current fit-out, that's fine, just let us know roughly when it will be back so we can update our board. Same for the Stud Finder.\n\nWe're doing a stock check this week and a couple of installers asked whether the level was available, so I'm trying to get ahead of that a bit. No drama, just need visibility. Please also make sure both items come back with the usual case / battery setup if you still have them together.\n\nThanks a lot — and sorry for the boring admin email.\n\nMika\nFacilities & Equipment\nAuroraVale Interiors",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Aya Nakamura",
+          "recipientEmail": "aya.nakamura@auroravaleinteriors.com",
+          "department": "Installation",
+          "company": "AuroraVale Interiors"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Laser Level",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "08.07.2026"
+          },
+          {
+            "itemName": "Stud Finder",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "18.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: rosa.martinez@cinderpathbrewery.com\nFrom: assetcontrol@cinderpathbrewery.com\nSubject: Re: return of cellar equipment and admin charge\n\nHi Rosa,\n\nI'm following up from asset control at CinderPath Brewery because two items checked out for Cellar Operations are still not back with us.\n\nThe records we have show:\n- 1 Temperature Data Logger, collected on 10.06.2026, originally due back 25.06.2026\n- 1 Keg Tracking Scanner, collected on 18.06.2026, originally due back 04.07.2026\n\nBoth are now outstanding beyond the original return dates. We've noted an extension and the revised deadline for getting both items back is 22.07.2026. Please return them to the operations stores counter, or if you're finishing late shift, reception can hold them for us and we'll pick them up in the morning.\n\nAlso, there is an admin late charge of EUR 31.20 on the account for this checkout. That amount is due by 18.07.2026. This isn't meant as a telling-off, just the standard handling step once equipment has stayed out beyond the scheduled dates. If you think the scanner or logger was already handed back, send me a quick note and we'll re-check the sign-in log because occasionally something gets shelved before it gets marked, happens more than we'd like honestly.\n\nIf the gear is still being used for cellar checks, just reply with a short status update today so I know whether to keep the extension in place through 22.07.2026.\n\nThank you,\n\nLeah\nStores / Asset Control\nCinderPath Brewery",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Rosa Martínez",
+          "recipientEmail": "rosa.martinez@cinderpathbrewery.com",
+          "department": "Cellar Operations",
+          "company": "CinderPath Brewery"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Temperature Data Logger",
+            "quantity": 1,
+            "borrowedDate": "10.06.2026",
+            "expectedReturnDate": "25.06.2026"
+          },
+          {
+            "itemName": "Keg Tracking Scanner",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "22.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 31.2,
+        "feeDueDate": "18.07.2026"
+      }
+    },
+    {
+      "emailText": "To: services@opalhavenbank.com\nFrom: facilities.support@opalhavenbank.com\nSubject: Visitor equipment return reminder\n\nHello,\n\nSending a quick check-in from Facilities at OpalHaven Bank for the Services group.\n\nWe still show two shared items signed out:\n- 1 Visitor Badge Printer, taken on 02.07.2026, with return due on 10.07.2026\n- 1 Portable Document Camera, taken on 01.07.2026, with return due on 14.07.2026\n\nThis is just a reminder ahead of the return dates / before they get missed by the mailbox shuffle. If they're no longer needed for front-desk coverage or document handling, please send them back to the facilities desk on Level 1. Reception can also accept them if that's easier for the team, and we'll collect from there.\n\nIf someone else in the shared mailbox has the badge printer or the camera at the moment, could you forward this internally and copy us? A role inbox makes these harder to trace than a person-to-person checkout, so any quick update helps. Also, if the badge printer went out with extra ribbon stock or the camera case is stored separately, no issue, just mention it when replying.\n\nAppreciate the help.\n\nNina Patel\nFacilities Support\nOpalHaven Bank",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "services@opalhavenbank.com",
+          "department": "Services",
+          "company": "OpalHaven Bank"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Visitor Badge Printer",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "10.07.2026"
+          },
+          {
+            "itemName": "Portable Document Camera",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "14.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: tendai.moyo@verdantforgeenergy.com\nFrom: maint.assets@verdantforgeenergy.com\nSubject: FW: maintenance gear still out - please return by 26.07.2026\n\nHi Tendai,\n\nNeed to chase this one, sorry.\n\nWe still have three maintenance items showing out to you in Plant Maintenance at VerdantForge Energy:\n- 1 Vibration Analyzer, signed out 15.06.2026, original return date 23.06.2026\n- 1 Infrared Inspection Camera, signed out 17.06.2026, original return date 30.06.2026\n- 1 Control Room Access Card, signed out 19.06.2026, original return date 02.07.2026\n\nAll three are now beyond the original dates. We've extended the return window and need everything back no later than 26.07.2026. Please bring the analyzer and camera to the maintenance tool crib, and hand the access card either to Security or directly at the control desk so it can be reactivated into the pool.\n\nAt the moment we're not adding any charge for the delay — call it a courtesy extension while we sort a few overlapping shutdown jobs — but we do need a clear handback by the new date. If one of the items has been transferred to another tech, or left in a workshop cabinet, let me know where because the log just says it's still with you. The access card especially is something we have to account for cleanly.\n\nA quick reply today would help, even if it's just \"still in use, back next week\". Trying to avoid a bigger asset sweep mail going out to managers, that's all.\n\nThanks,\n\nDarren\nMaintenance Asset Desk\nVerdantForge Energy",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Tendai Moyo",
+          "recipientEmail": "tendai.moyo@verdantforgeenergy.com",
+          "department": "Plant Maintenance",
+          "company": "VerdantForge Energy"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Vibration Analyzer",
+            "quantity": 1,
+            "borrowedDate": "15.06.2026",
+            "expectedReturnDate": "23.06.2026"
+          },
+          {
+            "itemName": "Infrared Inspection Camera",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "30.06.2026"
+          },
+          {
+            "itemName": "Control Room Access Card",
+            "quantity": 1,
+            "borrowedDate": "19.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "26.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: sven.larsson@meadowcircuithomes.com\nFrom: install.assets@meadowcircuithomes.com\nSubject: Small reminder - install kit returns\n\nHey Sven,\n\nJust flagging the two tools still showing with you for Smart Home Installations at MeadowCircuit Homes.\n\nI've got:\n- 1 Network Crimping Tool, checked out on 03.07.2026, due on 06.07.2026\n- 1 Signal Strength Meter, checked out on 30.06.2026, due on 21.07.2026\n\nCan you drop them back to the install equipment cabinet when you're done, or leave them with reception if you're coming in after the desk is closed? The meter is booked for another job soon-ish, so a heads-up helps. If the crimping tool is still riding around in a van kit somewhere, pls just say so and we won't keep hunting for it like idiots.\n\nNot a formal escalation or anything, just trying to keep the shared kit moving. If you're using either item for an active house handover, reply with when you expect to finish and we'll note it. Takk.\n\nCheers,\nMara\nAsset & Stores\nMeadowCircuit Homes",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Sven Larsson",
+          "recipientEmail": "sven.larsson@meadowcircuithomes.com",
+          "department": "Smart Home Installations",
+          "company": "MeadowCircuit Homes"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Network Crimping Tool",
+            "quantity": 1,
+            "borrowedDate": "03.07.2026",
+            "expectedReturnDate": "06.07.2026"
+          },
+          {
+            "itemName": "Signal Strength Meter",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "21.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: warehouse@bluestonelabsupply.com\nFrom: Equipment Control <equipment.control@bluestonelabsupply.com>\nSubject: Re: return of warehouse checkout items\n\nHello,\n\nQuick follow-up from BlueStone Lab Supply because we still have two Warehouse items showing as out on loan and both are now beyond the original return dates.\n\nWhat we have on the log is:\n- 1 Forklift Key, picked up on 21.06.2026, originally due back on 29.06.2026\n- 1 Pallet Scanner, picked up on 22.06.2026, originally due back on 03.07.2026\n\nWe’ve updated the return window and can allow these to be brought back by 12.07.2026. If they’ve already been dropped off in the equipment cage or handed to the shift desk, please ignore this and sorry for the cross-over.\n\nAlso, there is a late charge currently sitting on the file for these overdue items: EUR 18.00, payable by 07.07.2026. That fee will stay pending unless the record is corrected on our side, so if there’s anything we missed, send a note back.\n\nPlease return the key and scanner to the warehouse equipment counter when practical, ideally together so the checkout can be closed in one go. If one item is still in use and the other is available, just send back whatever you have first and tell us what’s happening with the rest.\n\nThanks,\nMarta\nEquipment Control\nBlueStone Lab Supply",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "warehouse@bluestonelabsupply.com",
+          "department": "Warehouse",
+          "company": "BlueStone Lab Supply"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Forklift Key",
+            "quantity": 1,
+            "borrowedDate": "21.06.2026",
+            "expectedReturnDate": "29.06.2026"
+          },
+          {
+            "itemName": "Pallet Scanner",
+            "quantity": 1,
+            "borrowedDate": "22.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "12.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 18,
+        "feeDueDate": "07.07.2026"
+      }
+    },
+    {
+      "emailText": "To: ines.carvalho@goldenreefbiotech.com\nFrom: Lab Assets Desk <labassets@goldenreefbiotech.com>\nSubject: Plate reader kit / charger return reminder\n\nHi Inês,\n\nJust sending a friendly reminder from GoldenReef Biotech before the due dates sneak up.\n\nWe still show the following with Lab Automation:\n- 1 Plate Reader Calibration Kit, checked out on 01.07.2026, due on 08.07.2026\n- 1 Electronic Pipette Charger, checked out on 02.07.2026, due on 19.07.2026\n\nNo issue at all, this is only a heads-up so it doesn’t get buried under bench work. When you’re finished with them, could you return both to the shared equipment cabinet beside the automation support bench? If the calibration kit is likely to stay with you through the 8th, just let us know and we can update the tracker before it starts nagging everyone.\n\nThe charger has a bit more time, but I included it here so you have the full list in one place. Please also make sure the charger cable comes back with it; that part goes missing weirdly often :)\n\nThanks a lot,\nNadia\nLab Assets Desk\nGoldenReef Biotech",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Inês Carvalho",
+          "recipientEmail": "ines.carvalho@goldenreefbiotech.com",
+          "department": "Lab Automation",
+          "company": "GoldenReef Biotech"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Plate Reader Calibration Kit",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "08.07.2026"
+          },
+          {
+            "itemName": "Electronic Pipette Charger",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "19.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: farid.aziz@pineharborlogistics.com\nFrom: Asset & Ops Support <assets@pineharborlogistics.com>\nSubject: FW: outstanding route equipment return\n\nFarid,\n\nNeed to tidy up an old checkout from Route Control.\n\nOur list still shows:\n- 1 Dispatch Tablet borrowed 16.06.2026, original return date 24.06.2026\n- 1 Trailer Seal Cutter borrowed 18.06.2026, original return date 01.07.2026\n\nBoth are now sitting on the overdue report. We’ve put in an extended deadline of 16.07.2026 so there’s still time to close this without more back-and-forth. Please drop them at the operations window or leave them with the dispatch office cage team if you’re finishing late.\n\nThere is also a late charge on the account for USD 79, and finance has the payment date marked as 17.07.2026. Neutral admin thing, nothing dramatic, but I do need to mention it here because once that date hits it rolls into the next reconciliation batch and gets annoying to unwind. If you think one of these was already handed back, reply with approx day/time and who took it.\n\nIf the tablet is still mounted in a vehicle or the cutter moved with another trailer set, just say so. A quick note is better than silence.\n\ncheers,\nR. Dean\nAsset & Ops Support\nPineHarbor Logistics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Farid Aziz",
+          "recipientEmail": "farid.aziz@pineharborlogistics.com",
+          "department": "Route Control",
+          "company": "PineHarbor Logistics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Dispatch Tablet",
+            "quantity": 1,
+            "borrowedDate": "16.06.2026",
+            "expectedReturnDate": "24.06.2026"
+          },
+          {
+            "itemName": "Trailer Seal Cutter",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "16.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 79,
+        "feeDueDate": "17.07.2026"
+      }
+    },
+    {
+      "emailText": "To: production@starfieldanimation.com\nFrom: Studio Resource Desk <resources@starfieldanimation.com>\nSubject: heads-up on checked out production gear\n\nHi there,\n\nSending a reminder from Starfield Animation so this doesn’t get missed in the middle of Production crunch.\n\nWe currently have two shared assets signed out:\n- 1 Motion Capture Sensor Kit, collected on 29.06.2026, due on 11.07.2026\n- 1 Render Node Access Key, collected on 01.07.2026, due on 24.07.2026\n\nNothing urgent beyond the listed dates, this is just the usual nudge. When the sensor kit is no longer needed, please bring it back to the studio equipment room with the full case and tagged sensors together. For the render node key, you can return it either to the resource desk or to reception in a sealed envelope if someone from the team is heading out after hours.\n\nIf your schedule changed and one of these needs to stay out a bit closer to the listed date, just write back before then. We mainly want to avoid the fun little mystery of where access keys wandered off to. Happens more than it should, honestly.\n\nthank you,\nMiko\nStudio Resource Desk\nStarfield Animation",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "production@starfieldanimation.com",
+          "department": "Production",
+          "company": "Starfield Animation"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Motion Capture Sensor Kit",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "11.07.2026"
+          },
+          {
+            "itemName": "Render Node Access Key",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "24.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: lindiwe.dlamini@coppertrailmotors.com\nFrom: Service Tools Office <tools@coppertrailmotors.com>\nSubject: Re: diagnostics tools still out\n\nHi Lindiwe,\n\nI’m circling back from CopperTrail Motors about two diagnostics tools still checked out to the Service Diagnostics side.\n\nThe record shows:\n- 1 OBD-II Scanner, taken on 11.06.2026, first due back on 22.06.2026\n- 1 Battery Load Tester, taken on 18.06.2026, first due back on 04.07.2026\n\nBoth dates have now gone by, but we’ve added an extension and you can return the tools by 23.07.2026. For now we’re not adding any charge on this one — courtesy extension, basically — but we do need the gear back or at least a clear update if it’s tied up in an ongoing vehicle case.\n\nPlease drop the scanner and tester at the service tool crib when you have them free. If one is available sooner, send that one back first; no need to wait until both are together. Also, if the tester was moved to another bay and signed informally, let me know because that happens all the time and then everyone swears the sheet is wrong :/\n\nA quick reply is enough if you need a bit of coordination.\n\nRegards,\nTessa\nService Tools Office\nCopperTrail Motors",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Lindiwe Dlamini",
+          "recipientEmail": "lindiwe.dlamini@coppertrailmotors.com",
+          "department": "Service Diagnostics",
+          "company": "CopperTrail Motors"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "OBD-II Scanner",
+            "quantity": 1,
+            "borrowedDate": "11.06.2026",
+            "expectedReturnDate": "22.06.2026"
+          },
+          {
+            "itemName": "Battery Load Tester",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "23.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: kenji.watanabe@riverglassmedia.com\nFrom: equipment.room@riverglassmedia.com\nSubject: Re: quick nudge on the Broadcast Operations gear\n\nHi Kenji,\n\nJust sending a slightly annoying reminder from the equipment room at RiverGlass Media before these dates sneak up on us.\n\nWe still have the following checked out under your name for the Broadcast Operations team:\n- 1 Field Mixer, taken on 03.07.2026, due back on 07.07.2026\n- 1 Camera Lens Case, taken on 02.07.2026, due back on 18.07.2026\n\nNo issue on our side, this is only a heads-up so it doesn’t get missed in the shuffle. If the mixer is still out on a shoot, that’s fine, just please make sure it comes back by 07.07.2026. The lens case has a bit more time, but we wanted both items noted in one message rather than sending two separate emails later.\n\nPlease return them to the media equipment room on 2F, or if you’re wrapping late, reception can log the drop-off for us and we’ll collect it in the morning. If plans changed and someone else on your team has the gear now, just reply and let me know so I can update the checkout list. That helps a lot, honestly.\n\nThanks in advance — trying to keep inventory somewhat sane before next week.\n\nMina\nEquipment Room\nRiverGlass Media",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Kenji Watanabe",
+          "recipientEmail": "kenji.watanabe@riverglassmedia.com",
+          "department": "Broadcast Operations",
+          "company": "RiverGlass Media"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Field Mixer",
+            "quantity": 1,
+            "borrowedDate": "03.07.2026",
+            "expectedReturnDate": "07.07.2026"
+          },
+          {
+            "itemName": "Camera Lens Case",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "18.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: engineering@northfieldautomation.com\nFrom: toolcontrol@northfieldautomation.com\nSubject: FW: Engineering returns and updated cutoff date\n\nHello,\n\nFollowing up from tool control at NorthField Automation because a few items issued to the Engineering group are still showing as out, and the original return dates have now come and gone.\n\nOur log currently shows:\n- 1 PLC Programming Cable, checked out on 08.06.2026, originally due 16.06.2026\n- 1 HMI Test Panel, checked out on 14.06.2026, originally due 26.06.2026\n- 1 Lockout Key Set, checked out on 17.06.2026, originally due 02.07.2026\n\nWe’ve updated the return deadline to 11.07.2026. Please make sure all three items are brought back to the engineering stores counter by that date, or left with reception if no one is at the desk when you come by.\n\nAlso, there is a late-charge balance attached to this checkout now: USD 163.90. Finance asked us to note that the amount is payable by 21.07.2026. This isn’t meant as a scolding email, just admin cleanup so everything lines up properly on both the asset side and the cost side.\n\nIf one of the items has already been handed off internally, or was returned without being signed back in, reply-all with a quick note and approx drop-off time. We do make mistakes sometimes, so happy to check shelves and bench area again.\n\nPlease sort it when you can today or tomorrow. Thanks.\n\nDarren Pike\nTool Control / Shared Assets\nNorthField Automation",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "engineering@northfieldautomation.com",
+          "department": "Engineering",
+          "company": "NorthField Automation"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "PLC Programming Cable",
+            "quantity": 1,
+            "borrowedDate": "08.06.2026",
+            "expectedReturnDate": "16.06.2026"
+          },
+          {
+            "itemName": "HMI Test Panel",
+            "quantity": 1,
+            "borrowedDate": "14.06.2026",
+            "expectedReturnDate": "26.06.2026"
+          },
+          {
+            "itemName": "Lockout Key Set",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "11.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 163.9,
+        "feeDueDate": "21.07.2026"
+      }
+    },
+    {
+      "emailText": "To: alina.popescu@seacliffrenewables.com\nFrom: assetdesk@seacliffrenewables.com\nSubject: Reminder before next inspection kit returns\n\nHi Alina,\n\nA quick note from the asset desk at SeaCliff Renewables so these two inspection items don’t slip through the cracks while the Turbine Inspection crew is moving around.\n\nI’ve got the following listed as still with you:\n\n- 1 Blade Inspection Camera — signed out on 30.06.2026, return date 09.07.2026\n- 1 Harness Inspection Tagger — signed out on 01.07.2026, return date 20.07.2026\n\nNothing urgent-urgent, just a normal reminder ahead of the due dates. The camera is the sooner one, so if that part of the work is already finished please send it back first rather than waiting to return both together. If you still need the tagger through the later date, that’s perfectly fine.\n\nDrop-off can be made at the site equipment cabinet if you’re on base, or at reception marked for Asset Desk if you’re coming in after hours. If either item has moved to another inspector, can you let me know who has it? We’re trying to keep the chain of custody a bit cleaner this month, not always glamorous work :) \n\nThanks for taking a look, and sorry for the extra email.\n\nBest,\nNora\nAsset Desk\nSeaCliff Renewables",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Alina Popescu",
+          "recipientEmail": "alina.popescu@seacliffrenewables.com",
+          "department": "Turbine Inspection",
+          "company": "SeaCliff Renewables"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Blade Inspection Camera",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "09.07.2026"
+          },
+          {
+            "itemName": "Harness Inspection Tagger",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "20.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: mohamed.salah@terracoregeology.com\nFrom: labassets@terracoregeology.com\nSubject: Core Analysis equipment still out - return by 24 July\n\nHi Mohamed,\n\nI’m writing from lab assets at TerraCore Geology regarding several items still checked out to you for the Core Analysis side. I know schedules in the lab and field overlap and these things drift, but the original return dates are already behind us, so I need to pin down the revised date in one place.\n\nThe items on record are:\n- 1 Core Sample Scanner, borrowed on 09.06.2026, originally due back on 18.06.2026\n- 1 Rock Hardness Tester, borrowed on 15.06.2026, originally due back on 28.06.2026\n- 1 Field GPS Tablet, borrowed on 20.06.2026, originally due back on 03.07.2026\n\nAn extension has been approved and the updated return deadline is 24.07.2026. Please have all three returned to the lab equipment room by then. If you’re offsite when wrapping up, reception can accept the GPS tablet and tester, but the scanner should ideally come directly to us so we can inspect it on handoff.\n\nThere is also an outstanding late-use charge of EUR 97.25 associated with this checkout, with payment due by 15.07.2026. That part is being tracked separately by admin, but I’m including it here so it doesn’t get missed. No drama intended, just the paper trail part of life.\n\nIf anything has already been brought back and not signed in, send me a quick reply with when and where it was dropped. We’ve had a couple of mismatches lately and I’d rather verify before nudging you again.\n\nThanks,\nElise\nLab Assets Coordinator\nTerraCore Geology",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Mohamed Salah",
+          "recipientEmail": "mohamed.salah@terracoregeology.com",
+          "department": "Core Analysis",
+          "company": "TerraCore Geology"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Core Sample Scanner",
+            "quantity": 1,
+            "borrowedDate": "09.06.2026",
+            "expectedReturnDate": "18.06.2026"
+          },
+          {
+            "itemName": "Rock Hardness Tester",
+            "quantity": 1,
+            "borrowedDate": "15.06.2026",
+            "expectedReturnDate": "28.06.2026"
+          },
+          {
+            "itemName": "Field GPS Tablet",
+            "quantity": 1,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "24.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 97.25,
+        "feeDueDate": "15.07.2026"
+      }
+    },
+    {
+      "emailText": "To: it@springvalecharter.org\nFrom: assets@springvalecharter.org\nSubject: quick reminder on the router + cable set\n\nHello,\n\nSmall reminder from assets at SpringVale Charter for the IT team before the next classroom setups start.\n\nStill listed out:\n- 1 Classroom Router, checked out 02.07.2026, due on 06.07.2026\n- 1 Tablet Sync Cable Set, checked out 01.07.2026, due on 16.07.2026\n\nJust please return both to the IT desk once they’re no longer needed, or leave them at front reception with a note for assets if you’re tied up. The router has the earlier date, so if that one is finished first, feel free to send it back separately instead of waiting on the cable set.\n\nIf this was reassigned within the team and I missed the handoff, send me a line and I’ll fix the log. thank you.\n\nRegards,\nPaul\nAsset Tracking\nSpringVale Charter",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "it@springvalecharter.org",
+          "department": "IT",
+          "company": "SpringVale Charter"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Classroom Router",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "06.07.2026"
+          },
+          {
+            "itemName": "Tablet Sync Cable Set",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "16.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: operations@solsticemarine.tech\nFrom: Dock Equipment Desk <equipment@solsticemarine.tech>\nSubject: Quick nudge on the GPS + radio return dates\n\nHello,\n\nJust sending a slightly early reminder for the Operations team at Solstice Marine Tech so these two field items don’t drift off the radar.\n\nWe still have the following checked out:\n- 1 Handheld GPS Unit, taken on 23.06.2026, due back on 08.07.2026\n- 1 Marine Radio, taken on 25.06.2026, due back on 19.07.2026\n\nNothing urgent-urgent yet, but please plan to drop them back before those dates. The GPS can come back first if that’s easier, and the radio later on its own date; doesn’t have to be one trip if your crew schedule is messy.\n\nIf the gear is still on a vessel or tied up with testing, just reply and let us know roughly when someone can bring it in. Otherwise, reception can accept both items during the day and they’ll route them to the equipment room. Please make sure the radio is powered down before handoff, we had one come back chirping all afternoon last month :)\n\nAlso, if another person in Operations is holding either item now, no problem, just send over the name so we can update our log because right now it still sits under the same checkout note.\n\nThanks,\nMara\nDock Equipment Desk\nSolstice Marine Tech",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "operations@solsticemarine.tech",
+          "department": "Operations",
+          "company": "Solstice Marine Tech"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Handheld GPS Unit",
+            "quantity": 1,
+            "borrowedDate": "23.06.2026",
+            "expectedReturnDate": "08.07.2026"
+          },
+          {
+            "itemName": "Marine Radio",
+            "quantity": 1,
+            "borrowedDate": "25.06.2026",
+            "expectedReturnDate": "19.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: priya.nair@oakroutelogistics.com\nFrom: Asset Control <assets@oakroutelogistics.com>\nSubject: Re: return of checked-out Fleet Support equipment\n\nHi Priya,\n\nNeed to chase this one a bit, sorry. We still show several OakRoute Logistics items under your name for the Fleet Support side, and the original return dates have now come and gone.\n\nCurrent list from our register:\n- 1 Vehicle Diagnostic Scanner, collected 10.06.2026, originally due 17.06.2026\n- 1 Fuel Card Reader, collected 12.06.2026, originally due 24.06.2026\n- 1 Depot Gate Key, collected 20.06.2026, originally due 02.07.2026\n\nPer the extension already noted, please return all three no later than 20.07.2026. You can hand them to the fleet counter at reception or bring them straight to the equipment cage if you’re onsite before lunch.\n\nAlso, there is a pending late charge of USD 122 connected to this checkout. Finance asked that it be cleared by 16.07.2026. This isn’t meant as a nastygram, just an admin follow-up because once the date rolls by they start sending us questions and then everyone gets annoyed.\n\nIf any of the items have already been passed to another driver, technician, or depot supervisor, reply with who has what. Especially the gate key — that one matters. If you need a same-day handoff arranged, we can probably make it work, but we need the confirmation back today/tomorrow-ish.\n\nThanks,\nR. Coleman\nAsset Control\nOakRoute Logistics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Priya Nair",
+          "recipientEmail": "priya.nair@oakroutelogistics.com",
+          "department": "Fleet Support",
+          "company": "OakRoute Logistics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Vehicle Diagnostic Scanner",
+            "quantity": 1,
+            "borrowedDate": "10.06.2026",
+            "expectedReturnDate": "17.06.2026"
+          },
+          {
+            "itemName": "Fuel Card Reader",
+            "quantity": 1,
+            "borrowedDate": "12.06.2026",
+            "expectedReturnDate": "24.06.2026"
+          },
+          {
+            "itemName": "Depot Gate Key",
+            "quantity": 1,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "20.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 122,
+        "feeDueDate": "16.07.2026"
+      }
+    },
+    {
+      "emailText": "To: thabo.mbeki@helixharvestbio.com\nFrom: Lab Equipment Room <labassets@helixharvestbio.com>\nSubject: Small reminder before this week’s lab returns\n\nHi Thabo,\n\nSending a quick note for the Lab Services group at HelixHarvest Bio before the return dates sneak up.\n\nWe have these still signed out:\n- 1 Centrifuge Rotor — borrowed 28.06.2026 — due 10.07.2026\n- 1 Pipette Set — borrowed 30.06.2026 — due 14.07.2026\n\nCould you return them to the lab equipment room once they’re no longer needed, ideally by the dates above? If the rotor and pipettes finish up at different times, that’s fine, just send each item back on its own timeline. No need to hold one waiting for the other.\n\nPlease give the pipette set a quick check before drop-off so all pieces are back in the case. For the rotor, a basic wipe-down and protective cover helps us turn it around faster for the next booking. Nothing fancy.\n\nIf your bench work is still running close to the deadline, just let us know ahead of time. We can usually plan around it better when we get a heads-up instead of finding out from an empty shelf and three confused messages later... you know how it goes.\n\nThanks a lot,\nNadia\nLab Equipment Room\nHelixHarvest Bio",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Thabo Mbeki",
+          "recipientEmail": "thabo.mbeki@helixharvestbio.com",
+          "department": "Lab Services",
+          "company": "HelixHarvest Bio"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Centrifuge Rotor",
+            "quantity": 1,
+            "borrowedDate": "28.06.2026",
+            "expectedReturnDate": "10.07.2026"
+          },
+          {
+            "itemName": "Pipette Set",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "14.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: mei.lin@redcanopydesign.com\nFrom: Studio Equipment Coordinator <equipment@redcanopydesign.com>\nSubject: Drawing tablet / calibration device return dates\n\nHi Mei,\n\nJust a note from the equipment side for Creative Technology at Red Canopy Design.\n\nI’m seeing two items still out on loan:\n- 1 Drawing Tablet, checked out on 22.06.2026, due on 05.07.2026\n- 1 Color Calibration Device, checked out on 24.06.2026, due on 18.07.2026\n\nCould you bring each one back by its own due date to studio reception or the equipment shelf on level 2? If the tablet is finished first, feel free to return that separately rather than bundling everything together. That actually helps us because the tablet gets rebooked constantly.\n\nFor the calibration device, please pop it back into its case with the cable if you have it. If the cable has already been handed to someone else on the team, just drop a quick reply so we don’t mark the set incomplete by mistake. Tiny thing, but it saves a lot of back-and-forth.\n\nNo issue otherwise, this is just a normal reminder ahead of the dates coming up. If your current project is still mid-review and you think one of these may need to stay a little longer, let me know before the due date and we can check availability. ありがとう in advance.\n\nBest,\nJon\nStudio Equipment Coordinator\nRed Canopy Design",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Mei Lin",
+          "recipientEmail": "mei.lin@redcanopydesign.com",
+          "department": "Creative Technology",
+          "company": "Red Canopy Design"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Drawing Tablet",
+            "quantity": 1,
+            "borrowedDate": "22.06.2026",
+            "expectedReturnDate": "05.07.2026"
+          },
+          {
+            "itemName": "Color Calibration Device",
+            "quantity": 1,
+            "borrowedDate": "24.06.2026",
+            "expectedReturnDate": "18.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: jakub.nowak@glacierpathanalytics.com\nFrom: dc.tools@glacierpathanalytics.com\nSubject: Re: still need the toolkit + tester?\n\nHi Jakub,\n\nQuick chase-up from the equipment side for the Data Center Operations team.\n\nWe still have two GlacierPath Analytics items showing out under your name:\n- 1 Rack Mount Toolkit — checked out on 13.06.2026, originally due back 21.06.2026\n- 1 Fiber Optic Tester — checked out on 18.06.2026, originally due back 04.07.2026\n\nBoth are now overdue in our log. We’ve extended the return window and can accept both items back up to 07.07.2026. If you’re done with them sooner, please just drop them at the equipment cage by the DC intake desk, any time during the day shift is fine.\n\nAlso, admin note only: there is a late charge pending on this checkout, total $67, with payment due by 15.07.2026. If the record is wrong or one of the items was already handed back and not scanned properly, reply here and we’ll fix it. Happens more than we’d like, honestly.\n\nPlease send a quick note if you need someone from our side to meet you at the room instead of the desk.\n\nThanks,\nMarek\nAsset & Tool Control\nGlacierPath Analytics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Jakub Nowak",
+          "recipientEmail": "jakub.nowak@glacierpathanalytics.com",
+          "department": "Data Center Operations",
+          "company": "GlacierPath Analytics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Rack Mount Toolkit",
+            "quantity": 1,
+            "borrowedDate": "13.06.2026",
+            "expectedReturnDate": "21.06.2026"
+          },
+          {
+            "itemName": "Fiber Optic Tester",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "07.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 67,
+        "feeDueDate": "15.07.2026"
+      }
+    },
+    {
+      "emailText": "To: valentina.rossi@blueorbitaviation.com\nFrom: opsassets@blueorbitaviation.com\nSubject: headset / weather meter return reminder\n\nHi Valentina,\n\nJust sending a friendly reminder from the equipment desk for Flight Operations at BlueOrbit Aviation.\n\nYou currently have:\n\n1) Noise-Canceling Headset, picked up on 26.06.2026, due on 07.07.2026\n2) Portable Weather Meter, picked up on 27.06.2026, due on 20.07.2026\n\nNo action needed today if you’re still using the weather meter, but please plan to bring the headset back by 07.07.2026. Once you’re finished with either item, you can leave it with Operations reception or hand it directly to the gear cabinet attendant on the 2nd floor.\n\nIf your roster changed and someone else on the team is holding one of these, just let us know so we can update the checkout notes. Small thing, but it helps us keep spares moving for crews.\n\nThank you,\nIrene P.\nFlight Ops Equipment Desk\nBlueOrbit Aviation",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Valentina Rossi",
+          "recipientEmail": "valentina.rossi@blueorbitaviation.com",
+          "department": "Flight Operations",
+          "company": "BlueOrbit Aviation"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Noise-Canceling Headset",
+            "quantity": 1,
+            "borrowedDate": "26.06.2026",
+            "expectedReturnDate": "07.07.2026"
+          },
+          {
+            "itemName": "Portable Weather Meter",
+            "quantity": 1,
+            "borrowedDate": "27.06.2026",
+            "expectedReturnDate": "20.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: research@cedarcrestphotonics.com\nFrom: labassets@cedarcrestphotonics.com\nSubject: FW: return dates for lab gear\n\nHello,\n\nFollowing up from the shared lab equipment room at CedarCrest Photonics for the Research group. The following items are still recorded as out from your side:\n\n- 1 Laser Power Meter — taken on 11.06.2026, original return date 20.06.2026\n- 1 Optical Bench Clamp Set — taken on 15.06.2026, original return date 30.06.2026\n- 1 Beam Alignment Goggles — taken on 16.06.2026, original return date 03.07.2026\n\nAll three are now beyond their original return dates. We’ve updated the return deadline to 15.07.2026 so there’s a single closeout date for the lot. Please send everything back to the optics equipment room, or leave it with front reception clearly marked for lab asset check-in if nobody is there when you arrive.\n\nThere is also an outstanding late charge attached to this checkout: EUR 154.75. That amount is due by 21.07.2026. This is just the standard administrative handling on extended/overrun lab loans, nothing dramatic, but we do need the paperwork cleared.\n\nIf any of the above was already dropped off, or if another bench in Research has the gear now, reply-all with a quick note so we can straighten the log. The shared mailbox cases get a little messy sometimes, sorry.\n\nRegards,\nS. Iqbal\nLab Equipment Coordination\nCedarCrest Photonics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "research@cedarcrestphotonics.com",
+          "department": "Research",
+          "company": "CedarCrest Photonics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Laser Power Meter",
+            "quantity": 1,
+            "borrowedDate": "11.06.2026",
+            "expectedReturnDate": "20.06.2026"
+          },
+          {
+            "itemName": "Optical Bench Clamp Set",
+            "quantity": 1,
+            "borrowedDate": "15.06.2026",
+            "expectedReturnDate": "30.06.2026"
+          },
+          {
+            "itemName": "Beam Alignment Goggles",
+            "quantity": 1,
+            "borrowedDate": "16.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "15.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 154.75,
+        "feeDueDate": "21.07.2026"
+      }
+    },
+    {
+      "emailText": "To: nadia.elmansouri@brightshorehealth.com\nFrom: clinicalassets@brightshorehealth.com\nSubject: quick reminder on the ultrasound probe\n\nHi Nadia,\n\nJust a note from asset control at BrightShore Health for the Clinical Operations side.\n\nWe have 1 Portable Ultrasound Probe checked out to you from 29.06.2026, with the return date coming up on 11.07.2026. When you’re finished with it, please bring it back to the clinical equipment room or leave it at the main reception desk in a labeled handoff bag and we’ll collect it.\n\nNo issue at all if it’s still in use right now, this is only the usual reminder before the due date. If your unit still needs it beyond 11.07.2026, send us a quick email before then so we can see what’s available. thanks.\n\nBest,\nAmina\nClinical Asset Desk\nBrightShore Health",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Nadia El Mansouri",
+          "recipientEmail": "nadia.elmansouri@brightshorehealth.com",
+          "department": "Clinical Operations",
+          "company": "BrightShore Health"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Portable Ultrasound Probe",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "11.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: carlos.mendoza@ironweavefab.com\nFrom: maintstores@ironweavefab.com\nSubject: please return borrowed tools by 19/07\n\nCarlos,\n\nNeed to close out a couple of tool checkouts for Maintenance at IronWeave Fabrication.\n\nStill showing out:\n- Torque Wrench Set x1 — signed out 08.06.2026, original due date 26.06.2026\n- Laser Distance Meter x1 — signed out 19.06.2026, original due date 02.07.2026\n\nThese are both behind schedule now. We’ve put in an extension through 19.07.2026, so please get them back to the maintenance tool room by then. If the room is locked, leave them with front reception and ping us after so they don’t just sit there untagged.\n\nAt the moment we’re not adding any late charge on this one, basically a courtesy extension while we clear older tickets. Please don’t read that as open-ended, though — we do need the tools physically returned or at least confirmed in another supervisor’s custody.\n\nIf one of them is on the floor with another tech, send the name. half the time that’s what happened.\n\ncheers,\nDan\nStores / Tool Crib\nIronWeave Fabrication",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Carlos Mendoza",
+          "recipientEmail": "carlos.mendoza@ironweavefab.com",
+          "department": "Maintenance",
+          "company": "IronWeave Fabrication"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Torque Wrench Set",
+            "quantity": 1,
+            "borrowedDate": "08.06.2026",
+            "expectedReturnDate": "26.06.2026"
+          },
+          {
+            "itemName": "Laser Distance Meter",
+            "quantity": 1,
+            "borrowedDate": "19.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "19.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: yuki.sato@riverstonelegaltech.com\nFrom: Office Services Equipment Desk <office.services@riverstonelegaltech.com>\nSubject: quick nudge on the projector + tablet\n\nHi Yuki,\n\nJust sending a quick reminder from Office Services at Riverstone LegalTech before these slip my list again.\n\nWe still have two items checked out under your name for the Office Services team:\n- 1 Conference Room Projector, taken on 04.07.2026, due back on 06.07.2026\n- 1 Visitor Access Tablet, taken on 02.07.2026, due back on 21.07.2026\n\nCould you please return both to the front reception or the Office Services counter when you’re done with them? If the projector is still needed for room bookings today/tomorrow, that’s fine, just reply and let me know so I can update the sheet. The tablet is mainly the one I need visibility on because visitors are using the backup pool a bit more this month.\n\nIf you already dropped one of these off and it just hasn’t been logged yet, ignore my note — we’ve had a couple of same-day handoffs not show up right away. Also, if someone else on your floor is holding the projector after your booking, a quick heads-up is enough.\n\nThanks for checking.\n\nMina\nOffice Services\nRiverstone LegalTech",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Yuki Sato",
+          "recipientEmail": "yuki.sato@riverstonelegaltech.com",
+          "department": "Office Services",
+          "company": "Riverstone LegalTech"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Conference Room Projector",
+            "quantity": 1,
+            "borrowedDate": "04.07.2026",
+            "expectedReturnDate": "06.07.2026"
+          },
+          {
+            "itemName": "Visitor Access Tablet",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "21.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: engineering@novaspaninfrastructure.com\nFrom: Tools & Asset Control <assets@novaspaninfrastructure.com>\nSubject: Re: outstanding field gear return for Engineering\n\nHello,\n\nFollowing up for the Engineering group at NovaSpan Infrastructure because a few field items are still showing as not returned and their original return dates have now gone by.\n\nThe outstanding gear on our side is:\n- 1 Survey Laser Level, checked out on 07.06.2026, originally due 16.06.2026\n- 1 Site Access Key Set, checked out on 10.06.2026, originally due 27.06.2026\n- 1 Concrete Moisture Meter, checked out on 14.06.2026, originally due 01.07.2026\n\nWe’ve put in an updated return deadline of 24.07.2026 so there is still a window to close this out without more back-and-forth. Please have the items brought back to the site stores room or handed to main reception if no one is at the counter. If any of them are still on an active project, just send a note with the location and who has them; that’s enough for now.\n\nAlso, there is a late-use charge currently on the record for these items: USD 95, with payment due by 12.07.2026. This is just the standard admin charge tied to the extended hold period, nothing dramatic, but it does need to be cleared through your normal internal process. If Finance needs a backup note from us, we can send one over.\n\nOne more thing — if the key set has been passed between crews, please don’t just reply “returned” unless it has actually been handed in, we’ve had that happen before and then everyone loses half a day looking for it. Not blaming anybody, just trying to avoid the usual circus.\n\nThanks,\nDarren Pike\nTools & Asset Control\nNovaSpan Infrastructure",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "engineering@novaspaninfrastructure.com",
+          "department": "Engineering",
+          "company": "NovaSpan Infrastructure"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Survey Laser Level",
+            "quantity": 1,
+            "borrowedDate": "07.06.2026",
+            "expectedReturnDate": "16.06.2026"
+          },
+          {
+            "itemName": "Site Access Key Set",
+            "quantity": 1,
+            "borrowedDate": "10.06.2026",
+            "expectedReturnDate": "27.06.2026"
+          },
+          {
+            "itemName": "Concrete Moisture Meter",
+            "quantity": 1,
+            "borrowedDate": "14.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "24.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 95,
+        "feeDueDate": "12.07.2026"
+      }
+    },
+    {
+      "emailText": "To: anika.schneider@wildfernstudios.com\nFrom: Production Kit Room <kitroom@wildfernstudios.com>\nSubject: FW: gear return dates coming up\n\nHey Anika,\n\nSmall reminder from the kit room at WildFern Studios — I’m doing a pass on the Media Production checkouts and saw two pieces still signed out to you.\n\nThey are:\n- 1 Shotgun Microphone, borrowed on 03.07.2026, due on 05.07.2026\n- 1 Camera Battery Charger, borrowed on 01.07.2026, due on 16.07.2026\n\nCan you bring them back to the production equipment room once the shoot wraps, or leave them with reception if you’re coming in after hours? Please just label the charger if it’s packed with another camera case so it doesn’t disappear into the general pile again — that happened last week and, honestly, what a mess.\n\nIf you still need the mic for pickups, no problem, just send me a quick reply before the date on the checkout so I can note it properly. I’m mostly trying to keep the next booking from turning into a scavenger hunt. The charger is easier, but I’d still like it back on schedule because we’re thin on spares at the moment.\n\nThanks a lot,\nJules\nProduction Kit Room\nWildFern Studios",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Anika Schneider",
+          "recipientEmail": "anika.schneider@wildfernstudios.com",
+          "department": "Media Production",
+          "company": "WildFern Studios"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Shotgun Microphone",
+            "quantity": 1,
+            "borrowedDate": "03.07.2026",
+            "expectedReturnDate": "05.07.2026"
+          },
+          {
+            "itemName": "Camera Battery Charger",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "16.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: kwame.mensah@purelatticechem.com\nFrom: Lab Asset Office <labassets@purelatticechem.com>\nSubject: return follow-up: pH meter / transport case\n\nHi Kwame,\n\nI’m chasing a couple of lab items still out with Quality Control at PureLattice Chem. According to our log, both are now beyond the original return dates.\n\nCurrently showing as checked out:\n- 1 Digital pH Meter, collected on 18.06.2026, first due back 23.06.2026\n- 1 Sample Transport Case, collected on 19.06.2026, first due back 04.07.2026\n\nWe’ve extended the return deadline to 26.07.2026. Please drop both items at the lab stores window, or if stores is shut when you come by, leave them with reception in a sealed handoff bag and send me a quick note after. The pH meter especially needs to be logged back in because calibration scheduling is tied to its return, and if it sits in limbo the next team starts emailing everybody. You know how that goes.\n\nThere is also an outstanding late charge of EUR 58.25 on the file, payable by 20.07.2026. This is just the standard charge for equipment retained beyond the original dates; no further action is needed beyond arranging the return and routing the payment through the usual internal approval path. If you need a copy of the fee notice for your records, I can forward it over.\n\nIf one of these was passed to another analyst or moved with field samples, just tell me where it ended up. Even a slightly vague answer is better than radio silence, frankly.\n\nThanks,\nR. Delaney\nLab Asset Office\nPureLattice Chem",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Kwame Mensah",
+          "recipientEmail": "kwame.mensah@purelatticechem.com",
+          "department": "Quality Control",
+          "company": "PureLattice Chem"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Digital pH Meter",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "23.06.2026"
+          },
+          {
+            "itemName": "Sample Transport Case",
+            "quantity": 1,
+            "borrowedDate": "19.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "26.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 58.25,
+        "feeDueDate": "20.07.2026"
+      }
+    },
+    {
+      "emailText": "To: elena.petrova@cloudharborfinance.com\nFrom: Workplace Support <workplacesupport@cloudharborfinance.com>\nSubject: Boardroom speakerphone return reminder\n\nHello Elena,\n\nJust a note from Workplace Support at CloudHarbor Finance. We still have one Boardroom Speakerphone signed out to you for the Corporate Services side.\n\nOur log shows:\n- 1 Boardroom Speakerphone, borrowed on 28.06.2026, due on 13.07.2026\n\nWhen you’re finished with it, please return it to reception on level 1 or directly to the Workplace Support desk. If it’s still being used for a meeting run, that’s completely fine — I just need to keep track of where it is, since there are a few boardroom bookings stacked together next week and people start asking for “the good speakerphone” like there’s only one in the building... which, okay, there kind of is.\n\nIf you’ve already handed it back and I’m behind on updating the tracker, please ignore this email. Otherwise, a quick reply with the planned drop-off time would help.\n\nThanks,\nMarina\nWorkplace Support\nCloudHarbor Finance",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Elena Petrova",
+          "recipientEmail": "elena.petrova@cloudharborfinance.com",
+          "department": "Corporate Services",
+          "company": "CloudHarbor Finance"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Boardroom Speakerphone",
+            "quantity": 1,
+            "borrowedDate": "28.06.2026",
+            "expectedReturnDate": "13.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: support@tundrasignalnetworks.com\nFrom: equipment.desk@tundrasignalnetworks.com\nSubject: Quick follow-up on Support gear still out\n\nHello,\n\nDoing a catch-up from the equipment room at Tundra Signal Networks and I still have a few items showing out with the Support team. Looks like they haven't made it back yet, so just sending a nudge before this drifts any further.\n\nWhat I have on the log:\n- 1 Network Cable Tester, checked out on 09.06.2026, originally due back 22.06.2026\n- 1 Portable Router, checked out on 12.06.2026, originally due back 25.06.2026\n- 1 Fiber Cleaning Kit, checked out on 21.06.2026, originally due back 03.07.2026\n\nAll three are now behind schedule. We’ve extended the return window and can work with the updated date of 13.07.2026. Please treat that as the current deadline.\n\nNo charge is being added at the moment — this is just a courtesy extension so we can get the inventory straightened out. If the kit is still in active field use, just reply and say so, that’s fine, but I do need confirmation because someone else asked about the cable tester this morning.\n\nPlease drop everything at the equipment room or leave it with reception if no one from asset control is around. If only part of it can come back today, send a quick note with what’s still in use.\n\nThanks,\nNina\nEquipment Desk\nTundra Signal Networks",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "support@tundrasignalnetworks.com",
+          "department": "Support",
+          "company": "Tundra Signal Networks"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Network Cable Tester",
+            "quantity": 1,
+            "borrowedDate": "09.06.2026",
+            "expectedReturnDate": "22.06.2026"
+          },
+          {
+            "itemName": "Portable Router",
+            "quantity": 1,
+            "borrowedDate": "12.06.2026",
+            "expectedReturnDate": "25.06.2026"
+          },
+          {
+            "itemName": "Fiber Cleaning Kit",
+            "quantity": 1,
+            "borrowedDate": "21.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "13.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: ravi.patel@everglenhospitality.com\nFrom: av.assets@everglenhospitality.com\nSubject: Re: AV items due back this month\n\nHi Ravi,\n\nJust a friendly reminder from the AV/assets side at EverGlen Hospitality. I’m checking a couple of items currently signed out for the Events group and wanted to send the dates over before they sneak up on us.\n\nHere’s what I have:\n\n- 1 Portable PA Speaker — taken on 02.07.2026, due on 08.07.2026\n- 1 Wireless Presentation Clicker — taken on 01.07.2026, due on 19.07.2026\n\nIf the speaker is no longer needed after the current setup, could you send it back to reception or the AV cabinet when you get a chance? The clicker has a bit more time, but I’d still appreciate it if it comes back by the 19th so we can turn it around for the next booking.\n\nNo issue if one item returns before the other. Just label them with your name or the room/event if you’re handing them off through the front desk. Saves us from guessing later, haha.\n\nIf plans changed and you need either item a little longer, reply before the due date and we can check availability. Trying to avoid double-booking gear, that’s all.\n\nThanks a lot,\nMaya\nAV & Equipment Coordination\nEverGlen Hospitality",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Ravi Patel",
+          "recipientEmail": "ravi.patel@everglenhospitality.com",
+          "department": "Events",
+          "company": "EverGlen Hospitality"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Portable PA Speaker",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "08.07.2026"
+          },
+          {
+            "itemName": "Wireless Presentation Clicker",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "19.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: mariana.costa@opalridgearchitects.com\nFrom: fieldtools@opalridgearchitects.com\nSubject: Return reminder for laser unit + admin fee note\n\nHi Mariana,\n\nI’m following up from the field tools cabinet at OpalRidge Architects about the Laser Measuring Device currently still checked out under your name for the Site Planning team.\n\nAccording to the log, the unit was collected on 17.06.2026 and its original return date was 29.06.2026. Since it hasn’t been checked back in yet, the file now shows it as overdue. We have recorded an updated return deadline of 10.07.2026, so please make sure the device is returned by that date if it has not already been dropped off and simply not scanned back in.\n\nThere is also an administrative late charge attached on this one: USD 133. The payment deadline for that charge is 22.07.2026. This is just the standard equipment handling fee once a measuring unit stays out beyond the scheduled period; nothing unusual, but I do need to mention it clearly.\n\nIf the laser device is still on an active site visit, please send me a quick reply today with the location or expected handoff timing. Otherwise, the easiest option is to return it to reception or directly to the equipment room on the 2nd floor. If someone else is bringing it in for you, that’s okay too — just ask them to note your name so we can close the record properly.\n\nOne more thing, if the unit was returned already and this crossed with that, sorry. We’ve had a couple delayed check-ins this week.\n\nBest,\nClaire M.\nField Tools / Office Admin\nOpalRidge Architects",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Mariana Costa",
+          "recipientEmail": "mariana.costa@opalridgearchitects.com",
+          "department": "Site Planning",
+          "company": "OpalRidge Architects"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Laser Measuring Device",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "29.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "10.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 133,
+        "feeDueDate": "22.07.2026"
+      }
+    },
+    {
+      "emailText": "To: operations@sunvaultsolar.com\nFrom: toolsandfleet@sunvaultsolar.com\nSubject: Ops equipment return dates coming up\n\nHi there,\n\nSmall reminder from Tools & Fleet at SunVault Solar — I’m reviewing a few current checkouts for the Operations group and wanted to flag the return dates before the schedule gets crowded.\n\nStill out on our side:\n- 1 Clamp Meter, collected 25.06.2026, due back 09.07.2026\n- 1 Panel Inspection Drone, collected 26.06.2026, due back 24.07.2026\n\nThe clamp meter is the sooner one, so if that job is wrapped up, please send it back to the tool room or leave it with main reception for internal pickup. The drone is due later, on 24.07.2026, but I’m including it now since we’ve got another inspection request penciled in after that week and need to plan battery checks + sign-out.\n\nTotally fine if both items return separately. Just make sure the charger/case goes with the drone when it comes back; we keep ending up with loose components and then everyone swears they left them together :)\n\nIf your team still needs either item through the due date window, let me know before then so I can note it and see what can be shifted.\n\nCheers,\nDerek\nTools & Fleet Control\nSunVault Solar",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "operations@sunvaultsolar.com",
+          "department": "Operations",
+          "company": "SunVault Solar"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Clamp Meter",
+            "quantity": 1,
+            "borrowedDate": "25.06.2026",
+            "expectedReturnDate": "09.07.2026"
+          },
+          {
+            "itemName": "Panel Inspection Drone",
+            "quantity": 1,
+            "borrowedDate": "26.06.2026",
+            "expectedReturnDate": "24.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: fatima.noor@granitemaplogistics.com\nFrom: warehouse.assets@granitemaplogistics.com\nSubject: Please close out scanner/tablet return this week\n\nHi Fatima,\n\nI’m reaching out from asset control at GraniteMap Logistics because a few devices assigned through Warehouse Systems are still showing as not returned, and the record now needs action.\n\nThe items on file are:\n- 2 Barcode Scanners, checked out on 20.06.2026, originally due 28.06.2026\n- 1 Inventory Tablet, checked out on 21.06.2026, originally due 04.07.2026\n\nSince those dates have passed, the checkout has been extended and the revised return deadline is 17.07.2026. Please use that as the final date for dropping the equipment back to the warehouse admin desk or leaving it with reception for pickup.\n\nThere is also a late charge pending in the amount of 28 €. That payment is due by 10.07.2026. I know that date lands before the updated physical return deadline, which is a bit annoying, but the admin fee follows the original timeline once the scanners/tablet remain out beyond the scheduled period. If Finance needs backup from our side, I can send the reference over.\n\nIf one or both scanners were transferred to another staff member, or the tablet is still tied up in a cycle count, please reply with a quick note so I can update the sheet. Even a short “still using, returning Friday” helps.\n\nWould appreciate getting this cleaned up soon — we’re short on handhelds again.\n\nThanks,\nLeah\nWarehouse Asset Control\nGraniteMap Logistics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Fatima Noor",
+          "recipientEmail": "fatima.noor@granitemaplogistics.com",
+          "department": "Warehouse Systems",
+          "company": "GraniteMap Logistics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Barcode Scanner",
+            "quantity": 2,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "28.06.2026"
+          },
+          {
+            "itemName": "Inventory Tablet",
+            "quantity": 1,
+            "borrowedDate": "21.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "17.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 28,
+        "feeDueDate": "10.07.2026"
+      }
+    },
+    {
+      "emailText": "To: marek.kowalski@polarstreamlabs.com\nFrom: labassets@polarstreamlabs.com\nSubject: quick nudge on the testing gear checkout\n\nHi Marek,\n\nJust chasing this before it slips through the cracks. We still have two items signed out under your name for the Prototype Testing group at PolarStream Labs, and I wanted to send a reminder ahead of the return dates.\n\nWhat I have on the sheet is:\n- 1 Environmental Data Logger, checked out on 30.06.2026, due back on 15.07.2026\n- 1 Precision Scale, checked out on 01.07.2026, due back on 22.07.2026\n\nNo issue if you're still using them within the booking window, of course. This is just the nudge so the equipment room doesn’t start emailing everyone at once later :) If you’re finished early, feel free to drop both items at the lab equipment desk on the ground floor. If someone else on the team is holding either one now, pls let us know so we can update the log properly.\n\nAlso, if the Precision Scale needs a quick condition check before hand-back, just mention it at drop-off. Same for the logger if any field notes or accessories ended up packed separately.\n\nThanks for helping us keep the pool moving.\n\nBest,\nNina\nLab Assets Coordinator\nPolarStream Labs",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Marek Kowalski",
+          "recipientEmail": "marek.kowalski@polarstreamlabs.com",
+          "department": "Prototype Testing",
+          "company": "PolarStream Labs"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Environmental Data Logger",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "15.07.2026"
+          },
+          {
+            "itemName": "Precision Scale",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "22.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: lucia.gomez@vertexlaneconsulting.com\nFrom: officeresources@vertexlaneconsulting.com\nSubject: Re: projector/webcam return - please send back by 08/07\n\nHi Lucía,\n\nA quick follow-up from our side because these two Training items are still showing as out.\n\nWe have:\n- 1 Training Room Projector borrowed on 18.06.2026, originally due 27.06.2026\n- 1 HD Webcam borrowed on 22.06.2026, originally due 01.07.2026\n\nBoth are now beyond the first return dates, but we’ve noted the extension that was agreed and can hold the file open until 08.07.2026. So please just make sure they come back by then, either to reception or directly to the office support cupboard on level 2. If cables/remotes are packed separately, please include those too — last month we had three orphan remotes and nobody knew what went with what, a bit of a mess honestly.\n\nAt the moment there’s no extra charge being added, this is basically a courtesy extension. If the projector is still being used for a session and 08.07 no longer works, tell us before that date and we’ll see what can be done. If not, just drop them off and reply with a quick “returned” so we can close it out.\n\nGracias,\nMarta\nWorkplace Support\nVertexLane Consulting",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Lucía Gómez",
+          "recipientEmail": "lucia.gomez@vertexlaneconsulting.com",
+          "department": "Training",
+          "company": "VertexLane Consulting"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Training Room Projector",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "27.06.2026"
+          },
+          {
+            "itemName": "HD Webcam",
+            "quantity": 1,
+            "borrowedDate": "22.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "08.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: facilities@mistyharborhotels.com\nFrom: securityadmin@mistyharborhotels.com\nSubject: master key programmer return reminder\n\nHello,\n\nSending a reminder from the security/admin side at Misty Harbor Hotels about one item still checked out for the Facilities team.\n\nAccording to our log, the Master Room Key Programmer (1 unit) was collected on 24.06.2026 and is due for return on 06.07.2026. Just flagging it now so it can be sent back before that date rather than us having to go hunting for it after a shift change. These things tend to wander, somehow.\n\nPlease return it to the security office at the main reception desk, ideally with any connected power adapter or case that went with it. If the programmer is still needed for room access work through the due date, please email back before 06.07 so we can note that and avoid confusion in the handover book. A simple reply is enough, no forms or anything.\n\nOne small ask: if another colleague currently has it physically, could you mention who? The mailbox here is shared, so a name helps us stop asking the wrong people.\n\nThanks,\nDarren\nSecurity Systems Admin\nMisty Harbor Hotels",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "facilities@mistyharborhotels.com",
+          "department": "Facilities",
+          "company": "Misty Harbor Hotels"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Master Room Key Programmer",
+            "quantity": 1,
+            "borrowedDate": "24.06.2026",
+            "expectedReturnDate": "06.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: chen.wei@quantummillmanufacturing.com\nFrom: toolcontrol@quantummillmanufacturing.com\nSubject: FW: outstanding metrology tools / return by 12 July + admin fee note\n\nHi Chen,\n\nI’m writing from tool control because two measurement items checked out for Production Engineering are still open on our side and both are now beyond their original return dates.\n\nThe current record shows:\n- 1 Digital Caliper Set, borrowed on 16.06.2026, original return date 19.06.2026\n- 1 Surface Roughness Tester, borrowed on 18.06.2026, original return date 02.07.2026\n\nPer the update already noted with the crib, the revised deadline for both items is 12.07.2026. Please return them to the metrology window in the equipment room by that date, with any protective case, probe, charger, or accessory that came out with them. If they’ve already been dropped off and the register just wasn’t updated yet, reply back and we’ll sort it manually. Happens more than it should tbh.\n\nBecause the return window has been exceeded, an administrative late charge is now showing on the file: EUR 177.40. That amount is due by 18.07.2026. This is just the standard internal recovery charge tied to extended retention of controlled tools; it isn’t meant as a disciplinary thing, only housekeeping/accounting so Finance stops poking us.\n\nIf there’s a production hold or calibration-related reason the Surface Roughness Tester cannot be released immediately, let us know today. Same idea for the caliper set. We may still need the items physically checked back in first before any further arrangement can be considered.\n\nPlease send a quick confirmation once returned.\n\nRegards,\nA. Patel\nTool Control / Metrology Support\nQuantumMill Manufacturing",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Chen Wei",
+          "recipientEmail": "chen.wei@quantummillmanufacturing.com",
+          "department": "Production Engineering",
+          "company": "QuantumMill Manufacturing"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Digital Caliper Set",
+            "quantity": 1,
+            "borrowedDate": "16.06.2026",
+            "expectedReturnDate": "19.06.2026"
+          },
+          {
+            "itemName": "Surface Roughness Tester",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "12.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 177.4,
+        "feeDueDate": "18.07.2026"
+      }
+    },
+    {
+      "emailText": "To: isabella.moretti@harborlinemedical.com\nFrom: biomedassets@harborlinemedical.com\nSubject: friendly reminder: cable set and tester return dates coming up\n\nHi Isabella,\n\nJust a friendly note from the asset room for Biomedical Engineering at HarborLine Medical before the schedule gets crowded next week.\n\nWe still have the following equipment checked out to you:\n- 1 ECG Monitor Cable Set, taken on 27.06.2026, due on 17.07.2026\n- 1 Infusion Pump Tester, taken on 29.06.2026, due on 20.07.2026\n\nNothing urgent-urgent here, this is only a heads-up before those dates arrive. When you’re done with them, please return both to the biomed equipment room near workshop receiving. If the cable set has been separated into smaller pouches or the tester is with its leads stored elsewhere, just bundle what you can and we’ll reconcile the rest at the desk. We’d rather get the main units back on time than have people delay because one adapter is hiding in a drawer somewhere.\n\nIf either item is still needed for bench checks closer to the due date, that’s fine, just keep the dates above in view. A quick reply with your plan helps us manage upcoming bookings, especially on shared diagnostic gear.\n\nThanks a lot,\nRina\nBiomedical Asset Support\nHarborLine Medical",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Isabella Moretti",
+          "recipientEmail": "isabella.moretti@harborlinemedical.com",
+          "department": "Biomedical Engineering",
+          "company": "HarborLine Medical"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "ECG Monitor Cable Set",
+            "quantity": 1,
+            "borrowedDate": "27.06.2026",
+            "expectedReturnDate": "17.07.2026"
+          },
+          {
+            "itemName": "Infusion Pump Tester",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "20.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: samuel.okoye@aetherprintworks.com\nFrom: maintenance.assets@aetherprintworks.com\nSubject: Re: still need these back from Press Maintenance\n\nHi Samuel,\n\nJust circling back because these are still showing out under your name with the Press Maintenance team, and the original return dates have now gone by.\n\nWhat we still have on record:\n- 1 Color Densitometer, checked out on 12.06.2026, originally due back 26.06.2026\n- 1 Plate Alignment Tool, checked out on 15.06.2026, originally due back 30.06.2026\n- 1 Maintenance Access Key, checked out on 19.06.2026, originally due back 03.07.2026\n\nWe’ve extended the return window and need everything back by 22.07.2026.\n\nPlease drop the items at the maintenance stores cage when you’re back on site, or hand them to the front desk if that’s quicker and they’ll log it over to us. No fee is being added at the moment — this is just the courtesy extension, so please try not to let the new date slip too.\n\nIf one of the items has already been returned and the sheet just hasn’t caught up yet, send me a quick note and I’ll sort it. The access key especially we need accounted for.\n\nThanks,\nRita\nEquipment & Tool Control\nAether PrintWorks",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Samuel Okoye",
+          "recipientEmail": "samuel.okoye@aetherprintworks.com",
+          "department": "Press Maintenance",
+          "company": "Aether PrintWorks"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Color Densitometer",
+            "quantity": 1,
+            "borrowedDate": "12.06.2026",
+            "expectedReturnDate": "26.06.2026"
+          },
+          {
+            "itemName": "Plate Alignment Tool",
+            "quantity": 1,
+            "borrowedDate": "15.06.2026",
+            "expectedReturnDate": "30.06.2026"
+          },
+          {
+            "itemName": "Maintenance Access Key",
+            "quantity": 1,
+            "borrowedDate": "19.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "22.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: it@brookfieldlearning.org\nFrom: assetdesk@brookfieldlearning.org\nSubject: Quick return reminder for a couple of shared AV/IT items\n\nHello,\n\nSmall heads-up from the asset desk at Brookfield Learning — we’re doing a tidy-up on shared equipment and there are two items still checked out to the IT group.\n\nI’ve got the following on the list:\n\n- 1 Chromebook Charger Cart Key, taken on 01.07.2026, due on 10.07.2026\n- 1 Classroom Projector Remote, taken on 03.07.2026, due on 18.07.2026\n\nNothing urgent-panicky here, just wanted to send a reminder before the dates get missed. If both are still in use, that’s fine, but please make sure the charger cart key comes back to the IT desk by 10 July and the projector remote by 18 July. If somebody else on the team is holding them now, could you forward this along or reply with the current holder? saves us chasing the wrong mailbox, heh.\n\nYou can leave either item at the main IT counter or with reception marked for IT assets and we’ll log them back in. If they’ve already been dropped off and we’re just behind updating the register, let me know and I’ll check manually.\n\nThanks much,\nDarren P.\nIT Asset Desk\nBrookfield Learning",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "it@brookfieldlearning.org",
+          "department": "IT",
+          "company": "Brookfield Learning"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Chromebook Charger Cart Key",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "10.07.2026"
+          },
+          {
+            "itemName": "Classroom Projector Remote",
+            "quantity": 1,
+            "borrowedDate": "03.07.2026",
+            "expectedReturnDate": "18.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: noah.smith@skyquarrydrones.com\nFrom: testequipment@skyquarrydrones.com\nSubject: FW: return of battery packs / balancing kit + admin fee note\n\nNoah,\n\nNeed to get this cleaned up please. We still show a couple of Flight Testing items out on your side and the original return dates are behind us now.\n\nLogged items are:\n- 2 Drone Battery Pack units, signed out 11.06.2026, original return date 20.06.2026\n- 1 Propeller Balancing Kit, signed out 14.06.2026, original return date 24.06.2026\n\nPer the extension already noted, the revised deadline to get everything back to the test equipment room is 09.07.2026. If you’re off-site, reception can accept the kit and have it brought over, but for the battery packs please hand them directly to the equipment bench so they can be inspected and put on the right charging cycle.\n\nAlso, admin has attached a late-use charge of USD 49.99 to this checkout. That amount is due by 11.07.2026. This isn’t meant as a warning-shot or anything dramatic, it’s just the standard charge once gear stays out beyond the initial return window and we have to keep it reserved in the system.\n\nIf one battery pack has already been swapped back in, tell me which serial pair was returned because right now it still reads as two outstanding. The balancing kit also tends to wander between benches, so if another pilot or tech borrowed it off you informally, please send the name so we can stop annoying the wrong person.\n\nThanks,\nMarta\nFlight Assets / Test Equipment\nSkyQuarry Drones",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Noah Smith",
+          "recipientEmail": "noah.smith@skyquarrydrones.com",
+          "department": "Flight Testing",
+          "company": "SkyQuarry Drones"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Drone Battery Pack",
+            "quantity": 2,
+            "borrowedDate": "11.06.2026",
+            "expectedReturnDate": "20.06.2026"
+          },
+          {
+            "itemName": "Propeller Balancing Kit",
+            "quantity": 1,
+            "borrowedDate": "14.06.2026",
+            "expectedReturnDate": "24.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "09.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 49.99,
+        "feeDueDate": "11.07.2026"
+      }
+    },
+    {
+      "emailText": "To: leila.haddad@amberroutelegal.com\nFrom: officeadmin@amberroutelegal.com\nSubject: gentle reminder on scanner + monitor return dates\n\nHi Leila,\n\nJust sending a quick note from Office Administration at AmberRoute Legal so these don’t sneak up on us.\n\nRight now I have:\n- 1 Document Scanner borrowed on 28.06.2026, due on 05.07.2026\n- 1 Portable Monitor borrowed on 30.06.2026, due on 25.07.2026\n\nThe scanner is the earlier one coming up, so if you’re finished with it before 5 July, please leave it with reception or bring it straight back to the admin cupboard on level 2. The portable monitor can come back any time before 25 July if your setup changes sooner.\n\nIf either item is still being used for a filing/project push, no problem, just keep the return dates in mind and send me a line if you think you’ll need to keep something a bit longer. We’re trying to avoid the usual last-minute scavenger hunt for shared kit :) Also, if another person in the office borrowed the monitor from you temporarily, please mention that so I can make a note.\n\nAppreciate it,\nNadia\nOffice Administration\nAmberRoute Legal",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Leila Haddad",
+          "recipientEmail": "leila.haddad@amberroutelegal.com",
+          "department": "Office Administration",
+          "company": "AmberRoute Legal"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Document Scanner",
+            "quantity": 1,
+            "borrowedDate": "28.06.2026",
+            "expectedReturnDate": "05.07.2026"
+          },
+          {
+            "itemName": "Portable Monitor",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "25.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: fieldops@cedartrailgeoservices.com\nFrom: gearcontrol@cedartrailgeoservices.com\nSubject: please return field kit by 16.07 + fee posted on this checkout\n\nHello,\n\nFollowing up with the Field Operations mailbox because three pieces of shared gear from CedarTrail GeoServices are still listed as out, and all three are beyond their original return dates.\n\nCurrent record shows:\n- 1 Soil Sampling Auger, taken 08.06.2026, first due back 23.06.2026\n- 1 Handheld GIS Receiver, taken 13.06.2026, first due back 02.07.2026\n- 1 Survey Tripod, taken 14.06.2026, first due back 27.06.2026\n\nWe’ve updated the return deadline to 16.07.2026. Please get the auger, GIS receiver, and tripod back to the field equipment room by then. If your crew is coming in late from site, you can leave the auger and tripod in the receiving bay cage, but the Handheld GIS Receiver needs to be handed directly to equipment control or reception so it isn’t left unsecured.\n\nThere is also a late charge on this file now: $111, due on 14.07.2026. Finance asked that we mention it in the reminder rather than separate mail, so that’s me mentioning it. Once the gear is checked in, we’ll close the open line items; the fee due date itself remains 14 July.\n\nIf these items were split between vehicles or moved between crews, please reply with who has what. The receiver in particular is one we need back into circulation fast, and the tripod inventory has been a bit messy this month tbh.\n\nRegards,\nElise\nField Gear Control\nCedarTrail GeoServices",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "fieldops@cedartrailgeoservices.com",
+          "department": "Field Operations",
+          "company": "CedarTrail GeoServices"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Soil Sampling Auger",
+            "quantity": 1,
+            "borrowedDate": "08.06.2026",
+            "expectedReturnDate": "23.06.2026"
+          },
+          {
+            "itemName": "Handheld GIS Receiver",
+            "quantity": 1,
+            "borrowedDate": "13.06.2026",
+            "expectedReturnDate": "02.07.2026"
+          },
+          {
+            "itemName": "Survey Tripod",
+            "quantity": 1,
+            "borrowedDate": "14.06.2026",
+            "expectedReturnDate": "27.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "16.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 111,
+        "feeDueDate": "14.07.2026"
+      }
+    },
+    {
+      "emailText": "To: mateo.alvarez@clearbrookretailtech.com\nFrom: retail.assets@clearbrookretailtech.com\nSubject: Quick nudge on the Store Systems kit\n\nHi Mateo,\n\nJust sending a scrappy reminder before this slips both our minds. We still show two pieces of ClearBrook RetailTech equipment checked out to you for the Store Systems side:\n\n- 1 POS Terminal Tester — taken on 02.07.2026, due back on 07.07.2026\n- 1 Barcode Printer — taken on 29.06.2026, due back on 13.07.2026\n\nNeither one is flagged as back in the room yet. The POS Terminal Tester is the one coming up first, so if you’re done with it, could you drop it at the IT/equipment desk on the ground floor? The printer can come back there too, same place, no need to split returns if it’s easier to bring both together before the later date.\n\nIf you still actively need either item for testing, just reply and say so — not a problem, we mainly need the checkout log kept current because another Store Systems request may be coming in. Also, small favor: if the barcode printer was moved to a bench or another team area, pls mention where, saves us chasing it later.\n\nThanks for taking a look at this when you have a minute.\n\nBest,\nNina\nAsset & Equipment Desk\nClearBrook RetailTech",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Mateo Alvarez",
+          "recipientEmail": "mateo.alvarez@clearbrookretailtech.com",
+          "department": "Store Systems",
+          "company": "ClearBrook RetailTech"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "POS Terminal Tester",
+            "quantity": 1,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "07.07.2026"
+          },
+          {
+            "itemName": "Barcode Printer",
+            "quantity": 1,
+            "borrowedDate": "29.06.2026",
+            "expectedReturnDate": "13.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: aiko.yamamoto@frostlinebiologics.com\nFrom: labassets@frostlinebiologics.com\nSubject: Re: return timing for lab equipment\n\nHello Aiko,\n\nI’m following up from the lab equipment side at Frostline Biologics regarding two items still checked out under your name for work in Sample Management. Our sheet shows:\n\n• Cryogenic Sample Rack, 1 unit — collected 10.06.2026, original return date 21.06.2026\n• Temperature Probe, 1 unit — collected 12.06.2026, original return date 04.07.2026\n\nBoth dates have now passed, so this is an overdue reminder, but we’ve already noted an extension for you. Please return both items by 25.07.2026.\n\nAt the moment, no late charge is being added. We’ve left it as a courtesy extension so the rack and probe can make their way back without extra admin. If they’re still in active use for sample storage or temp verification, that’s okay — just send a quick reply so we know the revised date still works.\n\nWhen ready, please drop them at the lab support window, or if the probe needs a handoff because it’s still in a controlled area, let us know and we’ll arrange pickup. If anything has changed condition-wise, especially with the probe cable or rack labeling, add a note. Doesn’t have to be formal.\n\nThanks,\nMara\nLab Assets / Research Support\nFrostline Biologics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Aiko Yamamoto",
+          "recipientEmail": "aiko.yamamoto@frostlinebiologics.com",
+          "department": "Sample Management",
+          "company": "Frostline Biologics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Cryogenic Sample Rack",
+            "quantity": 1,
+            "borrowedDate": "10.06.2026",
+            "expectedReturnDate": "21.06.2026"
+          },
+          {
+            "itemName": "Temperature Probe",
+            "quantity": 1,
+            "borrowedDate": "12.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "25.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: operations@maplecrestaviation.com\nFrom: groundsupport@maplecrestaviation.com\nSubject: ops gear return reminder for this month\n\nHello,\n\nQuick note to the Operations group at MapleCrest Aviation because we have two shared ground items still signed out on the equipment board and wanted to catch them before the due dates sneak up.\n\nCurrent checkout list shows:\n\n- Ramp Radio x1 — picked up 26.06.2026, due back 08.07.2026\n- Aircraft Towbar Pin Set x1 — picked up 27.06.2026, due back 19.07.2026\n\nNo issue on timing yet, this is just a heads-up reminder so the handback can be planned around the shift rota. The radio can come back to the ramp equipment cage, and the towbar pin set can be left with the ground support counter in the same area. If both are still being used on active turns, fine, just maybe reply-all with who has them at the moment because shared mailbox checkouts get fuzzy pretty fast.\n\nAlso, if the radio battery was swapped during use, a small note with it helps. Not mandatory, just useful. We’ve had a couple come back mixed up lately.\n\nAppreciate it,\nDarren\nGround Equipment Control\nMapleCrest Aviation",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "operations@maplecrestaviation.com",
+          "department": "Operations",
+          "company": "MapleCrest Aviation"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Ramp Radio",
+            "quantity": 1,
+            "borrowedDate": "26.06.2026",
+            "expectedReturnDate": "08.07.2026"
+          },
+          {
+            "itemName": "Aircraft Towbar Pin Set",
+            "quantity": 1,
+            "borrowedDate": "27.06.2026",
+            "expectedReturnDate": "19.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: zanele.khumalo@bricklanecivils.com\nFrom: plantdesk@bricklanecivils.com\nSubject: outstanding site equipment + admin fee note\n\nHi Zanele,\n\nNeed to chase this one, sorry. We still have two BrickLane Civils items showing as not returned from the Site Operations pool:\n\n1) Rebar Locator — 1 unit, checked out on 09.06.2026, original due date 18.06.2026\n2) Site Radio Charger — 1 unit, checked out on 11.06.2026, original due date 01.07.2026\n\nBoth items are now overdue. We’ve updated the latest return deadline to 21.07.2026, so please make sure they’re back with the plant/equipment room by then, or sent in with the next site van if that’s the practical option.\n\nThere is also an admin late fee attached on this case: USD 73.6. That amount is due by 23.07.2026. This isn’t meant as a telling-off, just the standard charge once equipment sits out beyond the original dates and a follow-up extension has already been logged.\n\nIf the rebar locator is still needed on active works, let us know today rather than after the 21st. Same if the charger has been left in a gang box or site office somewhere and just needs collecting. A quick reply with location is enough, messy reply is fine.\n\nPlease don’t ignore this one — mostly because those small support items disappear weirdly often and then everybody swears they saw them last week.\n\nRegards,\nK. Mills\nPlant & Equipment Admin\nBrickLane Civils",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Zanele Khumalo",
+          "recipientEmail": "zanele.khumalo@bricklanecivils.com",
+          "department": "Site Operations",
+          "company": "BrickLane Civils"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Rebar Locator",
+            "quantity": 1,
+            "borrowedDate": "09.06.2026",
+            "expectedReturnDate": "18.06.2026"
+          },
+          {
+            "itemName": "Site Radio Charger",
+            "quantity": 1,
+            "borrowedDate": "11.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "21.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 73.6,
+        "feeDueDate": "23.07.2026"
+      }
+    },
+    {
+      "emailText": "To: jin.park@tidalwaveevents.com\nFrom: avcheckout@tidalwaveevents.com\nSubject: FW: AV gear due back soon\n\nHey Jin,\n\nDropping you a reminder from the checkout room at TidalWave Events before the week gets too noisy. We still have the following AV Services gear signed out to you:\n\n- Wireless Receiver Rack, qty 1 — taken on 03.07.2026, due on 06.07.2026\n- Stage Intercom Beltpack, qty 2 — taken on 02.07.2026, due on 15.07.2026\n\nSo the receiver rack is the first one coming up, and the two beltpacks have a bit more time, but if all of it is already off show and packed down, feel free to return the whole lot together. Saves an extra trip, honestly.\n\nPlease bring them back to the AV cage or leave them with tech stores if the cage is shut when you get in. If one of the beltpacks is still out on a case cart or with a crew lead, just reply with a rough location. Even “in bay 2 somewhere” is weirdly helpful.\n\nNo drama, just trying to keep the rack gear circulating because another request may land. Thanks.\n\ncheers,\nLen\nAV Checkout\nTidalWave Events",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Jin Park",
+          "recipientEmail": "jin.park@tidalwaveevents.com",
+          "department": "AV Services",
+          "company": "TidalWave Events"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Wireless Receiver Rack",
+            "quantity": 1,
+            "borrowedDate": "03.07.2026",
+            "expectedReturnDate": "06.07.2026"
+          },
+          {
+            "itemName": "Stage Intercom Beltpack",
+            "quantity": 2,
+            "borrowedDate": "02.07.2026",
+            "expectedReturnDate": "15.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: maintenance@stonebranchfoundry.com\nFrom: toolcrib@stonebranchfoundry.com\nSubject: Re: still out from the tool room\n\nHello,\n\nDoing a catch-up from the tool room for the Maintenance group at StoneBranch Foundry and I still show a few company items checked out to your side.\n\nWhat I have here:\n- 1 Infrared Thermometer, signed out on 07.06.2026, originally due back 19.06.2026\n- 1 Bearing Puller Set, signed out on 13.06.2026, originally due back 28.06.2026\n- 1 Lockout Tagout Kit, signed out on 16.06.2026, originally due back 04.07.2026\n\nAt this point all three are behind schedule. We’ve updated the return deadline to 11.07.2026, so please get them back to the maintenance stores counter by then, or send a quick note if they’re still in active use on a shutdown job. If someone else on the floor has them, no problem, just let us know who so we can stop chasing the wrong mailbox.\n\nAlso, admin has a conditional late charge pending on this checkout: USD 144, due by 13.07.2026. That’s not meant dramatically, it’s just the standard holdover charge once gear stays out beyond the agreed window. If the items are returned and there’s context we should note, we can usually clean up the record faster.\n\nPlease have the thermometer, puller set, and LOTO kit dropped back at the equipment room cage, or left with reception after hours if stores is closed. A heads-up email is appreciated because half the time things arrive with no tag and we end up guessing.\n\nThanks,\nMartin\nTool Crib / Facilities Support\nStoneBranch Foundry",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "maintenance@stonebranchfoundry.com",
+          "department": "Maintenance",
+          "company": "StoneBranch Foundry"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Infrared Thermometer",
+            "quantity": 1,
+            "borrowedDate": "07.06.2026",
+            "expectedReturnDate": "19.06.2026"
+          },
+          {
+            "itemName": "Bearing Puller Set",
+            "quantity": 1,
+            "borrowedDate": "13.06.2026",
+            "expectedReturnDate": "28.06.2026"
+          },
+          {
+            "itemName": "Lockout Tagout Kit",
+            "quantity": 1,
+            "borrowedDate": "16.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "11.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 144,
+        "feeDueDate": "13.07.2026"
+      }
+    },
+    {
+      "emailText": "To: camila.torres@ivorypeakconsulting.com\nFrom: officeops@ivorypeakconsulting.com\nSubject: quick reminder on the projector\n\nHi Camila,\n\nSmall note from Office Ops at IvoryPeak Consulting — the Portable Projector checked out for the Client Services team is still on our list. I have 1 unit borrowed on 04.07.2026, with a return date of 07.07.2026.\n\nIf you’re finished with it, can you bring it back to the reception storage cabinet on or before 07.07.2026? If you still need it for a client deck or room setup, just ping us before then and we’ll note it. Nothing urgent-urgent, just trying to keep the AV kit moving because we’ve had people asking for the same unit all week.\n\nPlease return it with the power lead if possible. Last time one came back without the cable and, well, chaos.\n\nThanks,\nNadia\nOffice Operations\nIvoryPeak Consulting",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Camila Torres",
+          "recipientEmail": "camila.torres@ivorypeakconsulting.com",
+          "department": "Client Services",
+          "company": "IvoryPeak Consulting"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Portable Projector",
+            "quantity": 1,
+            "borrowedDate": "04.07.2026",
+            "expectedReturnDate": "07.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: omar.farouk@nebulacargotech.com\nFrom: assets@nebulacargotech.com\nSubject: FW: equipment return follow-up\n\nHi Omar,\n\nFollowing up from asset control at Nebula CargoTech about two items still checked out under your name for Terminal Systems.\n\nOur log shows:\n- 1 Container Seal Reader borrowed on 17.06.2026, originally due on 22.06.2026\n- 1 Yard Access Transponder borrowed on 20.06.2026, originally due on 03.07.2026\n\nBoth are now past the original dates, but we’ve added an extension and can work with that. The revised drop-off date is 24.07.2026. Please return both items to the operations equipment window by that date, or send me a note if one of them is physically with another yard lead right now. That happens more than people admit, honestly.\n\nImportant bit: no late charge is being applied at this time. We’ve kept this as a courtesy extension so your team has a little room to finish up whatever gate or container checks are still running. After 24.07.2026 we’ll need either the equipment back or a proper handoff record, otherwise asset tracking starts escalating and it turns into a silly admin loop for everybody.\n\nIf you’re dropping them after hours, reception can hold the seal reader, but the transponder should be handed to the security desk so it gets signed in correctly. Just reply once done and I’ll clear the record off our side.\n\nThanks,\nR. Chen\nAsset Control\nNebula CargoTech",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Omar Farouk",
+          "recipientEmail": "omar.farouk@nebulacargotech.com",
+          "department": "Terminal Systems",
+          "company": "Nebula CargoTech"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Container Seal Reader",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "22.06.2026"
+          },
+          {
+            "itemName": "Yard Access Transponder",
+            "quantity": 1,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "03.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "24.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: lab@emeraldshorepharma.com\nFrom: qcassets@emeraldshorepharma.com\nSubject: Lab equipment return dates coming up\n\nHello,\n\nJust a quick inventory note from equipment coordination at EmeraldShore Pharma for the Lab. We’re reviewing a few shared instruments and I wanted to flag the items currently signed out to your area so the dates don’t sneak up on anyone.\n\nI have the following on record:\n- 1 Tablet Hardness Tester, borrowed on 01.07.2026, due on 09.07.2026\n- 1 Analytical Balance Weight Set, borrowed on 30.06.2026, due on 23.07.2026\n\nNo action needed today if they’re still in approved use, but please make sure each item is returned by its listed date. The hardness tester can come back to the QC equipment room once your checks are complete. The weight set should be handed directly to the metrology cabinet desk so it can be verified before being shelved again.\n\nIf your team expects a scheduling conflict with either date, let us know before the due day and we’ll see what can be arranged. We’re mainly trying to avoid last-minute scrambles because another bench may already be booked for the same equipment.\n\nThanks much,\nElise\nEquipment Coordination\nEmeraldShore Pharma",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "lab@emeraldshorepharma.com",
+          "department": "Lab",
+          "company": "EmeraldShore Pharma"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Tablet Hardness Tester",
+            "quantity": 1,
+            "borrowedDate": "01.07.2026",
+            "expectedReturnDate": "09.07.2026"
+          },
+          {
+            "itemName": "Analytical Balance Weight Set",
+            "quantity": 1,
+            "borrowedDate": "30.06.2026",
+            "expectedReturnDate": "23.07.2026"
+          }
+        ],
+        "isOverdue": false,
+        "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: petra.novak@horizonrailsystems.com\nFrom: fieldassets@horizonrailsystems.com\nSubject: return follow-up for inspection gear\n\nHi Petra,\n\nI’m circling back from field assets at Horizon Rail Systems because two inspection items assigned through the Track Inspection team are still showing as out.\n\nCurrent record says:\n- 1 Ultrasonic Rail Flaw Detector, borrowed on 06.06.2026, original return date 20.06.2026\n- 1 Track Gauge, borrowed on 15.06.2026, original return date 01.07.2026\n\nSince both dates have now gone by, we’ve entered an updated return deadline of 14.07.2026. Please have the equipment brought back to the depot equipment room by then, ideally with the carrying case and any accessories that went with it. If the detector is still on a field vehicle, just tell me which unit and who has custody, because right now the paperwork is a little muddy.\n\nThere is also a late charge attached on this file: EUR 190, payable by 20.07.2026. That’s simply the administrative fee now sitting against the extended checkout, not a disciplinary thing. If there’s supporting context from a line possession overrun or a reassigned inspection block, send that through and we’ll add it to the record. Sometimes that helps when finance reviews the charges, no promises, but it helps.\n\nPlease reply with either a return time or a status update today if you can. We’ve had another crew asking for the gauge and the flaw detector, so I’m trying to sort this before it turns into three separate email chains.\n\nRegards,\nJon M.\nField Asset Desk\nHorizon Rail Systems",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Petra Novak",
+          "recipientEmail": "petra.novak@horizonrailsystems.com",
+          "department": "Track Inspection",
+          "company": "Horizon Rail Systems"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Ultrasonic Rail Flaw Detector",
+            "quantity": 1,
+            "borrowedDate": "06.06.2026",
+            "expectedReturnDate": "20.06.2026"
+          },
+          {
+            "itemName": "Track Gauge",
+            "quantity": 1,
+            "borrowedDate": "15.06.2026",
+            "expectedReturnDate": "01.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "14.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 190,
+        "feeDueDate": "20.07.2026"
+      }
+    }
+  ],
+  "configs": {
+    "gt": {
+      "tier_id": "config_long_messy",
+      "tier_name": "Long Messy Configuration",
+      "general": {
+        "base_date": "05.07.2026",
+        "name_diversity": 1,
+        "p_recipient_name_null": 0.5,
+        "p_sender_name_null": 0,
+        "number_of_jsons": 70,
+        "output_format": 0
+      },
+      "scenario": {
+        "max_items": 5,
+        "overdueRate": 0.5,
+        "p_fee_when_overdue": 0.6
+      }
+    },
+    "json_message": {
+      "general": {
+        "e_tone": 4,
+        "e_length": 5,
+        "e_structure": 3,
+        "p_noise": 1,
+        "p_signature": 1,
+        "output_format": "json",
+        "language": "English"
+      },
+      "scenario": {}
+    }
+  }
+}

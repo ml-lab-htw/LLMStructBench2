@@ -1,0 +1,84 @@
+{
+  "title": "sick_leave_notification_request_batch",
+  "description": "Schema defining a batch of employee sick leave notification requests.",
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "description": "List of sick leave notification requests.",
+      "items": {
+        "title": "sick_leave_notification_request",
+        "description": "Schema defining the structure for an employee reporting sick leave to a recipient (e.g., HR/People Ops/manager), including dates, documentation, remote work, and partial-absence day details.",
+        "type": "object",
+        "properties": {
+          "employeeName": {
+            "type": "string",
+            "description": "Full name of the employee reporting sick leave."
+          },
+          "employeeEmail": {
+            "type": "string",
+            "description": "Employee's email address.",
+            "format": "email"
+          },
+          "recipientName": {
+            "type": ["string", "null"],
+            "description": "Full name of the recipient. Can be null if the message is sent to a role mailbox (e.g., HR/People Ops)."
+          },
+          "recipientEmail": {
+            "type": "string",
+            "description": "Recipient email address.",
+            "format": "email"
+          },
+          "firstSickDay": {
+            "type": "string",
+            "description": "First day of sickness (DD.MM.YYYY format).",
+            "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+          },
+          "lastSickDay": {
+            "type": ["string", "null"],
+            "description": "Last day of sickness (DD.MM.YYYY format) or null if open-ended.",
+            "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+          },
+          "doctorNoteProvided": {
+            "type": "boolean",
+            "description": "Indicates whether a doctor's note has already been provided."
+          },
+          "workFromHome": {
+          "type": "boolean",
+          "description": "Indicates whether the employee expects to perform remote work during the sickness period. This is independent from partialAbsenceDay: workFromHome can be true across full sick-leave days without implying that the employee is absent for only part of a single day."
+          },
+          "partialAbsenceDay": {
+          "type": "boolean",
+          "description": "Indicates whether the sickness affects only part of a single day, typically expressed by an explicit time window or part-day wording (e.g. morning only, until lunch, back in the afternoon). Remote work during the sickness period alone does not imply partialAbsenceDay = true."
+          },
+          "partialAbsenceStartTime": {
+            "type": ["string", "null"],
+            "description": "Start time of the partial absence (HH:MM, 24h). Must be provided if partialAbsenceDay is true; otherwise null.",
+            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "partialAbsenceEndTime": {
+            "type": ["string", "null"],
+            "description": "End time of the partial absence (HH:MM, 24h). Must be provided if partialAbsenceDay is true; otherwise null.",
+            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+          }
+        },
+        "required": [
+          "employeeName",
+          "employeeEmail",
+          "recipientName",
+          "recipientEmail",
+          "firstSickDay",
+          "lastSickDay",
+          "doctorNoteProvided",
+          "workFromHome",
+          "partialAbsenceDay",
+          "partialAbsenceStartTime",
+          "partialAbsenceEndTime"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requests"],
+  "additionalProperties": false
+}

@@ -1,0 +1,98 @@
+use_case_name = "Employee Sick Leave Emails"
+use_case_sentance = "emails employees send to inform HR, People Ops, or managers about sickness and absence"
+use_case_direction = "from the employee to HR, People Ops, or a direct recipient"
+
+use_case_fields = """
+Interpret and include all relevant fields from the JSON object:
+
+- employeeName:
+  The employee sending the email. Use as the sender name in the From: line and naturally in the signature if present.
+
+- employeeEmail:
+  The sender’s email address. Must be used in the From: header.
+
+- recipientName:
+  If present, address the email to this person directly (e.g., greeting, tone).
+  If null, treat the email as addressed to a department (HR / People Ops) and do not name an individual.
+
+- recipientEmail:
+  Must be used in the To: header. May be a person or a department mailbox.
+
+- firstSickDay:
+  The first day of absence. Must be reflected naturally in the email content.
+
+- lastSickDay:
+  The expected last day of absence.
+  If null, treat the absence as open-ended and communicate uncertainty naturally.
+
+- doctorNoteProvided:
+  Whether a doctor’s note has already been provided.
+  If false in longer absences, the email may mention that it will be submitted later.
+
+- workFromHome:
+  Whether the employee expects to work remotely during the absence.
+  If true, reflect this clearly but naturally.
+
+- partialAbsenceDay:
+  Whether the absence only affects part of the day.
+
+- partialAbsenceStartTime / partialAbsenceEndTime:
+  If partialAbsenceDay is true, reflect the time window naturally (e.g., “out this morning”, “available again after lunch”).
+"""
+
+use_case_logic = """
+Email content & realism rules (specific to sick leave emails)
+
+1) Core intent:
+   - Clearly inform the recipient about the employee’s sickness.
+   - Communicate when the absence starts and (if known) ends.
+   - Keep tone appropriate for internal HR / People Ops communication.
+
+2) Partial absence day handling:
+   - If partialAbsenceDay = true:
+     - Clearly indicate that the employee is only absent for part of a single day.
+     - Mention the relevant time window naturally.
+     - Use explicit part-day language such as “this morning”, “until lunch”, “from 09:00 to 13:30”, or “back this afternoon”.
+     - Do not frame this as a full sick day.
+
+3) Doctor’s note handling:
+   - If doctorNoteProvided = true:
+     - The email may mention that the doctor’s note is attached or already submitted.
+   - If doctorNoteProvided = false AND the absence exceeds 3 days or is open-ended:
+     - The email should sometimes mention that the doctor’s note will be provided later.
+   - Do not mention doctor’s notes for short (≤3 day) absences.
+
+4) Open-ended absences:
+   - If lastSickDay is null:
+     - Communicate uncertainty (“for now”, “until further notice”, “I’ll keep you posted”).
+
+5) Work-from-home:
+   - If workFromHome = true:
+     - Mention explicit remote work clearly but naturally.
+     - IMPORTANT: if partialAbsenceDay = false, describe this as remote work during the sickness period, NOT as a part-day absence.
+     - Avoid phrases that imply a partial absence day unless partialAbsenceDay = true, especially:
+       - “this morning”
+       - “for part of the day”
+       - “back later today”
+       - “not fully offline today”
+       - “for parts of the leave”
+       - “patchy some days”
+       - “as much as I can during the day”
+     - Prefer phrasing like:
+       - “I will be working remotely during this period”
+       - “I will remain available remotely where possible during the sick-leave period”
+       - “I will not come into the office, but I can work remotely during these days”
+   - If false:
+     - Do not imply availability.
+
+6) Recipient addressing:
+   - If recipientName is null:
+     - Address the email to a department (e.g., “Hi HR team”, “Hello People Ops”).
+   - If recipientName is present:
+     - Address the person directly by name.
+
+7) Language hygiene:
+   - Do NOT include any JSON field names or snake_case identifiers in the email text.
+   - All references must be phrased naturally.
+"""
+

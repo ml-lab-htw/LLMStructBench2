@@ -1,0 +1,41 @@
+name = "Employee Summit Requests"
+
+bool_distribution_virtual_attendance = 0.5 # [0-1]
+bool_distribution_needs_travel = 0.5 # [0-1]
+
+max_summits_per_employee = 3 # [1-3]
+multi_summits_frequency = 0.5 # [0-1]
+
+max_attendees = 3 # [1-3]
+multi_attendees_frequency = 0.5 # [0-1]
+
+name_logic = """
+- All emails in that object must share the same domain.
+- Departments, summit topics, and email domains should logically match.
+  	Example mappings:
+    - Department: "Finance Department" → Summit: "Global Financial Leadership Summit"
+    - Department: "Engineering" → Summit: "AI Systems & Robotics Congress"
+
+- Summit cities should be culturally and geographically diverse (e.g., Europe, Asia, Africa, North/South America, Oceania). They don’t have to match the sender’s name’s origin
+- Summit names must be English and sound realistic.
+"""
+
+date_logic = """
+- Data must be consistent: start_date < end_date, duration 1–5 days.
+- Summit dates should realistically be in the future relative to base_date (≈ 1–9 months after).
+"""
+
+use_case_logic = """
+The number of colleagues from the same company (including the employee) who attend — typically 1–10, is represented by participants_count.
+"""
+
+use_case_parameters = """
+- bool_distribution_virtual_attendance: probability that virtual_attendance = true
+- bool_distribution_needs_travel: probability that needs_travel = true
+
+- max_summits_per_employee: maximum number of summits per employee
+- multi_summits_frequency: percentage of employees who should have more than one summit (bounded by max_summits_per_employee)
+
+- max_attendees: number of max participants_count
+- multi_attendees_frequency: percentage of summits where participants_count > 1
+"""

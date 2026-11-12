@@ -1,0 +1,105 @@
+{
+  "title": "permissions_change_batch",
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "items": {
+        "title": "permissions_change_email",
+        "type": "object",
+        "properties": {
+          "emailType": {
+            "type": "string",
+            "enum": ["request", "decision"]
+          },
+
+          "senderName": { "type": ["string", "null"]},
+          "senderEmail": { "type": "string", "format": "email" },
+
+          "recipientName": { "type": ["string", "null"] },
+          "recipientEmail": { "type": "string", "format": "email" },
+
+          "requesterName": { "type": "string" },
+          "requesterEmail": { "type": "string", "format": "email" },
+
+          "targetName": { "type": "string" },
+          "targetEmail": { "type": "string", "format": "email" },
+
+          "reasonCode": {
+            "type": "string",
+            "enum": [
+              "project_need",
+              "role_change",
+              "onboarding",
+              "offboarding",
+              "coverage_support",
+              "audit_requirement",
+              "incident_response",
+              "temporary_assignment"
+            ]
+          },
+
+          "durationType": {
+            "type": "string",
+            "enum": ["temporary", "permanent"]
+          },
+
+          "startDate": {
+            "type": "string",
+            "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+          },
+
+          "endDate": {
+            "type": ["string", "null"],
+            "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+          },
+
+          "systems": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "properties": {
+                "systemName": { "type": "string" },
+                "currentAccessLevel": { "type": "string" },
+                "requestedAccessLevel": { "type": "string" }
+              },
+              "required": [
+                "systemName",
+                "currentAccessLevel",
+                "requestedAccessLevel"
+              ],
+              "additionalProperties": false
+            }
+          },
+
+          "decisionStatus": {
+            "type": ["string", "null"],
+            "enum": ["granted", "denied", null]
+          }
+        },
+        "required": [
+          "emailType",
+          "senderName",
+          "senderEmail",
+          "recipientName",
+          "recipientEmail",
+          "requesterName",
+          "requesterEmail",
+          "targetName",
+          "targetEmail",
+          "reasonCode",
+          "durationType",
+          "startDate",
+          "endDate",
+          "systems",
+          "decisionStatus"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requests"],
+  "additionalProperties": false
+}

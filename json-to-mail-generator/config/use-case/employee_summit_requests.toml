@@ -1,0 +1,68 @@
+use_case_name = "employee summit attendance requests"
+use_case_sentance = "summit attendance request emails"
+use_case_direction = "Employee to Company"
+use_case_description = "requesting attendance approval for a summit"
+
+e_department_placement         = 2          # [1-3]
+p_attendance_reasoning         = 0.5        # [0-1]
+e_reasoning_depth              =  2         # [1-3]
+p_participant_name_mention     = 0.5        # [0-1]
+
+use_case_fields ="""
+- employee: contains all relevant information for the sender of the email
+- employee_name: Name of the Employee requesting summit attendance approval
+- department: the employees department
+- email:the employees email adresse
+- summit_name: Name of the summit. must exactly match the Name in the JSON
+- summit_city: City of the Summit
+- summit_start_date: First Day of summit
+- su mmit_end_date: Last day of summit
+- virtual_attendance: Wether the Summit is virtual or in person
+- needs_travel: if travel is needed
+participants_count: number of employees that want to go to the sumit. see logic rules below
+"""
+
+
+
+use_case_logic = """
+Always maintain correct summit names, locations, dates, and attendance modes (virtual/in-person).
+
+ the number of participants might be implied through a natural list of names or stated numerically. how often is controlled by the user parameter “p_participant_name_mention”
+if count is stated through names then these rules apply:
+The number of names (including the employee) must exactly equal the participants_count in the JSON.
+
+
+Example: participants_count = 1 → only the employee implied.
+
+
+Example: participants_count = 3 → employee + 2 realistic colleague names.
+
+
+Use regionally appropriate names that match the employee’s cultural or company context.
+
+
+The name of the department must exactly match the way it is written in the ground truth JSON, wherever it is placed
+
+
+Express attendance mode as ‘virtual/online’ vs ‘in-person/on-site’; express travel need as ‘no travel needed’ vs ‘I’ll need travel’; express headcount as either ‘just me’ or a natural list of names.
+"""
+
+
+
+
+use_case_parameters = """
+e_department_placement: in the signature (1), in the email body(2), in the senders Email address(3)
+p_attendance_reasoning: probability of employee giving a reason or context for the request
+e_reasoning_depth: short(1), indirect(2), fully detailed(3)
+p_participant_name_mention: probability of participants_counts being implied through natural names instead of being stated numerically
+"""
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,1837 @@
+{
+  "scenario": "employee_summit_requests",
+  "run_name": "D5",
+  "total_cases": 72,
+  "cases": [
+    {
+      "emailText": "To: approvals@quantumbloom.io\nFrom: amina.okafor@quantumbloom.io\nSubject: Attendance approval request for upcoming engineering summits\n\nHello,\n\nI’d like to request approval for two upcoming events relevant to Engineering. First is the AI Systems & Robotics Congress in Berlin, 14.10.2026 to 16.10.2026, which I plan to attend on-site with Daniel Weber, so we would need travel arrangements. I’d also like to join the Cloud Infrastructure Strategy Forum in Singapore from 08.01.2027 to 10.01.2027, but that one is online and just for me, so no travel needed.\n\nPlease let me know if you need anything else from my side.\n\nBest,\nAmina Okafor",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Amina Okafor",
+          "department": "Engineering",
+          "senderEmail": "amina.okafor@quantumbloom.io"
+        },
+        "summits": [
+          {
+            "summit_name": "AI Systems & Robotics Congress",
+            "summit_city": "Berlin",
+            "summit_start_date": "14.10.2026",
+            "summit_end_date": "16.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Cloud Infrastructure Strategy Forum",
+            "summit_city": "Singapore",
+            "summit_start_date": "08.01.2027",
+            "summit_end_date": "10.01.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: travelandtraining@cedarcrestcapital.com\nFrom: hiro.tanaka@cedarcrestcapital.com\nSubject: Request to attend Global Financial Leadership Summit\n\nDear Team,\n\nI’m requesting approval to attend the Global Financial Leadership Summit in Zurich, taking place from 21.11.2026 through 24.11.2026. This would be an in-person event, and I would need travel booked since I’ll be attending from the Finance Department on my own.\n\nI believe the sessions should be useful for planning and leadership alignment going into next year. Please let me know the next step when convenient.\n\nKind regards,\nHiro Tanaka",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Hiro Tanaka",
+          "department": "Finance Department",
+          "senderEmail": "hiro.tanaka@cedarcrestcapital.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Global Financial Leadership Summit",
+            "summit_city": "Zurich",
+            "summit_start_date": "21.11.2026",
+            "summit_end_date": "24.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@northharbormedia.co\nFrom: sofia.petrov@northharbormedia.co\nSubject: Re: Summit attendance request\n\nHi,\n\nCould you please approve two upcoming events for Marketing? For the Digital Brand Innovation Summit in Barcelona, 03.12.2026 to 05.12.2026, we’d like online access for three people: me, Elena Marin, and Victor Iliev. No travel needed for that one.\n\nI’m also requesting approval for the Global Content Strategy Forum in Toronto from 17.02.2027 to 19.02.2027. That one is in-person, just me attending, and I’ll need travel.\n\nThanks a lot,\nSofia Petrov",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Sofia Petrov",
+          "department": "Marketing",
+          "senderEmail": "sofia.petrov@northharbormedia.co"
+        },
+        "summits": [
+          {
+            "summit_name": "Digital Brand Innovation Summit",
+            "summit_city": "Barcelona",
+            "summit_start_date": "03.12.2026",
+            "summit_end_date": "05.12.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 3
+          },
+          {
+            "summit_name": "Global Content Strategy Forum",
+            "summit_city": "Toronto",
+            "summit_start_date": "17.02.2027",
+            "summit_end_date": "19.02.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@lumenforge.tech\nFrom: priya.nair@lumenforge.tech\nSubject: Approval request for product-related summit attendance\n\nDear Approvals Team,\n\nI’d like to request attendance approval for two upcoming events connected to Product Management. The first is the Global Product Leadership Summit in London, from 12.11.2026 to 14.11.2026. I would attend in person, just me, and I’ll need travel support for that trip.\n\nThe second is the Customer Experience Design Forum in Melbourne, scheduled for 09.03.2027 to 11.03.2027. That one would be online, so no travel is needed, and I’m requesting access for two attendees.\n\nPlease let me know if there are budget or registration forms I should complete.\n\nThanks,\nPriya Nair",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Priya Nair",
+          "department": "Product Management",
+          "senderEmail": "priya.nair@lumenforge.tech"
+        },
+        "summits": [
+          {
+            "summit_name": "Global Product Leadership Summit",
+            "summit_city": "London",
+            "summit_start_date": "12.11.2026",
+            "summit_end_date": "14.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Customer Experience Design Forum",
+            "summit_city": "Melbourne",
+            "summit_start_date": "09.03.2027",
+            "summit_end_date": "11.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: HR Operations\nFrom: ahmed.benali@regalpathconsulting.com\nSubject: Request to attend International Contract Management Forum\n\nHello,\n\nI would like to request approval to attend the International Contract Management Forum in Casablanca from 30.09.2026 to 02.10.2026. I plan to join online, so no travel is needed. It would be just me attending.\n\nThis would be useful for my work in Legal, particularly around current contract governance discussions.\n\nBest regards,\nAhmed Benali",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Ahmed Benali",
+          "department": "Legal",
+          "senderEmail": "ahmed.benali@regalpathconsulting.com"
+        },
+        "summits": [
+          {
+            "summit_name": "International Contract Management Forum",
+            "summit_city": "Casablanca",
+            "summit_start_date": "30.09.2026",
+            "summit_end_date": "02.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: People Operations\nFrom: katarzyna.zielinska@opalstreaminsights.com\nSubject: Approval request for upcoming analytics summits\n\nGood morning,\n\nI am requesting approval for two summit attendances over the next cycle. First, I would like to attend the Predictive Analytics Leadership Summit in Dublin from 01.12.2026 to 03.12.2026 as an on-site participant. Marta Nowak and I would attend, so we would need travel arrangements.\n\nSeparately, I would also like approval for the Data Intelligence Strategy Summit in Montreal from 03.03.2027 to 05.03.2027. That one is online, with no travel needed, and I would join alone.\n\nBoth events are relevant to my work in Data Science and should be valuable for current planning.\n\nKind regards,\nKatarzyna Zielinska",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Katarzyna Zielinska",
+          "department": "Data Science",
+          "senderEmail": "katarzyna.zielinska@opalstreaminsights.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Predictive Analytics Leadership Summit",
+            "summit_city": "Dublin",
+            "summit_start_date": "01.12.2026",
+            "summit_end_date": "03.12.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Data Intelligence Strategy Summit",
+            "summit_city": "Montreal",
+            "summit_start_date": "03.03.2027",
+            "summit_end_date": "05.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Travel and Approvals\nFrom: tomas.rojas@ridgepointretail.com\nSubject: Retail Sourcing and Vendor Summit attendance request\n\nHello team,\n\nPlease approve attendance for the Retail Sourcing and Vendor Summit taking place in Santiago from 12.01.2027 to 14.01.2027. This will be an on-site event, and I will need travel support.\n\nThere would be two attendees from Procurement: myself and Valentina Muñoz. We expect the sessions on supplier relationships and sourcing strategy to be especially relevant.\n\nThanks,\nTomás Rojas",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Tomás Rojas",
+          "department": "Procurement",
+          "senderEmail": "tomas.rojas@ridgepointretail.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Retail Sourcing and Vendor Summit",
+            "summit_city": "Santiago",
+            "summit_start_date": "12.01.2027",
+            "summit_end_date": "14.01.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: HR Operations\nFrom: aiko.yamamoto@lakesidebio.com\nSubject: Request for approval to join two research summits\n\nDear team,\n\nI am writing to request approval for two upcoming events. The first is the Biotech Innovation Research Summit in Boston, scheduled for 21.10.2026 to 23.10.2026. I would attend online, so no travel is needed, and it would be just me.\n\nThe second is the Emerging Technology Research Summit in Vienna from 25.02.2027 to 27.02.2027. That one is on-site, and travel would be required. The attendees would be myself and Kenji Sato.\n\nBoth are closely connected to current work in Research and Development, especially on emerging platform reviews.\n\nBest,\nAiko Yamamoto",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Aiko Yamamoto",
+          "department": "Research and Development",
+          "senderEmail": "aiko.yamamoto@lakesidebio.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Biotech Innovation Research Summit",
+            "summit_city": "Boston",
+            "summit_start_date": "21.10.2026",
+            "summit_end_date": "23.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Emerging Technology Research Summit",
+            "summit_city": "Vienna",
+            "summit_start_date": "25.02.2027",
+            "summit_end_date": "27.02.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Internal Approvals\nFrom: petar.dimitrov@graniteecho.com\nSubject: Media Relations Leadership Summit request\n\nHi,\n\nI'd like approval to attend the Media Relations Leadership Summit in Athens, running 13.11.2026 through 15.11.2026. I would join virtually, with no travel needed, and it would be only me attending.\n\nThe agenda looks relevant to current priorities in Communications, so I think it would be worthwhile.\n\nSincerely,\nPetar Dimitrov",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Petar Dimitrov",
+          "department": "Communications",
+          "senderEmail": "petar.dimitrov@graniteecho.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Media Relations Leadership Summit",
+            "summit_city": "Athens",
+            "summit_start_date": "13.11.2026",
+            "summit_end_date": "15.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@silverorbitapps.com\nFrom: valentina.rossi@silverorbitapps.com\nSubject: Request to attend Platform Product Strategy Summit in Rome\n\nHello,\n\nI’d like to request approval to attend the Platform Product Strategy Summit in Rome, scheduled for 07.01.2027 to 09.01.2027. This would be an on-site event, and I’ll need travel arrangements.\n\nThe group attending would be Valentina Rossi, Luca Bianchi, and Sofia Moretti. From Product Management, we think the sessions will be useful for planning alignment ahead of next year’s platform roadmap.\n\nThank you,\nValentina Rossi",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Valentina Rossi",
+          "department": "Product Management",
+          "senderEmail": "valentina.rossi@silverorbitapps.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Platform Product Strategy Summit",
+            "summit_city": "Rome",
+            "summit_start_date": "07.01.2027",
+            "summit_end_date": "09.01.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@byteharvest.io\nFrom: rohan.kapoor@byteharvest.io\nSubject: Attendance approval for upcoming engineering forums\n\nHi,\n\nI’m requesting approval for two upcoming events. First, I’d like to join the Software Architecture Leadership Forum in Austin from 28.10.2026 to 30.10.2026 online, so no travel is needed.\n\nI’d also like approval for the Platform Engineering World Summit in Zurich, running 01.03.2027 through 03.03.2027. That one is in-person and would require travel. For Zurich, the attendees would be Rohan Kapoor and Anika Meier.\n\nI’m with Engineering, and both events look directly relevant to our platform and architecture planning.\n\nBest,\nRohan Kapoor",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Rohan Kapoor",
+          "department": "Engineering",
+          "senderEmail": "rohan.kapoor@byteharvest.io"
+        },
+        "summits": [
+          {
+            "summit_name": "Software Architecture Leadership Forum",
+            "summit_city": "Austin",
+            "summit_start_date": "28.10.2026",
+            "summit_end_date": "30.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Platform Engineering World Summit",
+            "summit_city": "Zurich",
+            "summit_start_date": "01.03.2027",
+            "summit_end_date": "03.03.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@frostlineventures.com\nFrom: helena.svensson@frostlineventures.com\nSubject: Approval request: Investor Relations and Finance Summit\n\nDear Team,\n\nPlease approve attendance for the Investor Relations and Finance Summit in Stockholm, taking place 15.10.2026 to 17.10.2026. This is an in-person event, and travel will be needed.\n\nTwo of us plan to attend from the Finance Department. It should be useful for market updates and investor-facing planning going into Q4.\n\nKind regards,\nHelena Svensson",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Helena Svensson",
+          "department": "Finance Department",
+          "senderEmail": "helena.svensson@frostlineventures.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Investor Relations and Finance Summit",
+            "summit_city": "Stockholm",
+            "summit_start_date": "15.10.2026",
+            "summit_end_date": "17.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@terranovaagritech.com\nFrom: samir.gupta@terranovaagritech.com\nSubject: Request to join Agritech Partnerships Summit\n\nHello,\n\nI’m requesting approval to attend the Agritech Partnerships Summit in Nairobi from 17.11.2026 to 19.11.2026. I would be attending virtually, so no travel is needed.\n\nI’ll be joining on my own from Business Development. The partnership-focused sessions look relevant to several conversations we’re already having in East Africa.\n\nRegards,\nSamir Gupta",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Samir Gupta",
+          "department": "Business Development",
+          "senderEmail": "samir.gupta@terranovaagritech.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Agritech Partnerships Summit",
+            "summit_city": "Nairobi",
+            "summit_start_date": "17.11.2026",
+            "summit_end_date": "19.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@bluehearthospitality.com\nFrom: natalia.garcia@bluehearthospitality.com\nSubject: Request for approval for HR summit attendance\n\nHi,\n\nI’d like to request approval for two upcoming events. The first is the Hospitality Talent Strategy Forum in Miami, from 08.12.2026 to 10.12.2026. This one is in-person, so I’ll need travel. The attendees would be Natalia Garcia, Elena Morales, and Priya Shah.\n\nThe second is the People Operations Leadership Summit in Dublin, taking place 18.03.2027 to 20.03.2027. I would attend that one online, and no travel is needed. I’d be the only attendee for that event.\n\nFrom Human Resources, both are relevant to our hiring and people planning priorities.\n\nBest regards,\nNatalia Garcia",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Natalia Garcia",
+          "department": "Human Resources",
+          "senderEmail": "natalia.garcia@bluehearthospitality.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Hospitality Talent Strategy Forum",
+            "summit_city": "Miami",
+            "summit_start_date": "08.12.2026",
+            "summit_end_date": "10.12.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          },
+          {
+            "summit_name": "People Operations Leadership Summit",
+            "summit_city": "Dublin",
+            "summit_start_date": "18.03.2027",
+            "summit_end_date": "20.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: HR & Learning Approvals\nFrom: chen.wei@silentgrovesystems.com\nSubject: Request to join Network Security Operations Summit\n\nHello,\n\nI’d like approval for attendance at the Network Security Operations Summit in Taipei, running from 22.10.2026 to 24.10.2026. This would be online only, so no travel is needed. From Cybersecurity, Li Jun and I are planning to attend.\n\nIt looks relevant to our current monitoring and incident response work, so it should be useful for the team.\n\nBest regards,\nChen Wei",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Chen Wei",
+          "department": "Cybersecurity",
+          "senderEmail": "chen.wei@silentgrovesystems.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Network Security Operations Summit",
+            "summit_city": "Taipei",
+            "summit_start_date": "22.10.2026",
+            "summit_end_date": "24.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Travel and Approvals Team\nFrom: amara.ncube@sunspangoods.com\nSubject: Approval request for Consumer Brand Growth Summit\n\nHi team,\n\nCould you please approve my attendance at the Consumer Brand Growth Summit in Lagos from 26.11.2026 to 28.11.2026? This one is in-person, and I’ll need travel arranged since I’ll be attending from Marketing.\n\nIt would be just me going. I think it would be a strong opportunity to pick up current brand growth ideas and regional market insight we can bring back into planning.\n\nThanks,\nAmara Ncube",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Amara Ncube",
+          "department": "Marketing",
+          "senderEmail": "amara.ncube@sunspangoods.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Consumer Brand Growth Summit",
+            "summit_city": "Lagos",
+            "summit_start_date": "26.11.2026",
+            "summit_end_date": "28.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Internal Approvals Desk\nFrom: marek.kowalski@stonebranchmanufacturing.com\nSubject: Two summit attendance requests\n\nGood morning,\n\nI’m writing to request approval for two upcoming events relevant to my work in Operations.\n\nFirst, I’d like to attend the Manufacturing Operations Excellence Summit in Katowice, 05.11.2026 to 07.11.2026. This will be online, so no travel is needed. Anna Nowak and I would join that session.\n\nSecond, I’m requesting approval for the Operational Excellence World Summit in Houston, from 10.02.2027 to 12.02.2027. That one is in-person and I’ll need travel support. For Houston, it would be just me.\n\nPlease let me know if you need anything else from my side.\n\nKind regards,\nMarek Kowalski",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Marek Kowalski",
+          "department": "Operations",
+          "senderEmail": "marek.kowalski@stonebranchmanufacturing.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Manufacturing Operations Excellence Summit",
+            "summit_city": "Katowice",
+            "summit_start_date": "05.11.2026",
+            "summit_end_date": "07.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Operational Excellence World Summit",
+            "summit_city": "Houston",
+            "summit_start_date": "10.02.2027",
+            "summit_end_date": "12.02.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: People Operations\nFrom: ines.ferreira@emberleafinteriors.com\nSubject: Interior Design Innovation Summit approval\n\nHello,\n\nI’d like to request approval to attend the Interior Design Innovation Summit in Barcelona on 19.01.2027 through 21.01.2027. I’ll be joining online, so no travel is needed, and it would be just me from Design.\n\nThis feels especially relevant with the concept work we have coming up next quarter.\n\nThank you,\nInes Ferreira",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Ines Ferreira",
+          "department": "Design",
+          "senderEmail": "ines.ferreira@emberleafinteriors.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Interior Design Innovation Summit",
+            "summit_city": "Barcelona",
+            "summit_start_date": "19.01.2027",
+            "summit_end_date": "21.01.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approval Inbox\nFrom: yara.khoury@northcovehealth.com\nSubject: Request for approval - upcoming leadership summits\n\nHi,\n\nI’m requesting approval for two summit attendances connected to my work in Customer Success.\n\nThe first is the Patient Experience Leadership Summit in Dubai, from 06.10.2026 to 08.10.2026. This is an on-site event, and I’ll need travel. For that one, Omar Haddad and I would attend.\n\nThe second is the Customer Retention Leadership Summit in Manchester, taking place 09.03.2027 to 11.03.2027. I would join that one online, so no travel is needed, and it would be just me.\n\nBoth seem closely aligned with our retention and service experience priorities, so I’d appreciate approval when you have a moment.\n\nBest,\nYara Khoury",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Yara Khoury",
+          "department": "Customer Success",
+          "senderEmail": "yara.khoury@northcovehealth.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Patient Experience Leadership Summit",
+            "summit_city": "Dubai",
+            "summit_start_date": "06.10.2026",
+            "summit_end_date": "08.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Customer Retention Leadership Summit",
+            "summit_city": "Manchester",
+            "summit_start_date": "09.03.2027",
+            "summit_end_date": "11.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@clearwatertelecom.com\nFrom: bongani.ndlovu@clearwatertelecom.com\nSubject: Approval request for Telecom Revenue Acceleration Summit\n\nHello,\n\nI’d like to request approval for our Sales team to attend the Telecom Revenue Acceleration Summit in Johannesburg from 11.11.2026 to 13.11.2026. This will be in-person, and I’ll need travel arranged.\n\nThe attendees would be Bongani Ndlovu, Lerato Maseko, and Sipho Khumalo. I believe it would be useful for pipeline strategy and partner discussions going into Q4.\n\nKind regards,\nBongani Ndlovu\nSales",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Bongani Ndlovu",
+          "department": "Sales",
+          "senderEmail": "bongani.ndlovu@clearwatertelecom.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Telecom Revenue Acceleration Summit",
+            "summit_city": "Johannesburg",
+            "summit_start_date": "11.11.2026",
+            "summit_end_date": "13.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@brightreefmobility.com\nFrom: javier.ortega@brightreefmobility.com\nSubject: Engineering summit attendance approval request\n\nDear Team,\n\nI’m requesting approval for two upcoming events. First, I would like to attend the Autonomous Mobility Engineering Summit in Stuttgart from 02.12.2026 to 04.12.2026 as an in-person attendee. For that one, travel will be needed, and the attendees would be Javier Ortega and Marta Ruiz.\n\nSecond, I would like approval for the Embedded Systems Engineering Summit in Taipei, scheduled for 11.03.2027 to 13.03.2027. That event is online, so no travel is needed, and it would be just me.\n\nBoth are relevant to current Engineering priorities.\n\nSincerely,\nJavier Ortega\nEngineering",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Javier Ortega",
+          "department": "Engineering",
+          "senderEmail": "javier.ortega@brightreefmobility.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Autonomous Mobility Engineering Summit",
+            "summit_city": "Stuttgart",
+            "summit_start_date": "02.12.2026",
+            "summit_end_date": "04.12.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Embedded Systems Engineering Summit",
+            "summit_city": "Taipei",
+            "summit_start_date": "11.03.2027",
+            "summit_end_date": "13.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@truepointadvisory.com\nFrom: soraya.haddad@truepointadvisory.com\nSubject: Request for approval - International Arbitration and Compliance Summit\n\nDear Approvals Team,\n\nPlease approve attendance for the International Arbitration and Compliance Summit in Paris, running from 14.01.2027 through 16.01.2027. This is an in-person event, so I’ll need travel support.\n\nThere will be two of us attending from Legal. The program appears highly relevant given the cross-border compliance matters we’ve been handling lately.\n\nMany thanks,\nSoraya Haddad\nLegal",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Soraya Haddad",
+          "department": "Legal",
+          "senderEmail": "soraya.haddad@truepointadvisory.com"
+        },
+        "summits": [
+          {
+            "summit_name": "International Arbitration and Compliance Summit",
+            "summit_city": "Paris",
+            "summit_start_date": "14.01.2027",
+            "summit_end_date": "16.01.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@evergridanalytics.com\nFrom: takeshi.ito@evergridanalytics.com\nSubject: Approval request for upcoming data summits\n\nHello,\n\nI’d like to request approval for two summit attendances. The first is the Machine Learning Infrastructure Summit in Tokyo, scheduled for 20.10.2026 to 22.10.2026. I would attend online, so no travel is needed, and it would be just me.\n\nThe second is the Predictive Analytics Leadership Summit in London from 22.03.2027 to 24.03.2027. That one is in-person and will require travel. The planned attendees are Takeshi Ito, Yuki Sato, and Daniel Brooks.\n\nBoth events are relevant to work in Data Science, especially around platform scalability and analytics planning.\n\nRegards,\nTakeshi Ito\nData Science",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Takeshi Ito",
+          "department": "Data Science",
+          "senderEmail": "takeshi.ito@evergridanalytics.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Machine Learning Infrastructure Summit",
+            "summit_city": "Tokyo",
+            "summit_start_date": "20.10.2026",
+            "summit_end_date": "22.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Predictive Analytics Leadership Summit",
+            "summit_city": "London",
+            "summit_start_date": "22.03.2027",
+            "summit_end_date": "24.03.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: People Operations\nFrom: larissa.becker@harborpeakretail.com\nSubject: Approval request for Global Procurement Transformation Summit\n\nHello,\n\nI would like to request approval to attend the Global Procurement Transformation Summit in Hamburg from 27.11.2026 to 29.11.2026. This would be online attendance only, so no travel is needed, and it would be just me.\n\nFrom the Procurement side, I think the sessions on supplier transformation and purchasing processes could be useful for our planning next year.\n\nBest regards,\nLarissa Becker",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Larissa Becker",
+          "department": "Procurement",
+          "senderEmail": "larissa.becker@harborpeakretail.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Global Procurement Transformation Summit",
+            "summit_city": "Hamburg",
+            "summit_start_date": "27.11.2026",
+            "summit_end_date": "29.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: HR Approvals\nFrom: nicolas.dupont@moonfieldmaterials.com\nSubject: Summit attendance request\n\nDear team,\n\nI am requesting approval for two upcoming events relevant to our work in Research and Development.\n\nFirst, I would like to attend the Advanced Materials Innovation Summit in Lyon, 18.11.2026 to 20.11.2026, on-site. Two of us would attend: Nicolas Dupont and Claire Martin. We would need travel arrangements for this one.\n\nSecond, I would like to join the Innovation Pipeline Management Summit in Vancouver from 17.02.2027 to 19.02.2027. That one is available online, so no travel would be required, and I would attend individually.\n\nBoth events are closely aligned with current materials and portfolio work. Please let me know if you need anything else.\n\nKind regards,\nNicolas Dupont",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Nicolas Dupont",
+          "department": "Research and Development",
+          "senderEmail": "nicolas.dupont@moonfieldmaterials.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Advanced Materials Innovation Summit",
+            "summit_city": "Lyon",
+            "summit_start_date": "18.11.2026",
+            "summit_end_date": "20.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Innovation Pipeline Management Summit",
+            "summit_city": "Vancouver",
+            "summit_start_date": "17.02.2027",
+            "summit_end_date": "19.02.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Internal Approvals\nFrom: alina.stoica@wildfernmedia.com\nSubject: Request to attend Strategic Media Communications Summit\n\nHi,\n\nCould you please approve attendance for the Strategic Media Communications Summit in Bucharest, running 07.10.2026 to 09.10.2026? This would be in person, and travel will be needed.\n\nThere would be two attendees from Communications: Alina Stoica and Ioana Petrescu. We expect it to be useful for media planning and message coordination across campaigns.\n\nThank you,\nAlina Becker",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Alina Stoica",
+          "department": "Communications",
+          "senderEmail": "alina.stoica@wildfernmedia.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Strategic Media Communications Summit",
+            "summit_city": "Bucharest",
+            "summit_start_date": "07.10.2026",
+            "summit_end_date": "09.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Travel and Learning Approvals\nFrom: rahul.iyer@coppertrailsoftware.com\nSubject: Re: Product summit attendance approval\n\nHello team,\n\nI want to request approval for two upcoming events connected to our roadmap work in Product Management.\n\nThe first is the Enterprise Product Leadership Forum in Bengaluru, from 30.11.2026 to 02.12.2026. I would attend online, so no travel is needed, and it would be just me.\n\nThe second is the Platform Product Strategy Summit in Berlin, 04.03.2027 through 06.03.2027. That one is in person, and travel would be required. We are planning for two attendees for Berlin.\n\nPlease let me know if I should submit anything further for registration.\n\nBest,\nRahul Iyer",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Rahul Iyer",
+          "department": "Product Management",
+          "senderEmail": "rahul.iyer@coppertrailsoftware.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Enterprise Product Leadership Forum",
+            "summit_city": "Bengaluru",
+            "summit_start_date": "30.11.2026",
+            "summit_end_date": "02.12.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Platform Product Strategy Summit",
+            "summit_city": "Berlin",
+            "summit_start_date": "04.03.2027",
+            "summit_end_date": "06.03.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Learning & Development\nFrom: sara.alami@olivebranchenergy.com\nSubject: Approval request - Energy Finance Leadership Summit\n\nDear colleagues,\n\nI am writing to request approval for attendance at the Energy Finance Leadership Summit in Abu Dhabi, taking place from 21.01.2027 to 23.01.2027. The event would be attended online, so no travel is needed.\n\nWe would like to have three people join from the Finance Department: Sara Alami, Omar Haddad, and Leila Mansouri. The program looks relevant to current budgeting and capital planning discussions, so having the group attend should be worthwhile.\n\nPlease let me know if there is a preferred process for registration.\n\nSincerely,\nSara Alami",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Sara Alami",
+          "department": "Finance Department",
+          "senderEmail": "sara.alami@olivebranchenergy.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Energy Finance Leadership Summit",
+            "summit_city": "Abu Dhabi",
+            "summit_start_date": "21.01.2027",
+            "summit_end_date": "23.01.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Travel & Events Team\nFrom: mateusz.wisniewski@starhollowventures.com\nSubject: Attendance approval request - Venture Growth and Partnerships Summit\n\nHello,\n\nI would like to request approval to attend the Venture Growth and Partnerships Summit in Warsaw from 15.10.2026 to 17.10.2026. This would be an on-site event, and I will need travel arrangements since I’ll be attending in person.\n\nIt would be just me from Business Development. I believe the sessions on partnerships and venture expansion could be useful for our pipeline planning next year.\n\nBest regards,\nMateusz Wisniewski\nBusiness Development",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Mateusz Wisniewski",
+          "department": "Business Development",
+          "senderEmail": "mateusz.wisniewski@starhollowventures.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Venture Growth and Partnerships Summit",
+            "summit_city": "Warsaw",
+            "summit_start_date": "15.10.2026",
+            "summit_end_date": "17.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: People Operations Approvals\nFrom: ji.eun.kim@riverskyeducation.com\nSubject: Request for summit attendance approval\n\nDear team,\n\nI’m requesting approval for two upcoming events. First, for the Education Workforce Leadership Summit in Seoul, running 09.11.2026 to 11.11.2026, we would like to join online. Min-seo Park and I would attend, so no travel is needed.\n\nI would also like approval to attend the Leadership Development & Talent Summit in Auckland from 11.02.2027 to 13.02.2027. That one is on-site, and I’ll need travel for it.\n\nBoth events are closely aligned with Human Resources priorities around leadership growth and workforce planning.\n\nKind regards,\nJi-eun Kim\nHuman Resources",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Ji-eun Kim",
+          "department": "Human Resources",
+          "senderEmail": "ji.eun.kim@riverskyeducation.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Education Workforce Leadership Summit",
+            "summit_city": "Seoul",
+            "summit_start_date": "09.11.2026",
+            "summit_end_date": "11.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Leadership Development & Talent Summit",
+            "summit_city": "Auckland",
+            "summit_start_date": "11.02.2027",
+            "summit_end_date": "13.02.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Internal Approvals\nFrom: daniela.paredes@blueorbittravel.com\nSubject: Travel Brand Innovation Summit approval request\n\nHi,\n\nCould you please approve attendance for the Travel Brand Innovation Summit in Lima, from 03.12.2026 through 05.12.2026? This is an in-person event, so travel will be needed.\n\nTwo of us from Marketing would attend: Daniela Paredes and Valeria Soto. The agenda looks relevant for brand positioning work and campaign ideas for next season.\n\nThanks,\nDaniela Paredes\nMarketing",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Daniela Paredes",
+          "department": "Marketing",
+          "senderEmail": "daniela.paredes@blueorbittravel.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Travel Brand Innovation Summit",
+            "summit_city": "Lima",
+            "summit_start_date": "03.12.2026",
+            "summit_end_date": "05.12.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Conference Approval Desk\nFrom: khalid.mansour@graniteveilsecurity.com\nSubject: Approval request for upcoming security summits\n\nDear colleagues,\n\nI’m writing to request approval for two security events. The first is the Security Operations Center Summit in Riyadh, scheduled for 28.09.2026 to 30.09.2026. I would attend online, and no travel is needed for that one.\n\nThe second is the Global Cyber Resilience Summit in Amsterdam from 02.03.2027 to 04.03.2027. This is an in-person event and would require travel. For Amsterdam, the attendees would be Khalid Mansour and Omar Al-Harbi.\n\nBoth are highly relevant to Cybersecurity planning and resilience practices.\n\nSincerely,\nKhalid Mansour\nCybersecurity",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Khalid Mansour",
+          "department": "Cybersecurity",
+          "senderEmail": "khalid.mansour@graniteveilsecurity.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Security Operations Center Summit",
+            "summit_city": "Riyadh",
+            "summit_start_date": "28.09.2026",
+            "summit_end_date": "30.09.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Global Cyber Resilience Summit",
+            "summit_city": "Amsterdam",
+            "summit_start_date": "02.03.2027",
+            "summit_end_date": "04.03.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Corporate Travel and Training\nFrom: milena.vukovic@pinecrestpharma.com\nSubject: Request to attend Pharmaceutical Operations Excellence Summit\n\nHello,\n\nI’d like to submit a request to attend the Pharmaceutical Operations Excellence Summit in Basel on 12.11.2026 to 14.11.2026. It is an on-site summit, and I will need travel support to attend.\n\nThis would be just me from Operations. I expect the event will be useful for benchmarking process improvements and discussing operational standards with peers.\n\nBest,\nMilena Vukovic\nOperations",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Milena Vukovic",
+          "department": "Operations",
+          "senderEmail": "milena.vukovic@pinecrestpharma.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Pharmaceutical Operations Excellence Summit",
+            "summit_city": "Basel",
+            "summit_start_date": "12.11.2026",
+            "summit_end_date": "14.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@verdantroutecargo.com\nFrom: hassan.jalloh@verdantroutecargo.com\nSubject: Request to join Freight Sales Strategy Summit\n\nHello,\n\nI’d like to request approval for attending the Freight Sales Strategy Summit in Nairobi from 13.01.2027 to 15.01.2027. This would be online, so no travel is needed. From Sales, it would be two of us attending.\n\nI think it would be useful for planning next year’s regional pipeline and hearing how others are approaching freight growth. Please let me know if you need anything else from me to process it.\n\nBest,\nHassan Jalloh",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Hassan Jalloh",
+          "department": "Sales",
+          "senderEmail": "hassan.jalloh@verdantroutecargo.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Freight Sales Strategy Summit",
+            "summit_city": "Nairobi",
+            "summit_start_date": "13.01.2027",
+            "summit_end_date": "15.01.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@lumenframecreative.com\nFrom: olga.markova@lumenframecreative.com\nSubject: Approval request for upcoming design summits\n\nHi team,\n\nCould I please get approval for two upcoming events I’m hoping to attend? For the Visual Identity Leadership Summit in Prague, running 21.10.2026 to 23.10.2026, attendance would be in person and I’ll need travel. The group would be Olga Markova, Petra Novak, and Milena Sidorova.\n\nI’d also like to join the Design Systems Innovation Summit in San Francisco from 24.03.2027 to 26.03.2027. That one is online, just me, and no travel is needed.\n\nBoth would be valuable for the Design team, especially around brand leadership and system thinking across client work. Thanks for taking a look.\n\nBest regards,\nOlga Markova",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Olga Markova",
+          "department": "Design",
+          "senderEmail": "olga.markova@lumenframecreative.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Visual Identity Leadership Summit",
+            "summit_city": "Prague",
+            "summit_start_date": "21.10.2026",
+            "summit_end_date": "23.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          },
+          {
+            "summit_name": "Design Systems Innovation Summit",
+            "summit_city": "San Francisco",
+            "summit_start_date": "24.03.2027",
+            "summit_end_date": "26.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@brightatlaspartners.com\nFrom: luca.moretti@brightatlaspartners.com\nSubject: Request to attend International Revenue Growth Summit in Dubai\n\nHello,\n\nI’d like to request approval to attend the International Revenue Growth Summit in Dubai from 19.10.2026 to 21.10.2026. This is an in-person event, and I’ll need travel arranged.\n\nFrom Sales, three of us are planning to attend: Luca Moretti, Giulia Conti, and Marco Rinaldi. It looks relevant for pipeline expansion work we’re doing going into next year.\n\nPlease let me know the next step for approval.\n\nBest regards,\nLuca Moretti",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Luca Moretti",
+          "department": "Sales",
+          "senderEmail": "luca.moretti@brightatlaspartners.com"
+        },
+        "summits": [
+          {
+            "summit_name": "International Revenue Growth Summit",
+            "summit_city": "Dubai",
+            "summit_start_date": "19.10.2026",
+            "summit_end_date": "21.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: travelandtraining@oakriverlogistics.com\nFrom: yuki.sato@oakriverlogistics.com\nSubject: Approval request for upcoming summit attendance\n\nHello,\n\nI’m requesting approval for two upcoming events. First, I’d like to join the Operational Excellence World Summit in Tokyo, 07.12.2026 to 09.12.2026, attending online, so no travel is needed.\n\nI also want to request approval for the Supply Chain Resilience Forum in Chicago from 25.01.2027 through 27.01.2027. That one is on-site, and I’ll need travel. From Operations, the planned attendees are Yuki Sato and Kenji Tanaka.\n\nBoth events are closely aligned with current process and network resilience priorities.\n\nBest regards,\nYuki Sato",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Yuki Sato",
+          "department": "Operations",
+          "senderEmail": "yuki.sato@oakriverlogistics.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Operational Excellence World Summit",
+            "summit_city": "Tokyo",
+            "summit_start_date": "07.12.2026",
+            "summit_end_date": "09.12.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Supply Chain Resilience Forum",
+            "summit_city": "Chicago",
+            "summit_start_date": "25.01.2027",
+            "summit_end_date": "27.01.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: learning@verdantpeakgroup.com\nFrom: nandi.dlamini@verdantpeakgroup.com\nSubject: Attendance approval request - Corporate Governance & Compliance Summit\n\nGood day,\n\nPlease approve my attendance for the Corporate Governance & Compliance Summit in Brussels, scheduled for 15.09.2026 to 17.09.2026. I would be joining virtually, so no travel is needed.\n\nThis would be just me from Legal. The sessions appear useful for keeping up with current governance and compliance developments across the region.\n\nKind regards,\nNandi Dlamini",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Nandi Dlamini",
+          "department": "Legal",
+          "senderEmail": "nandi.dlamini@verdantpeakgroup.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Corporate Governance & Compliance Summit",
+            "summit_city": "Brussels",
+            "summit_start_date": "15.09.2026",
+            "summit_end_date": "17.09.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@skyfoundrysolutions.com\nFrom: camila.rocha@skyfoundrysolutions.com\nSubject: Re: Summit attendance request\n\nHi team,\n\nI’d like to get approval for two events coming up. The first is the Customer Retention Leadership Summit in Lisbon, from 04.11.2026 to 06.11.2026. That one is in person and I’ll need travel. From Customer Success, the attendees would be Camila Rocha and Beatriz Lima.\n\nThe second is the Service Experience Innovation Forum in Mexico City, running 22.02.2027 to 24.02.2027. I would attend that one online, so no travel needed, and it would be just me.\n\nBoth would be helpful for retention planning and service improvements.\n\nThanks,\nCamila Rocha",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Camila Rocha",
+          "department": "Customer Success",
+          "senderEmail": "camila.rocha@skyfoundrysolutions.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Customer Retention Leadership Summit",
+            "summit_city": "Lisbon",
+            "summit_start_date": "04.11.2026",
+            "summit_end_date": "06.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Service Experience Innovation Forum",
+            "summit_city": "Mexico City",
+            "summit_start_date": "22.02.2027",
+            "summit_end_date": "24.02.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: training-approvals@auroragrid.ai\nFrom: jakub.novak@auroragrid.ai\nSubject: Approval needed for Advanced Analytics & Machine Learning Summit\n\nHello,\n\nI’m requesting approval for attendance at the Advanced Analytics & Machine Learning Summit in Seoul, taking place from 11.01.2027 to 14.01.2027. This is an on-site event, so I’ll need travel support.\n\nFrom Data Science, we are planning for three attendees: Jakub Novak, Petra Svobodova, and Martin Havel. The agenda looks very relevant to our current modeling and deployment work, especially around practical ML applications.\n\nPlease let me know if you need any additional details from my side.\n\nRegards,\nJakub Novak",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Jakub Novak",
+          "department": "Data Science",
+          "senderEmail": "jakub.novak@auroragrid.ai"
+        },
+        "summits": [
+          {
+            "summit_name": "Advanced Analytics & Machine Learning Summit",
+            "summit_city": "Seoul",
+            "summit_start_date": "11.01.2027",
+            "summit_end_date": "14.01.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals\nFrom: leila.haddad@ironwillprocurement.com\nSubject: Request to join Strategic Sourcing Leadership Forum online\n\nHello,\n\nI’d like to request approval to attend the Strategic Sourcing Leadership Forum in Copenhagen from 06.10.2026 to 08.10.2026. I would be joining virtually, so no travel is needed, and it would be just me.\n\nSince I’m in Procurement, the sessions on supplier strategy and sourcing leadership look especially relevant to my current work. Please let me know if you need anything else from me to process this.\n\nBest regards,\nLeila Haddad",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Leila Haddad",
+          "department": "Procurement",
+          "senderEmail": "leila.haddad@ironwillprocurement.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Strategic Sourcing Leadership Forum",
+            "summit_city": "Copenhagen",
+            "summit_start_date": "06.10.2026",
+            "summit_end_date": "08.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals\nFrom: arjun.mehta@bluequarrysystems.com\nSubject: Approval request for upcoming security forums\n\nHello,\n\nI’m writing to request approval for two upcoming events relevant to my work in Cybersecurity. First, I’d like to attend the Cyber Defense & Risk Summit in San Francisco from 18.11.2026 to 20.11.2026 as an on-site attendee. That trip would be for Arjun Mehta and Neha Kapoor, so we’ll need travel arranged.\n\nI’d also like approval for me to join the Secure Cloud Architecture Forum in Dublin from 16.03.2027 to 18.03.2027 virtually, with no travel needed.\n\nBoth events line up well with our current priorities around defense posture and cloud security planning. Thanks for considering this.\n\nBest,\nArjun Mehta",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Arjun Mehta",
+          "department": "Cybersecurity",
+          "senderEmail": "arjun.mehta@bluequarrysystems.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Cyber Defense & Risk Summit",
+            "summit_city": "San Francisco",
+            "summit_start_date": "18.11.2026",
+            "summit_end_date": "20.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Secure Cloud Architecture Forum",
+            "summit_city": "Dublin",
+            "summit_start_date": "16.03.2027",
+            "summit_end_date": "18.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals\nFrom: elena.ionescu@novasproutlabs.com\nSubject: Request to attend Emerging Technology Research Summit\n\nHi,\n\nCould you please approve attendance for the Emerging Technology Research Summit in Stockholm, running 27.10.2026 through 29.10.2026? We would join online, with no travel needed, and the attendees would be Elena Ionescu and Andrei Popa.\n\nThis would be useful for our work in Research and Development, especially for keeping up with new methods and early-stage research directions. If there’s a registration deadline on your side, happy to send over any details quickly.\n\nKind regards,\nElena Haddad Ionescu",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Elena Ionescu",
+          "department": "Research and Development",
+          "senderEmail": "elena.ionescu@novasproutlabs.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Emerging Technology Research Summit",
+            "summit_city": "Stockholm",
+            "summit_start_date": "27.10.2026",
+            "summit_end_date": "29.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals\nFrom: thabo.mbeki@granitemesh.com\nSubject: Summit attendance request - Munich and Osaka\n\nHello,\n\nI’d like to request approval for two engineering-focused events. The first is the Embedded Systems Engineering Summit in Munich, from 30.11.2026 to 02.12.2026. I’m planning to attend on-site, and I’ll need travel for that one; it would be just me.\n\nThe second is the Industrial Automation Forum in Osaka, scheduled for 10.02.2027 to 12.02.2027. That one would be online, with no travel needed. The group attending would be Thabo Mbeki, Sipho Ndlovu, and Kabelo Radebe.\n\nThese are both closely tied to current work in Engineering, particularly around systems integration and automation trends. Please let me know if you’d like cost estimates or registration links.\n\nRegards,\nThabo Mbeki",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Thabo Mbeki",
+          "department": "Engineering",
+          "senderEmail": "thabo.mbeki@granitemesh.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Embedded Systems Engineering Summit",
+            "summit_city": "Munich",
+            "summit_start_date": "30.11.2026",
+            "summit_end_date": "02.12.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Industrial Automation Forum",
+            "summit_city": "Osaka",
+            "summit_start_date": "10.02.2027",
+            "summit_end_date": "12.02.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals\nFrom: mariana.costa@eclipseharbor.com\nSubject: Approval request for Corporate Communications Strategy Summit\n\nDear team,\n\nI’m requesting approval to attend the Corporate Communications Strategy Summit in Sydney from 13.10.2026 to 15.10.2026. This would be an in-person trip, so I’ll need travel support arranged, and the attendance would be just me.\n\nThe program seems very relevant to my work in Communications, especially around messaging strategy and stakeholder engagement. I’d appreciate confirmation when convenient so I can move ahead with registration and planning.\n\nThank you,\nMariana Costa",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Mariana Costa",
+          "department": "Communications",
+          "senderEmail": "mariana.costa@eclipseharbor.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Corporate Communications Strategy Summit",
+            "summit_city": "Sydney",
+            "summit_start_date": "13.10.2026",
+            "summit_end_date": "15.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@riverstoneholdings.com\nFrom: kenji.watanabe@riverstoneholdings.com\nSubject: Summit attendance request for Finance Department\n\nHello,\n\nI’d like to request approval for two upcoming events for our team. For the Treasury Innovation & Risk Forum in Hong Kong, running 09.11.2026 to 11.11.2026, we would join online, so no travel is needed. It would be myself and Yuki Tanaka attending.\n\nI’d also like approval for my attendance at the Global Financial Leadership Summit in Frankfurt, 08.03.2027 to 10.03.2027. That one is on-site, and I’ll need travel arrangements.\n\nBoth are relevant to current priorities in the Finance Department.\n\nBest regards,\nKenji Watanabe",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Kenji Watanabe",
+          "department": "Finance Department",
+          "senderEmail": "kenji.watanabe@riverstoneholdings.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Treasury Innovation & Risk Forum",
+            "summit_city": "Hong Kong",
+            "summit_start_date": "09.11.2026",
+            "summit_end_date": "11.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Global Financial Leadership Summit",
+            "summit_city": "Frankfurt",
+            "summit_start_date": "08.03.2027",
+            "summit_end_date": "10.03.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@opalhorizonstudio.com\nFrom: isabella.martinez@opalhorizonstudio.com\nSubject: Request to attend Product Design Futures Summit\n\nHi team,\n\nCould you please approve attendance for the Product Design Futures Summit in Milan, 20.01.2027–22.01.2027? We’d be joining online, so no travel is needed. I’m hoping to attend together with Marco Bellini.\n\nThis would be useful for upcoming concept work and general trend scanning for the Design group. Thanks in advance.\n\nBest,\nIsabella Martinez",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Isabella Martinez",
+          "department": "Design",
+          "senderEmail": "isabella.martinez@opalhorizonstudio.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Product Design Futures Summit",
+            "summit_city": "Milan",
+            "summit_start_date": "20.01.2027",
+            "summit_end_date": "22.01.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@summittrailfreight.com\nFrom: omar.elsayed@summittrailfreight.com\nSubject: Approval request - Global Logistics Transformation Summit\n\nHello,\n\nI’m requesting approval for three of us from Operations to attend the Global Logistics Transformation Summit in Doha from 22.10.2026 to 24.10.2026. This is an on-site event, and travel will be required.\n\nThe attendees would be myself, Layla Hassan, and Karim Mostafa. We’re interested because several sessions appear closely aligned with network efficiency and process improvement work already underway.\n\nPlease let me know if you need anything else from my side.\n\nKind regards,\nOmar El-Sayed",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Omar El-Sayed",
+          "department": "Operations",
+          "senderEmail": "omar.elsayed@summittrailfreight.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Global Logistics Transformation Summit",
+            "summit_city": "Doha",
+            "summit_start_date": "22.10.2026",
+            "summit_end_date": "24.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@wildorbitventures.com\nFrom: anya.kovalenko@wildorbitventures.com\nSubject: Attendance approval for upcoming partnership and market forums\n\nHello,\n\nI’d like to request approval for two upcoming events relevant to Business Development. First, I would attend the Strategic Partnerships Growth Summit in Vienna online from 01.12.2026 to 03.12.2026, with no travel needed.\n\nSecond, for the Market Expansion Leadership Forum in Sao Paulo, scheduled for 15.02.2027 through 17.02.2027, I’m requesting approval for two attendees on-site. That would be me and Rafael Costa, and we would need travel.\n\nI believe both events would be helpful for partnership planning and expansion discussions.\n\nThank you,\nAnya Kovalenko",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Anya Kovalenko",
+          "department": "Business Development",
+          "senderEmail": "anya.kovalenko@wildorbitventures.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Strategic Partnerships Growth Summit",
+            "summit_city": "Vienna",
+            "summit_start_date": "01.12.2026",
+            "summit_end_date": "03.12.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Market Expansion Leadership Forum",
+            "summit_city": "Sao Paulo",
+            "summit_start_date": "15.02.2027",
+            "summit_end_date": "17.02.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@clearpathnetworks.com\nFrom: diego.fernandez@clearpathnetworks.com\nSubject: Request to join Enterprise IT Service Summit\n\nHello,\n\nPlease approve my attendance at the Enterprise IT Service Summit in Atlanta, taking place 16.09.2026 to 18.09.2026. I would participate online, so no travel is needed.\n\nIt looks relevant to several support workflow topics we’ve been discussing in IT Support, especially around service response and tooling.\n\nRegards,\nDiego Fernandez",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Diego Fernandez",
+          "department": "IT Support",
+          "senderEmail": "diego.fernandez@clearpathnetworks.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Enterprise IT Service Summit",
+            "summit_city": "Atlanta",
+            "summit_start_date": "16.09.2026",
+            "summit_end_date": "18.09.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@stellarcovegroup.com\nFrom: aya.nakamura@stellarcovegroup.com\nSubject: Request to attend Leadership Development & Talent Summit\n\nHello,\n\nI’d like to request approval for in-person attendance at the Leadership Development & Talent Summit in Vancouver, from 24.11.2026 to 26.11.2026. This would be for two people from Human Resources, and we would need travel arrangements.\n\nI believe the sessions will be useful for leadership pipeline planning and talent development work we are doing next year.\n\nKind regards,\nAya Nakamura",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Aya Nakamura",
+          "department": "Human Resources",
+          "senderEmail": "aya.nakamura@stellarcovegroup.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Leadership Development & Talent Summit",
+            "summit_city": "Vancouver",
+            "summit_start_date": "24.11.2026",
+            "summit_end_date": "26.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@crystalforgepharma.com\nFrom: mila.jovanovic@crystalforgepharma.com\nSubject: Approval request for Basel summit attendance\n\nDear Team,\n\nPlease approve attendance for the Quality Systems Leadership Summit in Basel, taking place 14.10.2026 to 17.10.2026. This is an in-person event, and travel will be required.\n\nThe planned attendees are Mila Jovanovic and Ana Petrovic from Quality Assurance. The agenda looks closely aligned with our current quality systems priorities, so it would be a worthwhile event for us to attend.\n\nThank you,\nMila Jovanovic",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Mila Jovanovic",
+          "department": "Quality Assurance",
+          "senderEmail": "mila.jovanovic@crystalforgepharma.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Quality Systems Leadership Summit",
+            "summit_city": "Basel",
+            "summit_start_date": "14.10.2026",
+            "summit_end_date": "17.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@everfieldcreative.com\nFrom: lucia.bianchi@everfieldcreative.com\nSubject: Marketing summit approval request\n\nHello,\n\nCould I get approval for two upcoming events for Marketing? The first is the Performance Marketing Leaders Summit in New York, 26.10.2026 to 28.10.2026, as an in-person trip. The attendees would be Lucia Bianchi, Marco Conti, and Elena Rinaldi, so we’ll need travel booked.\n\nThe second is the Global Content Strategy Forum in Cape Town, running 01.03.2027 to 03.03.2027. I’d attend that one online on my own, so no travel needed.\n\nBoth would be helpful for campaign planning and content direction going into next year.\n\nThanks,\nLucia Bianchi",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Lucia Bianchi",
+          "department": "Marketing",
+          "senderEmail": "lucia.bianchi@everfieldcreative.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Performance Marketing Leaders Summit",
+            "summit_city": "New York",
+            "summit_start_date": "26.10.2026",
+            "summit_end_date": "28.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          },
+          {
+            "summit_name": "Global Content Strategy Forum",
+            "summit_city": "Cape Town",
+            "summit_start_date": "01.03.2027",
+            "summit_end_date": "03.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: People Operations\nFrom: noah.mensah@pineforgecloud.com\nSubject: Request to attend Customer Experience Operations Summit in Auckland\n\nHello,\n\nI’d like to request approval for attendance at the Customer Experience Operations Summit in Auckland, running from 12.01.2027 to 14.01.2027. This would be an on-site event, and I’ll need travel arrangements.\n\nFrom Customer Success, I’m planning for myself and Ama Owusu to attend. It should be useful for how we handle support workflows and customer retention topics.\n\nPlease let me know the next step for approval.\n\nBest,\nNoah Mensah",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Noah Mensah",
+          "department": "Customer Success",
+          "senderEmail": "noah.mensah@pineforgecloud.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Customer Experience Operations Summit",
+            "summit_city": "Auckland",
+            "summit_start_date": "12.01.2027",
+            "summit_end_date": "14.01.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: HR Approvals\nFrom: ece.demir@harborlinelawtech.com\nSubject: Attendance approval request for upcoming compliance events\n\nDear team,\n\nI’m requesting approval for two upcoming events relevant to our Legal work.\n\nFirst, I’d like to join the International Privacy & Compliance Forum in Geneva from 29.09.2026 to 01.10.2026. I would attend online, so no travel is needed.\n\nSeparately, I’m also requesting approval for the Corporate Governance & Compliance Summit in Abu Dhabi, scheduled for 18.02.2027 through 20.02.2027. That one is in person, and travel would be required. The planned attendees are myself and Murat Aydin.\n\nBoth look closely aligned with current regulatory topics we’ve been tracking.\n\nKind regards,\nEce Demir",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Ece Demir",
+          "department": "Legal",
+          "senderEmail": "ece.demir@harborlinelawtech.com"
+        },
+        "summits": [
+          {
+            "summit_name": "International Privacy & Compliance Forum",
+            "summit_city": "Geneva",
+            "summit_start_date": "29.09.2026",
+            "summit_end_date": "01.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Corporate Governance & Compliance Summit",
+            "summit_city": "Abu Dhabi",
+            "summit_start_date": "18.02.2027",
+            "summit_end_date": "20.02.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Training & Development\nFrom: santiago.ruiz@redcedarcommerce.com\nSubject: Request to join Global Enterprise Sales Summit\n\nHi,\n\nCould you please approve my attendance at the Global Enterprise Sales Summit, taking place online from 17.11.2026 to 19.11.2026 and hosted from Madrid? It would be just me attending, and no travel is needed.\n\nI’m in Sales, and the sessions seem relevant to enterprise pipeline strategy and deal execution.\n\nThanks,\nSantiago Ruiz",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Santiago Ruiz",
+          "department": "Sales",
+          "senderEmail": "santiago.ruiz@redcedarcommerce.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Global Enterprise Sales Summit",
+            "summit_city": "Madrid",
+            "summit_start_date": "17.11.2026",
+            "summit_end_date": "19.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Employee Development\nFrom: fatima.zahra@nebularootanalytics.com\nSubject: Approval request for two analytics summits\n\nDear team,\n\nI’d like to submit an attendance request for two upcoming events.\n\nThe first is the Data Intelligence Strategy Summit in Paris, from 07.10.2026 to 09.10.2026. This one is on-site, and I’ll need travel support. The attendees would be me and Youssef Benali.\n\nThe second is the Advanced Analytics & Machine Learning Summit in Bengaluru, scheduled for 09.02.2027 to 12.02.2027. I would join that one virtually, so no travel is needed, and it would be just me.\n\nFrom Data Science, both events are a strong fit for current planning around model deployment and analytics strategy.\n\nBest regards,\nFatima Zahra",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Fatima Zahra",
+          "department": "Data Science",
+          "senderEmail": "fatima.zahra@nebularootanalytics.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Data Intelligence Strategy Summit",
+            "summit_city": "Paris",
+            "summit_start_date": "07.10.2026",
+            "summit_end_date": "09.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Advanced Analytics & Machine Learning Summit",
+            "summit_city": "Bengaluru",
+            "summit_start_date": "09.02.2027",
+            "summit_end_date": "12.02.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Internal Approvals\nFrom: petr.svoboda@ivystoneglobal.com\nSubject: Request for summit approval - Warsaw\n\nHello,\n\nPlease approve attendance for the Supplier Innovation & Sourcing Summit in Warsaw, taking place 19.01.2027 to 21.01.2027. This is an in-person event and travel will be needed.\n\nFrom Procurement, the planned group is three people: myself, Jana Kralova, and Tomas Dvorak. The agenda looks relevant for supplier strategy and sourcing improvements.\n\nThank you,\nPetr Svoboda",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Petr Svoboda",
+          "department": "Procurement",
+          "senderEmail": "petr.svoboda@ivystoneglobal.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Supplier Innovation & Sourcing Summit",
+            "summit_city": "Warsaw",
+            "summit_start_date": "19.01.2027",
+            "summit_end_date": "21.01.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals Team\nFrom: mei.lin@sunridgeapps.com\nSubject: Request to attend upcoming product summits\n\nHello,\n\nI’d like to request approval for two upcoming events. First, I plan to join the Product Strategy and Roadmap Summit in San Diego from 10.11.2026 to 12.11.2026 remotely, so no travel is needed.\n\nI’d also like approval for the Global Product Leadership Summit in Copenhagen, 17.03.2027 to 19.03.2027, as an on-site attendee. For that one, Priya Nair and I would attend from Product Management, so we would need travel arrangements.\n\nBoth would be useful for roadmap alignment and leadership planning across next year.\n\nBest regards,\nMei Lin",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Mei Lin",
+          "department": "Product Management",
+          "senderEmail": "mei.lin@sunridgeapps.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Product Strategy and Roadmap Summit",
+            "summit_city": "San Diego",
+            "summit_start_date": "10.11.2026",
+            "summit_end_date": "12.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Global Product Leadership Summit",
+            "summit_city": "Copenhagen",
+            "summit_start_date": "17.03.2027",
+            "summit_end_date": "19.03.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals Team\nFrom: andrei.popescu@tidalnova.com\nSubject: Approval request: Innovation Pipeline Management Summit\n\nHi,\n\nPlease approve my attendance for the Innovation Pipeline Management Summit in Helsinki, running 06.10.2026 to 08.10.2026. I’ll be joining online, just me, so no travel is needed.\n\nI’m in Research and Development, and the sessions look closely aligned with current pipeline planning work. Thank you.\n\nBest,\nAndrei Popescu",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Andrei Popescu",
+          "department": "Research and Development",
+          "senderEmail": "andrei.popescu@tidalnova.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Innovation Pipeline Management Summit",
+            "summit_city": "Helsinki",
+            "summit_start_date": "06.10.2026",
+            "summit_end_date": "08.10.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals Team\nFrom: salma.benyoussef@maplepeakpr.com\nSubject: Attendance approval for two communications events\n\nHello team,\n\nI’m requesting approval for two upcoming events relevant to Communications. The first is the Global Public Affairs Summit in Washington, from 03.11.2026 through 05.11.2026. This would be on-site, and Omar Haddad and I would attend, so we’ll need travel support.\n\nThe second is the Corporate Communications Strategy Summit in Brisbane, scheduled for 24.02.2027 to 26.02.2027. I would join that one online, just me, with no travel required.\n\nThe mix is helpful since one is more external affairs focused and the other is more strategy-oriented for planning work next year.\n\nKind regards,\nSalma Ben Youssef",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Salma Ben Youssef",
+          "department": "Communications",
+          "senderEmail": "salma.benyoussef@maplepeakpr.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Global Public Affairs Summit",
+            "summit_city": "Washington",
+            "summit_start_date": "03.11.2026",
+            "summit_end_date": "05.11.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Corporate Communications Strategy Summit",
+            "summit_city": "Brisbane",
+            "summit_start_date": "24.02.2027",
+            "summit_end_date": "26.02.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals Team\nFrom: ivan.horvat@greenquarryfoods.com\nSubject: Request to attend Food Supply Chain Excellence Summit\n\nDear team,\n\nPlease approve attendance for the Food Supply Chain Excellence Summit in Rotterdam on 13.10.2026–15.10.2026. This will be an in-person event, and two employees from Operations would attend, so travel will be required.\n\nThe agenda appears directly relevant to current sourcing and fulfillment improvement work, which is why I’m putting this forward now.\n\nRegards,\nIvan Horvat",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Ivan Horvat",
+          "department": "Operations",
+          "senderEmail": "ivan.horvat@greenquarryfoods.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Food Supply Chain Excellence Summit",
+            "summit_city": "Rotterdam",
+            "summit_start_date": "13.10.2026",
+            "summit_end_date": "15.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Summit Approvals Team\nFrom: linh.nguyen@cobaltmeadow.com\nSubject: Approval request for engineering summit attendance\n\nHello,\n\nI’d like to request approval for two events. For the Platform Engineering World Summit in Seattle, 15.12.2026 to 17.12.2026, I would attend online and no travel is needed.\n\nI also want to request approval for the Distributed Systems Architecture Forum in Tallinn, from 11.03.2027 to 13.03.2027. That one would be on-site, and the attendees would be me, Quang Tran, and Eric Dahl, so travel would be needed for all three.\n\nI’m submitting this from Engineering because both events are closely connected to platform reliability and architecture planning.\n\nThanks,\nLinh Nguyen",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Linh Nguyen",
+          "department": "Engineering",
+          "senderEmail": "linh.nguyen@cobaltmeadow.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Platform Engineering World Summit",
+            "summit_city": "Seattle",
+            "summit_start_date": "15.12.2026",
+            "summit_end_date": "17.12.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "Distributed Systems Architecture Forum",
+            "summit_city": "Tallinn",
+            "summit_start_date": "11.03.2027",
+            "summit_end_date": "13.03.2027",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@horizonmintenergy.com\nFrom: carlos.mendez@horizonmintenergy.com\nSubject: Request to join Clean Energy Partnerships Summit\n\nHello,\n\nI’d like to request approval to attend the Clean Energy Partnerships Summit in Oslo from 25.11.2026 to 27.11.2026. I would be joining online, so no travel needed, and it would be just me.\n\nFrom the Business Development side, I think the sessions could be useful for partnership outreach and market discussions going into Q4 planning.\n\nBest,\nCarlos Mendez",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Carlos Mendez",
+          "department": "Business Development",
+          "senderEmail": "carlos.mendez@horizonmintenergy.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Clean Energy Partnerships Summit",
+            "summit_city": "Oslo",
+            "summit_start_date": "25.11.2026",
+            "summit_end_date": "27.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: travelandtraining@blackreefsecurity.com\nFrom: zara.ali@blackreefsecurity.com\nSubject: Approval request for upcoming security summits\n\nHi team,\n\nI’m requesting approval for two upcoming events.\n\nFirst is the Global Cyber Resilience Summit in Tel Aviv, 08.12.2026–10.12.2026. This one is in-person, and I’ll need travel. The planned attendees are Zara Ali and Eitan Levi.\n\nSecond is the Identity Security Leadership Forum in Boston, from 23.02.2027 to 25.02.2027. I’d attend that one online, so no travel would be involved, and it would be just me.\n\nBoth are relevant to current Cybersecurity priorities, especially resilience planning and identity controls.\n\nRegards,\nZara Ali",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Zara Ali",
+          "department": "Cybersecurity",
+          "senderEmail": "zara.ali@blackreefsecurity.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Global Cyber Resilience Summit",
+            "summit_city": "Tel Aviv",
+            "summit_start_date": "08.12.2026",
+            "summit_end_date": "10.12.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Identity Security Leadership Forum",
+            "summit_city": "Boston",
+            "summit_start_date": "23.02.2027",
+            "summit_end_date": "25.02.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@alpenvistaag.com\nFrom: gregor.muller@alpenvistaag.com\nSubject: Strategic Finance Transformation Summit attendance approval\n\nDear Team,\n\nPlease approve attendance for the Strategic Finance Transformation Summit in Luxembourg, taking place 20.10.2026 to 22.10.2026. This will be an on-site event and travel will be required.\n\nThe expected group from the Finance Department is three people: Gregor Müller, Lena Schmid, and Tobias Weber. The agenda looks closely aligned with current transformation work, particularly around planning processes and reporting efficiency.\n\nThank you in advance.\n\nKind regards,\nGregor Müller",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Gregor Müller",
+          "department": "Finance Department",
+          "senderEmail": "gregor.muller@alpenvistaag.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Strategic Finance Transformation Summit",
+            "summit_city": "Luxembourg",
+            "summit_start_date": "20.10.2026",
+            "summit_end_date": "22.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: learning@brightshorehotels.com\nFrom: nok.chaiya@brightshorehotels.com\nSubject: Request to attend People Operations Leadership Summit\n\nHello,\n\nI’d like to ask for approval for the People Operations Leadership Summit in Bangkok, running from 14.01.2027 to 16.01.2027. It is online, so no travel is needed.\n\nTwo of us from Human Resources would join: Nok Chaiya and Pimnara Suksan. It should be useful for a few people-related initiatives we’re shaping for the new year.\n\nThank you,\nNok Chaiya",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Nok Chaiya",
+          "department": "Human Resources",
+          "senderEmail": "nok.chaiya@brightshorehotels.com"
+        },
+        "summits": [
+          {
+            "summit_name": "People Operations Leadership Summit",
+            "summit_city": "Bangkok",
+            "summit_start_date": "14.01.2027",
+            "summit_end_date": "16.01.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: approvals@ivorypixelstudio.com\nFrom: ana.kovac@ivorypixelstudio.com\nSubject: Design summit attendance request\n\nHi,\n\nI’m sending through a request for two events.\n\nThe first is the Design Systems Innovation Summit in Copenhagen, 22.09.2026 to 24.09.2026. I’d attend in person, and I’ll need travel for that one.\n\nThe second is the User Experience Research Forum in Portland, from 02.03.2027 to 04.03.2027. That one is online, with no travel needed. For the Portland event, the attendees would be Ana Kovač and Maja Petrić.\n\nBoth are relevant to current Design work, especially design systems consistency and research practice improvements.\n\nBest regards,\nAna Kovač",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Ana Kovač",
+          "department": "Design",
+          "senderEmail": "ana.kovac@ivorypixelstudio.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Design Systems Innovation Summit",
+            "summit_city": "Copenhagen",
+            "summit_start_date": "22.09.2026",
+            "summit_end_date": "24.09.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 1
+          },
+          {
+            "summit_name": "User Experience Research Forum",
+            "summit_city": "Portland",
+            "summit_start_date": "02.03.2027",
+            "summit_end_date": "04.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Travel and Events Team\nFrom: kwame.boateng@suncrestmobility.com\nSubject: Request to attend Mobility Market Growth Summit\n\nHello,\n\nI’d like to request approval to attend the Mobility Market Growth Summit in Johannesburg from 27.10.2026 to 29.10.2026. This would be an in-person event, and I will need travel arrangements.\n\nFrom Sales, I’m planning for two attendees: myself and Ama Mensah. We believe it would be useful for regional market insight and partner conversations.\n\nPlease let me know the next steps.\n\nBest regards,\nKwame Boateng",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Kwame Boateng",
+          "department": "Sales",
+          "senderEmail": "kwame.boateng@suncrestmobility.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Mobility Market Growth Summit",
+            "summit_city": "Johannesburg",
+            "summit_start_date": "27.10.2026",
+            "summit_end_date": "29.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Events Approval\nFrom: farah.hassan@violetbridgefashion.com\nSubject: Retail Brand Experience Summit attendance\n\nHello,\n\nCould I please get approval to attend the Retail Brand Experience Summit online, scheduled for 04.11.2026 to 06.11.2026. It is a virtual event based in Milan, so no travel will be needed.\n\nI’m the only attendee requesting access, and from Marketing I think it could be helpful for brand and customer experience ideas going into next season.\n\nThanks very much,\nFarah Hassan",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Farah Hassan",
+          "department": "Marketing",
+          "senderEmail": "farah.hassan@violetbridgefashion.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Retail Brand Experience Summit",
+            "summit_city": "Milan",
+            "summit_start_date": "04.11.2026",
+            "summit_end_date": "06.11.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: Corporate Approvals\nFrom: joao.pereira@harborstonemarine.com\nSubject: Request to join two operations summits\n\nDear team,\n\nI’d like to request approval for two upcoming events relevant to Operations.\n\nThe first is the Maritime Operations Leadership Summit in Lisbon, from 16.12.2026 to 18.12.2026. This is an in-person event and travel will be needed. The proposed attendees are João Pereira and Ricardo Matos.\n\nThe second is the Global Logistics Transformation Summit in Panama City, from 16.03.2027 to 18.03.2027. I would attend that one online, so no travel is required.\n\nPlease let me know if you need any additional information to process both requests.\n\nBest,\nJoão Pereira",
+      "groundTruth": {
+        "employee": {
+          "senderName": "João Pereira",
+          "department": "Operations",
+          "senderEmail": "joao.pereira@harborstonemarine.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Maritime Operations Leadership Summit",
+            "summit_city": "Lisbon",
+            "summit_start_date": "16.12.2026",
+            "summit_end_date": "18.12.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 2
+          },
+          {
+            "summit_name": "Global Logistics Transformation Summit",
+            "summit_city": "Panama City",
+            "summit_start_date": "16.03.2027",
+            "summit_end_date": "18.03.2027",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: People Operations\nFrom: mina.park@cloudcanyoncrm.com\nSubject: Approval request for Client Success Innovation Summit\n\nHello,\n\nI’m requesting approval for attendance at the Client Success Innovation Summit in Seoul, taking place 06.10.2026 through 08.10.2026. This is an in-person event, so travel support would be needed.\n\nThe group would be three from Customer Success: Mina Park, Jisoo Han, and Daniel Cho. It looks especially relevant for retention strategy and customer onboarding improvements.\n\nPlease let me know what information you need from my side.\n\nSincerely,\nMina Park",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Mina Park",
+          "department": "Customer Success",
+          "senderEmail": "mina.park@cloudcanyoncrm.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Client Success Innovation Summit",
+            "summit_city": "Seoul",
+            "summit_start_date": "06.10.2026",
+            "summit_end_date": "08.10.2026",
+            "virtual_attendance": false,
+            "needs_travel": true,
+            "participants_count": 3
+          }
+        ]
+      }
+    }
+  ],
+  "configs": {
+    "gt": {
+      "tier_id": "config_mid_short_clean",
+      "tier_name": "Mid Short Clean Configuration",
+      "general": {
+        "base_date": "05.07.2026",
+        "name_diversity": 1,
+        "p_recipient_name_null": 0.5,
+        "p_sender_name_null": 0,
+        "number_of_jsons": 70,
+        "output_format": 0
+      },
+      "scenario": {
+        "bool_distribution_virtual_attendance": 0.5,
+        "bool_distribution_needs_travel": 0.5,
+        "max_summits_per_employee": 3,
+        "multi_summits_frequency": 0.5,
+        "max_attendees": 3,
+        "multi_attendees_frequency": 0.5
+      }
+    },
+    "json_message": {
+      "general": {
+        "e_tone": 1,
+        "e_length": 2,
+        "e_structure": 1,
+        "p_noise": 0,
+        "p_signature": 1,
+        "output_format": "json",
+        "language": "English"
+      },
+      "scenario": {
+        "e_department_placement": 2,
+        "p_attendance_reasoning": 0.5,
+        "e_reasoning_depth": 2,
+        "p_participant_name_mention": 0.5
+      }
+    }
+  }
+}

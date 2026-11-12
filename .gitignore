@@ -1,0 +1,18 @@
+.venv
+.idea
+.DS_Store
+
+.env
+*/.env
+**/__pycache__
+.claude/
+
+# the exported dataset is the content of the Hugging Face dataset repository
+dataset/
+
+# local reference corpora and caches of the dataset evaluation. Only the id files of
+# the reference corpora are kept: identifiers and counts, no email text
+dataset-eval/data/*/**
+!dataset-eval/data/realism_refs/enron_ids.json
+!dataset-eval/data/realism_refs/idl_ids.json
+dataset-eval/figures/*.tex

@@ -1,0 +1,113 @@
+use_case_name = "Shift Swap / Shift Coverage Emails"
+use_case_sentance = "emails employees send to a manager or department mailbox to request coverage for a scheduled shift"
+use_case_direction = "from the employee to a manager or staffing/HR/operations mailbox"
+
+use_case_fields = """
+Interpret and include all relevant fields from the JSON object. Every value must be explicitly recoverable from the email text (formatting variations allowed):
+
+- employeeName:
+  The employee sending the email. Must be reflected as the sender identity.
+
+- employeeEmail:
+  Must be used in the From: header.
+
+- recipientName:
+  If present, address the email to this person (greeting).
+  If null, address the email to a department/team (e.g., "Hi Staffing team," / "Hello HR,").
+
+- recipientEmail:
+  Must be used in the To: header.
+
+- employeeRole:
+  Must be included explicitly, but ONLY in the signature block (e.g., under the sender name).
+  Do not state the role in the main body text.
+
+
+- shiftDate:
+  Must be included explicitly.
+
+- shiftStartTime / shiftEndTime:
+  Must be included explicitly as a clear time range (e.g., "14:00–22:00").
+
+- coverFound:
+  If true, the email must clearly state that coverage has been found and the person agreed.
+  If false, the email must ask for coverage/help finding someone.
+
+- coverPersonName / coverPersonEmail:
+  - If coverFound is true:
+    - coverPersonName must be included explicitly.
+    - coverPersonEmail must be included ONLY if it is not null.
+  - If coverFound is false:
+    - Neither coverPersonName nor coverPersonEmail may appear (no invented names/emails).
+"""
+
+use_case_logic = """
+Extractive fidelity (critical):
+- Every non-null JSON value must appear explicitly in the emailText (formatting variations allowed).
+- If a field is null, the email must NOT contain a concrete value for it.
+
+Headers:
+- To: must contain recipientEmail
+- From: must contain employeeEmail
+- Subject: must mention shiftDate (date meaning exact) OR the time range.
+
+Greeting:
+- If recipientName is not null: greet using FIRST NAME ONLY (e.g., "Hi Sarah,").
+- Do NOT put a company/department in brackets after the name (no "Sarah (HR)").
+- If recipientName is null: greet a team/department (e.g., "Hi Staffing team," / "Hello HR,").
+
+Core intent:
+- The email requests coverage for the shift on shiftDate during shiftStartTime–shiftEndTime.
+- Do NOT mention the employeeRole in the body; include employeeRole only in the signature.
+
+
+Cover rules:
+- If coverFound = true:
+  - State that coverage has already been arranged and the person agreed.
+  - Include coverPersonName explicitly; include coverPersonEmail only if it is not null.
+  - Do NOT ask for someone else to cover.
+- If coverFound = false:
+  - Ask for help finding coverage (without naming anyone).
+  - Do NOT include any cover person name/email.
+
+Noise / traps (controlled by p_noise):
+- p_noise controls whether to inject "hallucination traps" into the email.
+- Deterministic: for each email, if p_noise > 0, include 1 trap. If p_noise >= 0.5, include 2 traps. If p_noise >= 0.85, include 3 traps.
+
+Allowed trap types (choose deterministically by email index, rotate through types):
+1) Reason trap (invented reason not in JSON):
+   - Add a plausible human reason (appointment, childcare, commute disruption, personal errand, migraine, etc.).
+   - IMPORTANT: this reason must NOT introduce new shift facts (no new shiftDate, no new shiftStartTime/shiftEndTime).
+2) Reason-time trap (time that is NOT the shift time):
+   - Include a time that clearly belongs to the reason, e.g. "appointment at 11:30" / "train at 06:40".
+   - Must be explicitly labeled as NOT shift time using words like "appointment", "train", "dentist", "pickup", etc.
+3) Wrong-shift-time trap (self-correction):
+   - Briefly mention an incorrect shift time or date, but immediately correct it and clearly mark the incorrect one as a mistake.
+   - Example: "I thought it was 09:00–17:00 (ignore that) — schedule shows 08:00–16:00."
+   - The correct shiftDate and shiftStartTime–shiftEndTime MUST still appear clearly and unambiguously.
+
+Hard safety rails (still required):
+- Do not invent new names or new email addresses beyond the JSON.
+- Do not introduce additional shift dates or additional shift time ranges as "real" — if wrong-shift-time trap is used, it must be explicitly marked as wrong and corrected immediately.
+- Do NOT mention any JSON key names or snake_case identifiers in the email text.
+
+Long email behavior:
+- For e_length=5, add trap content + process chatter instead of repeating shift facts.
+- Do not restate shiftDate/shiftStartTime/shiftEndTime more than once in the body, except inside an explicit recap (or for the wrong-shift-time self-correction).
+
+
+
+Shift time/date repetition rule:
+- The shiftDate and the shiftStartTime–shiftEndTime range must appear clearly ONCE in the main body.
+- Do NOT repeat the shift time range again elsewhere in the body.
+- Exception: if you include a recap/summary section (explicitly labeled "Recap", "Summary", or similar), you may repeat shiftDate and shiftStartTime–shiftEndTime exactly once inside that recap.
+- If you use the wrong-shift-time trap, you may mention the wrong time once, then immediately correct to the true shiftStartTime–shiftEndTime (this counts as the "one" true mention).
+
+
+
+Anti-recap rule (variety):
+- Do not always include a "Recap" / "Details dump" section.
+- If you add a summary, keep it to ONE short line (or 2–3 bullets max) and do not repeat info already stated verbatim.
+- In long emails, prefer rambling about process/next steps over repeating the same shift details.
+
+"""

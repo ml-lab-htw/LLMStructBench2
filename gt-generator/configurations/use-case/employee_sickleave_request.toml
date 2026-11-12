@@ -1,0 +1,105 @@
+name = "Employee Sick Leave Notifications"
+
+# probabilities (defaults; can be overridden by user input)
+pWorkFromHome = 0.30 # [0-1]
+pOpenEndedSickness = 0.30 # [0-1]
+pVeryLongAbsence = 0.10 # [0-1]
+pPartialAbsenceDay = 0.15 # [0-1]
+
+name_logic = """
+- All emails in that object must share the same domain.
+- employeeName and employeeEmail must never be null.
+
+- recipientName logic:
+  - If the email is addressed to a department or role mailbox (e.g., hr@domain, peopleops@domain, payroll@domain, management@domain):
+    - recipientName must be null.
+  - If recipientName is not null:
+    - The email must be addressed to a specific person (firstname.lastname@domain),
+      not to a department or generic role.
+"""
+
+date_logic = """
+Dates: format DD.MM.YYYY. base_date is "today".
+
+HARD RULE: firstSickDay MUST equal base_date for every object.
+
+BATCH-LEVEL HARD CONSTRAINTS (apply when number_of_jsons == 21):
+You MUST produce a mix of sickness lengths. Across the 21 objects:
+- Open-ended (lastSickDay = null): exactly 5–8 objects.
+- 1-day absences (lastSickDay == firstSickDay): exactly 2–5 objects.
+- 2–4 day absences: exactly 6–10 objects.
+- 5–10 day absences: exactly 3–6 objects.
+- 11–14 day absences: exactly 1–3 objects.
+- Very long absences (15–45 days): exactly 1–2 objects.
+These ranges are HARD constraints; adjust counts to sum to 21.
+
+OBJECT-LEVEL GENERATION PROCEDURE (MUST follow this order):
+1) Decide the batch counts first (above), then generate a duration plan for all 21 objects:
+   - For open-ended objects: lastSickDay = null.
+   - For fixed-duration objects: choose durationDays in the allowed range for that category.
+2) For each object:
+   - Set firstSickDay = base_date.
+   - If open-ended: lastSickDay = null.
+   - Else: lastSickDay = firstSickDay + (durationDays - 1) days.
+3) Do NOT change the duration plan later for any reason (not for partialAbsenceDay, not for doctorNoteProvided).
+"""
+
+
+
+use_case_logic = """
+FINAL NORMALIZATION (MUST be applied after dates are generated):
+- If lastSickDay is null: duration is open-ended (unknown).
+- Else durationDays = (lastSickDay - firstSickDay + 1).
+
+Hard rules:
+- partialAbsenceDay MUST be false unless durationDays == 1.
+- If duration is open-ended OR durationDays >= 2:
+    partialAbsenceDay = false,
+    partialAbsenceStartTime = null,
+    partialAbsenceEndTime = null.
+
+IMPORTANT: partialAbsenceDay must NEVER influence the chosen sickness duration. Never shorten an absence to make partialAbsenceDay possible.
+
+Partial absence day logic (partialAbsenceDay) (NORMALIZE AT THE END):
+- Determine sickness duration from dates:
+  - If lastSickDay is null => duration = unknown (open-ended).
+  - Else durationDays = (lastSickDay - firstSickDay + 1).
+
+Rules:
+- If duration is unknown OR durationDays >= 2: partialAbsenceDay MUST be false.
+- Only if durationDays == 1: partialAbsenceDay may be true with probability pPartialAbsenceDay.
+
+FINAL NORMALIZATION:
+- After dates are generated, overwrite partialAbsenceDay to match the rule above.
+- If partialAbsenceDay is forced to false, partialAbsenceStartTime and partialAbsenceEndTime MUST be null.
+
+
+
+If partialAbsenceDay = false:
+- partialAbsenceStartTime = null
+- partialAbsenceEndTime = null
+
+
+Doctor note timing logic (3-day rule):
+- If the sickness duration (when lastSickDay is known) is 3 days or fewer:
+  - doctorNoteProvided must be false.
+- If the sickness duration exceeds 3 days:
+  - doctorNoteProvided may be true or false.
+  - If false, the email content should sometimes mention that the doctor’s note will be submitted later.
+- If lastSickDay is null (open-ended):
+  - doctorNoteProvided may be true or false.
+  - If false, treat it as “will be provided later” rather than “not required”.
+
+Work from home:
+- workFromHome is true with probability pWorkFromHome (even if partialAbsenceDay).
+"""
+
+use_case_parameters = """
+- pWorkFromHome: probability that workFromHome = true
+- pVeryLongAbsence: probability that (when not open-ended) the sickness duration is very long (15–60 days)
+- pOpenEndedSickness: probability that lastSickDay is null (open-ended sickness)
+- pPartialAbsenceDay: probability that partialAbsenceDay = true (requires partialAbsenceStartTime/partialAbsenceEndTime and same-day end date)
+"""
+
+
+

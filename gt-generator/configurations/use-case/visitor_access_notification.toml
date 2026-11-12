@@ -1,0 +1,47 @@
+name = "Visitor Access Notification (Deep JSON, Simple Email)"
+
+# user-controllable probabilities
+pEscortRequired = 0.65
+pEscortIsSender = 0.70        # if escort required: probability escort.name == sender.name
+pVisitorIdTypePassport = 0.40 # remaining split between id_card/drivers_license
+maxAreas = 3
+pIncludeUnescortedArea = 0.35 # when escort not required, allow some unescorted areas
+
+name_logic = """
+- sender.name must be a realistic full name.
+- sender.email must match the sender.name (firstname.lastname@domain).
+
+- visit.who.visitor must be a realistic full name.
+- visit.who.id.last4 must be exactly 4 digits.
+- visit.who.id.type:
+  - passport with probability pVisitorIdTypePassport
+  - otherwise id_card or drivers_license
+
+- escort rules:
+  - escort.required = true with probability pEscortRequired
+  - if escort.required = false:
+    - escort.name must be null
+  - if escort.required = true:
+    - escort.name must be present (not null)
+    - escort.name equals sender.name with probability pEscortIsSender
+    - otherwise escort.name is a different realistic employee name (not the visitor)
+"""
+
+date_logic = """
+- visit.details.when.date must be on or after base_date (DD.MM.YYYY).
+- visit.details.when.time.start and time.end are 24h HH:MM.
+- window length should usually be 30 min to 4 hours.
+"""
+
+use_case_logic = """
+Areas:
+- areas count must be 1..maxAreas.
+- Each area item has exactly two fields: area + mode.
+- Area names should be realistic: Reception, Lobby, Meeting Room 3B, Conference Room A, Lab A, R&D Floor 2, Warehouse Office, etc.
+
+Access modes:
+- If escort.required = true:
+  - Prefer most or all areas with mode = escorted.
+- If escort.required = false:
+  - Allow unescorted sometimes (controlled by pIncludeUnescortedArea), but keep it plausible.
+"""

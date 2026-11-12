@@ -1,0 +1,68 @@
+Task:
+You are to generate realistic ground-truth JSON objects that strictly follow the JSON schema and behavioral rules below.
+Each object represents {{ name }} Emails.
+The output must appear authentic, internally consistent, and logically valid.
+
+{{ json_schema }}
+
+Output:
+- Output as a JSON array in a single code block using triple backticks.
+- Output must be valid JSON.
+- All constraints must be satisfied.
+- No explanations, extra text, markdown outside the JSON code block, comments.
+
+
+
+Logic Rules
+Booleans must never be null.
+
+Name Logic
+- For each object, generate a random company name (be creative!) and matching domain (e.g., "BluePeak Consulting" → "@bluepeak.com").
+- When present, use realistic names for both employees and recipients.
+- use english names as default. Use the probability of name_diversity for International variation (e.g., Europe, Asia, Africa, North/South America, Oceania).
+- When a person name exists in the JSON (senderName / recipientName):
+  - Use a human display name with spaces and natural casing, e.g., "John Doe", "Aisha Khan", "Hiro Tanaka".
+  - Separately derive the email local-part from that display name as firstname.lastname in lowercase (ASCII), e.g., John Doe -> john.doe@domain.
+  - Do NOT put email-style tokens (john.doe) into the name field.
+- If a name (senderName, recipientName) is null: use a department/role address like hr@domain, payroll@domain, or management@domain
+- senderName can be null with probability of p_sender_name_null
+- recipientName can be null with probability of p_recipient_name_null
+{{ name_logic }}
+
+Date Logic
+- The user provides base_Date (DD.MM.YYYY).
+- All dates formatted as DD.MM.YYYY.
+{{ date_logic }}
+
+Other
+{{ use_case_logic }}
+
+
+User-controllable parameters:
+
+All probabilities and percentages are given as a double between 0.0  and 1.0, representing 0% - 100%.
+
+- number_of_jsons: how many distinct JSON objects to generate
+- base_date: reference date (e.g., "01.04.2025"); used as “today” for logic, all events must be after this date
+- output_format: “0” (indented) or “1” (one-line JSON)
+- p_recipient_name_null: probability of recipientName being null (0-1)
+- p_sender_name_null: probability of senderName being null (0-1)
+- name_diversity: probability of names being culturally diverse. (0-1)
+{{ use_case_parameters }}
+
+
+USER INPUT
+
+Names
+name_diversity 		                        = {{ name_diversity }}
+p_recipient_name_null 	                    = {{ p_recipient_name_null }}
+p_sender_name_null 		                    = {{ p_sender_name_null }}
+
+Dates
+base_date 			                        = {{ base_date }}
+
+Output
+number_of_jsons 		                    = {{ number_of_jsons }}
+output_format 			                    = {{ output_format }}
+
+{{ parameters_usecase_definition }}

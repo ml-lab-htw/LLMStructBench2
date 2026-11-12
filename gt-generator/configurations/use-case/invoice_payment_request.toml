@@ -1,0 +1,175 @@
+name = "Invoice / Payment Requests"
+
+# recipient naming
+p_recipient_name_null = 0.35 # [0-1] (department mailbox vs named recipient)
+p_po_number = 0.65 # [0-1]
+
+# multiple invoices per email
+p_multi_invoice = 0.40 # [0-1]
+max_invoices = 4       # [1-10]
+
+# invoice overdue + late fees (per invoice)
+overdueRate = 0.45          # [0-1]
+p_late_fee_when_overdue = 0.50 # [0-1]
+
+# line item controls (per invoice)
+p_multi_line_items = 0.70 # [0-1]
+max_line_items = 6        # [1-15]
+min_unit_price = 25
+max_unit_price = 2500
+min_quantity = 1
+max_quantity = 12
+
+# currency distribution (mostly EUR)
+p_currency_eur = 0.75
+p_currency_usd = 0.15
+p_currency_gbp = 0.10
+
+# VAT treatment distribution
+p_vat_standard = 0.55
+p_vat_zero_rated = 0.20
+p_vat_not_applicable = 0.25
+
+# payment instructions distribution
+p_bank_details = 0.55   # bankDetails object present
+p_payment_portal = 0.30 # paymentPortalUrl present
+p_both_payment = 0.15   # both present
+
+name_logic = """
+External scenario (two domains allowed):
+- vendor.vendorEmail must use the vendor's domain.
+- customer.recipientEmail must use the customer's domain.
+- vendor and customer domains must be different in most cases (unless intentionally testing same-domain edge cases).
+
+Recipient addressing:
+- If customer.recipientEmail is a department mailbox (ap@, accountspayable@, accounting@, finance@):
+  customer.recipientName must be null.
+- If customer.recipientName is present:
+  customer.recipientEmail must be firstname.lastname@customer-domain.
+
+PO number:
+- poNumber is present with probability p_po_number; otherwise null.
+"""
+
+date_logic = """
+Use base_date as the reference date ("today"), DD.MM.YYYY.
+
+Goal: Use overdueRate as the probability that the dueDate lies BEFORE base_date.
+Do NOT sample isOverdue independently.
+
+For each invoice (MUST follow this order):
+1) Generate dueDate first:
+   - With probability overdueRate: dueDate must be 1–30 days BEFORE base_date.
+   - Otherwise: dueDate must be ON base_date or 1–30 days AFTER base_date.
+2) Generate invoiceDate afterwards:
+   - invoiceDate must be 1–90 days BEFORE dueDate (always invoiceDate < dueDate).
+
+Then derive the flag deterministically:
+   - isOverdue MUST be computed as:
+  isOverdue = (dueDate < base_date AND paymentStatus != "paid" AND amountOutstanding > 0)
+   - IMPORTANT: dueDate == base_date is NOT overdue => isOverdue MUST be false.
+   - IMPORTANT: paid invoices are never currently overdue. If paymentStatus = "paid", then amountOutstanding must be 0 and isOverdue must be false, even if dueDate is before base_date.
+
+Hard consistency rule:
+   - isOverdue is true if and only if dueDate < base_date AND the invoice still has an outstanding balance.
+
+
+Hard consistency rule: isOverdue is true if and only if dueDate < base_date.
+"""
+
+use_case_logic = """
+FINAL NORMALIZATION (per invoice):
+- Overwrite isOverdue using the final dueDate, paymentStatus, and amountOutstanding:
+  isOverdue := (dueDate < base_date AND paymentStatus != "paid" AND amountOutstanding > 0)
+- dueDate == base_date => isOverdue must be false.
+- If paymentStatus = "paid":
+  - amountOutstanding must be 0
+  - isOverdue must be false
+  - lateFeeApplies must be false
+  - lateFeeAmount and lateFeeDueDate must be null
+
+Industry realism (avoid "everything is software"):
+- For each email, pick a plausible industry context for the vendor (and loosely matching customer), and keep vendorName + lineItems consistent with it.
+- Across the batch, diversify industries (do not repeat the same industry for most objects).
+- Favor tangible and service industries in addition to tech, e.g.:
+  construction, facilities, logistics, manufacturing, wholesale/retail, hospitality, healthcare, legal, finance, insurance, energy/utilities, education, events, marketing/creative.
+- Line item descriptions must match the chosen industry. Examples you may use/adapt:
+  - Construction/facilities: "HVAC maintenance", "Electrical inspection", "Site cleanup", "Replacement parts"
+  - Logistics: "Freight forwarding", "Warehouse handling", "Customs clearance"
+  - Manufacturing: "Spare parts", "Machine calibration", "Quality audit"
+  - Retail/wholesale: "Bulk order of consumables", "Restocking fee", "Packaging materials"
+  - Hospitality/events: "Catering", "Venue rental", "AV equipment rental", "Event staffing"
+  - Healthcare: "Lab testing", "Medical supplies", "Equipment servicing"
+  - Legal/finance: "Legal advisory", "Audit services", "Compliance review"
+  - Marketing/creative: "Brand design", "Print production", "Campaign management"
+- Keep the total dataset balanced: in a batch of 5, at most ~2 should be clearly software/IT related.
+- Deterministic distribution rule: for the Nth request in the output array (1-indexed), pick the industry from this cycle:
+  1) construction/facilities, 2) logistics, 3) manufacturing, 4) healthcare, 5) legal/finance, 6) hospitality/events, 7) retail/wholesale, 8) marketing/creative, then repeat.
+
+Multiple invoices:
+- With probability p_multi_invoice, include 2..max_invoices invoices; otherwise exactly 1 invoice.
+- All invoices in the same email should share the same currency (realistic) and the same vendor/customer.
+
+Line items and totals (per invoice):
+- Generate 1..max_line_items lineItems; with probability p_multi_line_items use >= 2 items.
+- Each lineTotal must equal quantity * unitPrice.
+- netAmount must equal the sum of all lineTotal values (exact).
+
+VAT treatment (per invoice):
+- Choose vatTreatment using p_vat_standard / p_vat_zero_rated / p_vat_not_applicable.
+- If vatTreatment = standard:
+  - Choose a realistic vatRate (e.g., 19, 20, 21).
+  - vatAmount = netAmount * (vatRate/100), rounded to 2 decimals.
+- If vatTreatment = zero_rated:
+  - vatRate = 0 and vatAmount = 0.
+- If vatTreatment = not_applicable:
+  - vatRate = 0 and vatAmount = 0 (and email must explicitly state VAT is not applicable).
+- grossAmount = netAmount + vatAmount (rounded to 2 decimals).
+
+Payment status + outstanding (per invoice):
+- unpaid: amountOutstanding == grossAmount
+- paid: amountOutstanding == 0
+- partially_paid: 0 < amountOutstanding < grossAmount (rounded to 2 decimals)
+
+Current-overdue consistency:
+- If isOverdue = true, paymentStatus must be "unpaid" or "partially_paid"; never "paid".
+- If paymentStatus = "paid", isOverdue must be false.
+- If amountOutstanding = 0, isOverdue must be false.
+
+
+Late fee logic (per invoice):
+- If isOverdue = false:
+  - lateFeeApplies must be false; lateFeeAmount and lateFeeDueDate must be null.
+- If isOverdue = true:
+  - lateFeeApplies is true with probability p_late_fee_when_overdue; otherwise false.
+  - If lateFeeApplies = true:
+    - lateFeeAmount is 5–250 (rounded to 2 decimals).
+    - lateFeeDueDate must be 1–30 days AFTER base_date.
+  - If lateFeeApplies = false:
+    - lateFeeAmount and lateFeeDueDate must be null.
+
+Payment instructions (per email):
+- paymentDetails.paymentMethod must match which details are present:
+  - bank_transfer: bankDetails present, paymentPortalUrl null
+  - payment_portal: bankDetails null, paymentPortalUrl present
+  - both: bankDetails present AND paymentPortalUrl present
+- Sample one of these modes using p_bank_details / p_payment_portal / p_both_payment.
+- Ensure at least one payment method is provided (never both null).
+
+- If paymentPortalUrl is not null, it must be a plausible https URL (starts with "https://").
+"""
+
+use_case_parameters = """
+- overdueRate: approx fraction of invoices that are overdue (per invoice)
+- p_late_fee_when_overdue: probability late fees apply when overdue
+- p_po_number: probability poNumber is present
+
+- p_multi_invoice: probability an email references multiple invoices
+- max_invoices: maximum number of invoices per email
+
+- p_multi_line_items: probability an invoice has multiple line items
+- max_line_items: maximum number of line items per invoice
+
+- VAT treatment distribution: p_vat_standard / p_vat_zero_rated / p_vat_not_applicable
+- payment instruction distribution: p_bank_details / p_payment_portal / p_both_payment
+"""

@@ -1,0 +1,3498 @@
+{
+    "scenario": "meeting_reschedule",
+    "run_name": "D5",
+    "total_cases": 82,
+    "cases": [
+        {
+            "emailText": "To: finance@northforge.io\nFrom: aisha.khan@northforge.io\nSubject: Rescheduled: Q3 budget sync\n\nHi Finance team,\n\nI need to move our Q3 budget sync, Ref: MTG-482913. The meeting was originally set for 09.07.2026 at 10:00, and I have now shifted it to 09.07.2026 at 11:15 instead.\n\nThis will still be a Zoom meeting, and the link remains the same:\nhttps://northforge.zoom.us/j/8349201745\n\nNoah is still included along with me from the Product side. Please accept or decline on the updated calendar invite when you have a moment.\n\nThanks for accommodating the change.\n\nBest,\nAisha Khan\nProduct\nNorthForge Labs",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Aisha Khan",
+                    "senderEmail": "aisha.khan@northforge.io",
+                    "department": "Product",
+                    "company": "NorthForge Labs"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "finance@northforge.io",
+                    "department": "Finance",
+                    "company": "NorthForge Labs"
+                },
+                "meetingId": "MTG-482913",
+                "meetingTitle": "Q3 budget sync",
+                "attendees": [
+                    "Aisha Khan",
+                    "Noah"
+                ],
+                "oldStart": {
+                    "date": "09.07.2026",
+                    "time": "10:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "09.07.2026",
+                    "time": "11:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://northforge.zoom.us/j/8349201745",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: lucia.bianchi@solvantahealth.com\nFrom: hiro.tanaka@solvantahealth.com\nSubject: Re: Operations handoff review\n\nHi Lucia,\n\nI need to reschedule the Operations handoff review, Meeting ID: cal-7f3a19c2. We had it down for 07.07.2026 at 14:30, but I can’t make that slot anymore.\n\nCould you let me know by reply which of these works best for you and the Clinical Programs side?\n\n- 10.07.2026 at 13:30\n- 11.07.2026 at 15:00\n- 12.07.2026 at 14:15\n\nIf any of those are good, we’ll keep it in Building C, Room 214. I’ll coordinate the final hold once I hear back from you. Mateo would still join, along with me from Operations.\n\nThanks,\nHiro Tanaka\nOperations\nSolvanta Health",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Hiro Tanaka",
+                    "senderEmail": "hiro.tanaka@solvantahealth.com",
+                    "department": "Operations",
+                    "company": "Solvanta Health"
+                },
+                "sentTo": {
+                    "recipientName": "Lucia Bianchi",
+                    "recipientEmail": "lucia.bianchi@solvantahealth.com",
+                    "department": "Clinical Programs",
+                    "company": "Solvanta Health"
+                },
+                "meetingId": "cal-7f3a19c2",
+                "meetingTitle": "Operations handoff review",
+                "attendees": [
+                    "Hiro Tanaka",
+                    "Lucia Bianchi",
+                    "Mateo"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "14:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "10.07.2026",
+                        "time": "13:30"
+                    },
+                    {
+                        "date": "11.07.2026",
+                        "time": "15:00"
+                    },
+                    {
+                        "date": "12.07.2026",
+                        "time": "14:15"
+                    }
+                ],
+                "isVirtual": false,
+                "physicalLocation": "Building C, Room 214",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: hr@riverquilltech.com\nFrom: kwame.mensah@riverquilltech.com\nSubject: Intern onboarding check-in moved to 17 July\n\nHello HR team,\n\nJust a quick note that the Intern onboarding check-in has been moved. Ref: MEET-2026-1044.\n\nIt was previously scheduled for 15.07.2026 at 09:15, and the new time is 17.07.2026 at 09:30. We’ll still meet in person in HQ South, Floor 3, Cedar Room.\n\nSara, Owen, and Mina are still expected from the broader group, and I’ll cover the Engineering side as planned. No action needed from Human Resources on this one — I just wanted to make sure your team had the updated timing.\n\nRegards,\nKwame Mensah\nEngineering\nRiverQuill Tech",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Kwame Mensah",
+                    "senderEmail": "kwame.mensah@riverquilltech.com",
+                    "department": "Engineering",
+                    "company": "RiverQuill Tech"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "hr@riverquilltech.com",
+                    "department": "Human Resources",
+                    "company": "RiverQuill Tech"
+                },
+                "meetingId": "MEET-2026-1044",
+                "meetingTitle": "Intern onboarding check-in",
+                "attendees": [
+                    "Kwame Mensah",
+                    "Sara",
+                    "Owen",
+                    "Mina"
+                ],
+                "oldStart": {
+                    "date": "15.07.2026",
+                    "time": "09:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "17.07.2026",
+                    "time": "09:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "HQ South, Floor 3, Cedar Room",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: daniel.brooks@brightharbor.ai\nFrom: elena.petrova@brightharbor.ai\nSubject: Updated invite for Forecast model review\n\nHi Daniel,\n\nI’ve pushed our Forecast model review back by an hour. Meeting ID: MTG-551204.\n\nThe original time was 13.07.2026 at 16:00, and the updated slot is now 13.07.2026 at 17:00.\n\nAlso, the Zoom link has changed, so please use the new one below for the session between Data Science and Strategy:\nhttps://zoom.us/j/91234567890\n\nCould you please respond on the updated invite when you get a chance? That should reflect the revised timing and link. It’s just the two of us on this one, so once you accept I think we’re set.\n\nBest,\nElena Petrova\nData Science\nBrightHarbor AI",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Elena Petrova",
+                    "senderEmail": "elena.petrova@brightharbor.ai",
+                    "department": "Data Science",
+                    "company": "BrightHarbor AI"
+                },
+                "sentTo": {
+                    "recipientName": "Daniel Brooks",
+                    "recipientEmail": "daniel.brooks@brightharbor.ai",
+                    "department": "Strategy",
+                    "company": "BrightHarbor AI"
+                },
+                "meetingId": "MTG-551204",
+                "meetingTitle": "Forecast model review",
+                "attendees": [
+                    "Elena Petrova",
+                    "Daniel Brooks"
+                ],
+                "oldStart": {
+                    "date": "13.07.2026",
+                    "time": "16:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "13.07.2026",
+                    "time": "17:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://zoom.us/j/91234567890",
+                "linkChanged": true,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: facilities@cedarstoneenergy.com\nFrom: mariana.costa@cedarstoneenergy.com\nSubject: Cancellation - Office renovation walkthrough\n\nHello Facilities team,\n\nThe Office renovation walkthrough has been cancelled. Ref: cal-b29d44ef.\n\nThis was the in-person walkthrough planned for 08.07.2026 at 11:30 at the Annex Building, Lobby. Please treat the booking as cancelled and release any room or on-site setup tied to it.\n\nLeo was the other attendee on the Procurement side, but we won’t be rescheduling it right now. Thanks for updating things on the Facilities end.\n\nBest regards,\nMariana Costa\nProcurement\nCedarStone Energy",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Mariana Costa",
+                    "senderEmail": "mariana.costa@cedarstoneenergy.com",
+                    "department": "Procurement",
+                    "company": "CedarStone Energy"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "facilities@cedarstoneenergy.com",
+                    "department": "Facilities",
+                    "company": "CedarStone Energy"
+                },
+                "meetingId": "cal-b29d44ef",
+                "meetingTitle": "Office renovation walkthrough",
+                "attendees": [
+                    "Mariana Costa",
+                    "Leo"
+                ],
+                "oldStart": {
+                    "date": "08.07.2026",
+                    "time": "11:30"
+                },
+                "isCancelled": true,
+                "newDateStatus": "none",
+                "newStart": null,
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Annex Building, Lobby",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Lauren Hayes <lauren.hayes@mapleforgeindustries.com>\nFrom: Petar Dimitrov <petar.dimitrov@mapleforgeindustries.com>\nSubject: Rescheduled: Line efficiency review\n\nHi Lauren,\n\nI need to move our Line efficiency review for the Manufacturing group and the Operations Excellence side. The original booking was for 06.07.2026 at 08:30, but I’ve now shifted it to 06.07.2026 at 10:00 instead.\n\nWe’ll still meet in person at Plant West, Room 2C. Stefan and Nia are still included on the invite as well.\n\nRef: MTG-642305\n\nPlease respond on the updated calendar invite when you have a moment.\n\nBest,\nPetar Dimitrov\nOperations Excellence\nMapleForge Industries",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Petar Dimitrov",
+                    "senderEmail": "petar.dimitrov@mapleforgeindustries.com",
+                    "department": "Operations Excellence",
+                    "company": "MapleForge Industries"
+                },
+                "sentTo": {
+                    "recipientName": "Lauren Hayes",
+                    "recipientEmail": "lauren.hayes@mapleforgeindustries.com",
+                    "department": "Manufacturing",
+                    "company": "MapleForge Industries"
+                },
+                "meetingId": "MTG-642305",
+                "meetingTitle": "Line efficiency review",
+                "attendees": [
+                    "Petar Dimitrov",
+                    "Lauren Hayes",
+                    "Stefan",
+                    "Nia"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "08:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "10:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Plant West, Room 2C",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: IT <it@springleafcare.com>\nFrom: Adele Moreau <adele.moreau@springleafcare.com>\nSubject: Scheduling system update moved to 11:15\n\nHello IT team,\n\nA quick note from Care Programs: the Scheduling system update we had set for 12.07.2026 at 09:45 has been moved to 11:15 on the same day.\n\nPlease note that the session is still on Zoom, but the meeting link has changed. The new link is below:\nhttps://springleafcare.zoom.us/j/8976123405\n\nJin is still attending with me.\n\nMeeting ID: MEET-2026-1028\n\nPlease accept or decline the revised invite when it comes through.\n\nKind regards,\nAdele Moreau\nCare Programs\nSpringLeaf Care",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Adele Moreau",
+                    "senderEmail": "adele.moreau@springleafcare.com",
+                    "department": "Care Programs",
+                    "company": "SpringLeaf Care"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "it@springleafcare.com",
+                    "department": "IT",
+                    "company": "SpringLeaf Care"
+                },
+                "meetingId": "MEET-2026-1028",
+                "meetingTitle": "Scheduling system update",
+                "attendees": [
+                    "Adele Moreau",
+                    "Jin"
+                ],
+                "oldStart": {
+                    "date": "12.07.2026",
+                    "time": "09:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "12.07.2026",
+                    "time": "11:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://springleafcare.zoom.us/j/8976123405",
+                "linkChanged": true,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: Emma Collins <emma.collins@violetmesa.com>\nFrom: Ousmane Diallo <ousmane.diallo@violetmesa.com>\nSubject: Re: Market scan debrief - new time options\n\nHi Emma,\n\nI need to reschedule our Market scan debrief with the Research team. We were originally set for 04.07.2026 at 14:15, but I can’t keep that slot.\n\nFrom the Strategy side, I can do any of the below instead:\n- 06.07.2026 at 14:30\n- 07.07.2026 at 15:00\n- 08.07.2026 at 13:45\n\nLuca would stay on the call as well. We can use the same Zoom link once you confirm which option works best:\nhttps://violetmesa.zoom.us/j/8790342156\n\nMeeting ID: MTG-187554\n\nCould you reply with your preferred time, or let me know if one of these works for the Research group?\n\nThanks,\nOusmane Diallo\nStrategy\nVioletMesa Advisory",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ousmane Diallo",
+                    "senderEmail": "ousmane.diallo@violetmesa.com",
+                    "department": "Strategy",
+                    "company": "VioletMesa Advisory"
+                },
+                "sentTo": {
+                    "recipientName": "Emma Collins",
+                    "recipientEmail": "emma.collins@violetmesa.com",
+                    "department": "Research",
+                    "company": "VioletMesa Advisory"
+                },
+                "meetingId": "MTG-187554",
+                "meetingTitle": "Market scan debrief",
+                "attendees": [
+                    "Ousmane Diallo",
+                    "Emma Collins",
+                    "Luca"
+                ],
+                "oldStart": {
+                    "date": "04.07.2026",
+                    "time": "14:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "06.07.2026",
+                        "time": "14:30"
+                    },
+                    {
+                        "date": "07.07.2026",
+                        "time": "15:00"
+                    },
+                    {
+                        "date": "08.07.2026",
+                        "time": "13:45"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://violetmesa.zoom.us/j/8790342156",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: Accounting <accounting@cedarglass.com>\nFrom: Lucie Bernard <lucie.bernard@cedarglass.com>\nSubject: Invoice backlog review moved this afternoon\n\nHello Accounting team,\n\nJust letting you know that the Invoice backlog review has been pushed back today. It was scheduled for 11.07.2026 at 13:00, and the new time is 14:15.\n\nThe room is unchanged: Finance Wing, Room 14. Kai, Monica, and Reza should already see the update.\n\nMeeting ID: cal-98d441ab\n\nThank you,\nLucie Bernard\nFinance\nCedarGlass",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Lucie Bernard",
+                    "senderEmail": "lucie.bernard@cedarglass.com",
+                    "department": "Finance",
+                    "company": "CedarGlass"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "accounting@cedarglass.com",
+                    "department": "Accounting",
+                    "company": "CedarGlass"
+                },
+                "meetingId": "cal-98d441ab",
+                "meetingTitle": "Invoice backlog review",
+                "attendees": [
+                    "Lucie Bernard",
+                    "Kai",
+                    "Monica",
+                    "Reza"
+                ],
+                "oldStart": {
+                    "date": "11.07.2026",
+                    "time": "13:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "11.07.2026",
+                    "time": "14:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Finance Wing, Room 14",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Dylan Cooper <dylan.cooper@stoneharborlabs.com>\nFrom: Mei Lin <mei.lin@stoneharborlabs.com>\nSubject: Experiment readout review rescheduled\n\nHi Dylan,\n\nI’m moving our Experiment readout review for the Product and Research discussion later in the day. We had it booked for 08.07.2026 at 12:15, but the updated time is 13:30 on 08.07.2026.\n\nThis one is still virtual, and the Zoom details remain the same:\nhttps://stoneharborlabs.zoom.us/j/8334701298\n\nMeeting ID: MTG-918230\n\nWhen the revised invite lands, please RSVP there.\n\nBest regards,\nMei Lin\nResearch\nStoneHarbor Labs",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Mei Lin",
+                    "senderEmail": "mei.lin@stoneharborlabs.com",
+                    "department": "Research",
+                    "company": "StoneHarbor Labs"
+                },
+                "sentTo": {
+                    "recipientName": "Dylan Cooper",
+                    "recipientEmail": "dylan.cooper@stoneharborlabs.com",
+                    "department": "Product",
+                    "company": "StoneHarbor Labs"
+                },
+                "meetingId": "MTG-918230",
+                "meetingTitle": "Experiment readout review",
+                "attendees": [
+                    "Mei Lin",
+                    "Dylan Cooper"
+                ],
+                "oldStart": {
+                    "date": "08.07.2026",
+                    "time": "12:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "08.07.2026",
+                    "time": "13:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://stoneharborlabs.zoom.us/j/8334701298",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: salesops@auroraplain.com\nFrom: rafael.sousa@auroraplain.com\nSubject: Rescheduled: Territory planning sync\n\nHi Sales Operations team,\n\nPlease note that the Territory planning sync previously set for 14.07.2026 at 16:00 has been moved.\n\nThe new time is 15.07.2026 at 16:30. This will remain a Zoom meeting, and the same link still applies:\nhttps://auroraplain.zoom.us/j/8901452367\n\nAttendees include Rafael Sousa, Mira, Evan, and the rest of the group as already invited.\n\nFor reference, Meeting ID: MEET-2026-1107.\n\nThanks,\nRafael Sousa\nSales, AuroraPlain",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Rafael Sousa",
+                    "senderEmail": "rafael.sousa@auroraplain.com",
+                    "department": "Sales",
+                    "company": "AuroraPlain"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "salesops@auroraplain.com",
+                    "department": "Sales Operations",
+                    "company": "AuroraPlain"
+                },
+                "meetingId": "MEET-2026-1107",
+                "meetingTitle": "Territory planning sync",
+                "attendees": [
+                    "Rafael Sousa",
+                    "Mira",
+                    "Evan"
+                ],
+                "oldStart": {
+                    "date": "14.07.2026",
+                    "time": "16:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "15.07.2026",
+                    "time": "16:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://auroraplain.zoom.us/j/8901452367",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: nathan.cole@driftwoodmobility.com\nFrom: anika.bose@driftwoodmobility.com\nSubject: Re: App navigation review\n\nHi Nathan,\n\nI need to move our App navigation review that was on 07.07.2026 at 11:30.\n\nCould you let me know by reply which of these works best for you and the Design side?\n- 09.07.2026 at 11:45\n- 10.07.2026 at 12:15\n\nRina and Jules are still expected to join as well. We can keep this on Zoom using the same link:\nhttps://driftwoodmobility.zoom.us/j/8246135790\n\nRef: MTG-762501.\n\nThanks,\nAnika Bose\nProduct\nDriftwood Mobility",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Anika Bose",
+                    "senderEmail": "anika.bose@driftwoodmobility.com",
+                    "department": "Product",
+                    "company": "Driftwood Mobility"
+                },
+                "sentTo": {
+                    "recipientName": "Nathan Cole",
+                    "recipientEmail": "nathan.cole@driftwoodmobility.com",
+                    "department": "Design",
+                    "company": "Driftwood Mobility"
+                },
+                "meetingId": "MTG-762501",
+                "meetingTitle": "App navigation review",
+                "attendees": [
+                    "Anika Bose",
+                    "Nathan Cole",
+                    "Rina",
+                    "Jules"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "11:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "09.07.2026",
+                        "time": "11:45"
+                    },
+                    {
+                        "date": "10.07.2026",
+                        "time": "12:15"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://driftwoodmobility.zoom.us/j/8246135790",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: risk@evercrestbank.com\nFrom: mirela.popescu@evercrestbank.com\nSubject: Updated time for Findings remediation review\n\nHello Risk team,\n\nI am writing from Audit to confirm that the Findings remediation review has been rescheduled from 05.07.2026 at 10:15 to 06.07.2026 at 10:30.\n\nWe will meet in person at Central Office, Risk Room 4. Sean is still included with me on this discussion.\n\nPlease respond on the updated calendar invite when convenient so the Risk group has the attendance locked in.\n\nMeeting ID: cal-4f88a2d1.\n\nBest regards,\nMirela Popescu\nAudit\nEverCrest Bank",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Mirela Popescu",
+                    "senderEmail": "mirela.popescu@evercrestbank.com",
+                    "department": "Audit",
+                    "company": "EverCrest Bank"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "risk@evercrestbank.com",
+                    "department": "Risk",
+                    "company": "EverCrest Bank"
+                },
+                "meetingId": "cal-4f88a2d1",
+                "meetingTitle": "Findings remediation review",
+                "attendees": [
+                    "Mirela Popescu",
+                    "Sean"
+                ],
+                "oldStart": {
+                    "date": "05.07.2026",
+                    "time": "10:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "10:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Central Office, Risk Room 4",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: abigail.ross@northharvest.com\nFrom: joon.seo@northharvest.com\nSubject: Distribution review moved to 14:45\n\nHi Abigail,\n\nQuick note from Operations: I’ve shifted the Distribution review that was booked for 15.07.2026 at 13:15.\n\nThe new time is the same day, 15.07.2026 at 14:45. We’ll still meet in person at Logistics Hub, Room 8. Tariq remains on the meeting as well.\n\nJust sending this over so Supply Planning has the updated slot.\n\nMeeting ID: MTG-155620.\n\nBest,\nJoon Seo\nOperations, NorthHarvest",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Joon Seo",
+                    "senderEmail": "joon.seo@northharvest.com",
+                    "department": "Operations",
+                    "company": "NorthHarvest"
+                },
+                "sentTo": {
+                    "recipientName": "Abigail Ross",
+                    "recipientEmail": "abigail.ross@northharvest.com",
+                    "department": "Supply Planning",
+                    "company": "NorthHarvest"
+                },
+                "meetingId": "MTG-155620",
+                "meetingTitle": "Distribution review",
+                "attendees": [
+                    "Joon Seo",
+                    "Abigail Ross",
+                    "Tariq"
+                ],
+                "oldStart": {
+                    "date": "15.07.2026",
+                    "time": "13:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "15.07.2026",
+                    "time": "14:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Logistics Hub, Room 8",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: finance@wavepointmedia.com\nFrom: celine.dubois@wavepointmedia.com\nSubject: Campaign budget approval - new time options\n\nHello Finance team,\n\nCould we please reschedule the Campaign budget approval session that was originally set for 10.07.2026 at 09:30?\n\nFrom the Media Buying side, these are the replacement options I can offer:\n- 13.07.2026 at 09:45\n- 14.07.2026 at 10:15\n- 15.07.2026 at 09:30\n\nPlease reply with the option that works best for Finance, and I’ll send the final calendar update once confirmed. Marco and Isha should still be joining.\n\nThe meeting will stay on Zoom:\nhttps://wavepointmedia.zoom.us/j/8097642315\n\nReference: MEET-2026-1245.\n\nMany thanks,\nCeline Dubois\nMedia Buying\nWavePoint Media",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Celine Dubois",
+                    "senderEmail": "celine.dubois@wavepointmedia.com",
+                    "department": "Media Buying",
+                    "company": "WavePoint Media"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "finance@wavepointmedia.com",
+                    "department": "Finance",
+                    "company": "WavePoint Media"
+                },
+                "meetingId": "MEET-2026-1245",
+                "meetingTitle": "Campaign budget approval",
+                "attendees": [
+                    "Celine Dubois",
+                    "Marco",
+                    "Isha"
+                ],
+                "oldStart": {
+                    "date": "10.07.2026",
+                    "time": "09:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "13.07.2026",
+                        "time": "09:45"
+                    },
+                    {
+                        "date": "14.07.2026",
+                        "time": "10:15"
+                    },
+                    {
+                        "date": "15.07.2026",
+                        "time": "09:30"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://wavepointmedia.zoom.us/j/8097642315",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: Molly Jenkins <molly.jenkins@cinderpath.com>\nFrom: Pedro Carvalho <pedro.carvalho@cinderpath.com>\nSubject: Re: Firmware test review moved to 16:30 today\n\nHi Molly,\n\nQuick update from Engineering: I had to move our Firmware test review (Meeting ID: MTG-320441) from today, 09.07.2026 at 15:15 to 09.07.2026 at 16:30.\n\nThis is still a virtual session, and the Zoom details have not changed:\nhttps://cinderpath.zoom.us/j/8412096735\n\nIt should just be you and me from QA/Engineering on this one unless anything else comes up. Please respond on the updated calendar invite when you have a minute.\n\nThanks,\nPedro Carvalho\nEngineering\nCinderPath Robotics",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Pedro Carvalho",
+                    "senderEmail": "pedro.carvalho@cinderpath.com",
+                    "department": "Engineering",
+                    "company": "CinderPath Robotics"
+                },
+                "sentTo": {
+                    "recipientName": "Molly Jenkins",
+                    "recipientEmail": "molly.jenkins@cinderpath.com",
+                    "department": "QA",
+                    "company": "CinderPath Robotics"
+                },
+                "meetingId": "MTG-320441",
+                "meetingTitle": "Firmware test review",
+                "attendees": [
+                    "Pedro Carvalho",
+                    "Molly Jenkins"
+                ],
+                "oldStart": {
+                    "date": "09.07.2026",
+                    "time": "15:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "09.07.2026",
+                    "time": "16:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://cinderpath.zoom.us/j/8412096735",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: management@hollowbrook.com\nFrom: Noura Khalil <noura.khalil@hollowbrook.com>\nSubject: Contract exception review rescheduled for 16 July\n\nHello Management team,\n\nPlease note that the Contract exception review, Ref: cal-d7a109ce, has been moved from 16.07.2026 at 11:00 to 16.07.2026 at 12:30.\n\nWe will still meet in person in Executive Wing, Room 11. Damon, Ari, and Selin are still expected to attend along with me from Legal.\n\nNo action needed from the Management side at this point; I just wanted to make sure the revised time was clearly circulated.\n\nRegards,\nNoura Khalil\nLegal\nHollowBrook",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Noura Khalil",
+                    "senderEmail": "noura.khalil@hollowbrook.com",
+                    "department": "Legal",
+                    "company": "HollowBrook"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@hollowbrook.com",
+                    "department": "Management",
+                    "company": "HollowBrook"
+                },
+                "meetingId": "cal-d7a109ce",
+                "meetingTitle": "Contract exception review",
+                "attendees": [
+                    "Noura Khalil",
+                    "Damon",
+                    "Ari",
+                    "Selin"
+                ],
+                "oldStart": {
+                    "date": "16.07.2026",
+                    "time": "11:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "16.07.2026",
+                    "time": "12:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Executive Wing, Room 11",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Julia Evans <julia.evans@silvershoretech.com>\nFrom: Tenzin Dorji <tenzin.dorji@silvershoretech.com>\nSubject: Escalation review moved to 6 July - new call link\n\nHi Julia,\n\nI need to shift our Escalation review (Meeting ID: MTG-884510). It was originally booked for 04/07/2026 at 08:45, but I’ve rescheduled it to 06/07/2026 at 09:00 instead.\n\nBecause of the move, the meeting link has changed as well. Please use the new Zoom link below for the Support/Engineering review with Omar:\nhttps://silvershoretech.zoom.us/j/8184529031\n\nPlease accept or decline the updated invite when it lands so I know the new slot still works on your side.\n\nBest,\nTenzin Dorji\nSupport\nSilverShore Tech",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Tenzin Dorji",
+                    "senderEmail": "tenzin.dorji@silvershoretech.com",
+                    "department": "Support",
+                    "company": "SilverShore Tech"
+                },
+                "sentTo": {
+                    "recipientName": "Julia Evans",
+                    "recipientEmail": "julia.evans@silvershoretech.com",
+                    "department": "Engineering",
+                    "company": "SilverShore Tech"
+                },
+                "meetingId": "MTG-884510",
+                "meetingTitle": "Escalation review",
+                "attendees": [
+                    "Tenzin Dorji",
+                    "Julia Evans",
+                    "Omar"
+                ],
+                "oldStart": {
+                    "date": "04.07.2026",
+                    "time": "08:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "09:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://silvershoretech.zoom.us/j/8184529031",
+                "linkChanged": true,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: facilities@maplehorizon.com\nFrom: Valentina Rossi <valentina.rossi@maplehorizon.com>\nSubject: Request to reschedule workspace allocation review\n\nHello Facilities team,\n\nI’m writing from Operations to reschedule the Workspace allocation review, Meeting ID: MEET-2026-1320. The original booking was for 06.07.2026 at 14:30 at the Main Office, Facilities Desk Meeting Area, but that time no longer works for us.\n\nCould you let me know which of the following options can be accommodated instead for Noah and me?\n\n- 08.07.2026 at 14:45\n- 09.07.2026 at 15:15\n\nThis is still intended to be in person at the same meeting area. Please reply with whichever slot is available on the Facilities side, and we’ll confirm from there.\n\nMany thanks,\nValentina Rossi\nOperations\nMaple Horizon",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Valentina Rossi",
+                    "senderEmail": "valentina.rossi@maplehorizon.com",
+                    "department": "Operations",
+                    "company": "Maple Horizon"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "facilities@maplehorizon.com",
+                    "department": "Facilities",
+                    "company": "Maple Horizon"
+                },
+                "meetingId": "MEET-2026-1320",
+                "meetingTitle": "Workspace allocation review",
+                "attendees": [
+                    "Valentina Rossi",
+                    "Noah"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "14:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "08.07.2026",
+                        "time": "14:45"
+                    },
+                    {
+                        "date": "09.07.2026",
+                        "time": "15:15"
+                    }
+                ],
+                "isVirtual": false,
+                "physicalLocation": "Main Office, Facilities Desk Meeting Area",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: Lauren Bishop <lauren.bishop@crystalfern.com>\nFrom: Mohamed Said <mohamed.said@crystalfern.com>\nSubject: PO reconciliation review rescheduled to 14 July\n\nHi Lauren,\n\nA scheduling conflict came up on the Accounting side, so I’ve moved the PO reconciliation review (Meeting ID: MTG-603117).\n\nIt was previously set for 12.07.2026 at 15:45. The new time is 14.07.2026 at 15:15, and we’ll keep it in person in South Tower, Room 22. Ilan and Suri are still included, along with you from Procurement.\n\nWhen you get the revised invite, please RSVP there so I can make sure everyone is aligned.\n\nThanks,\nMohamed Said\nAccounting\nCrystalFern",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Mohamed Said",
+                    "senderEmail": "mohamed.said@crystalfern.com",
+                    "department": "Accounting",
+                    "company": "CrystalFern"
+                },
+                "sentTo": {
+                    "recipientName": "Lauren Bishop",
+                    "recipientEmail": "lauren.bishop@crystalfern.com",
+                    "department": "Procurement",
+                    "company": "CrystalFern"
+                },
+                "meetingId": "MTG-603117",
+                "meetingTitle": "PO reconciliation review",
+                "attendees": [
+                    "Mohamed Said",
+                    "Lauren Bishop",
+                    "Ilan",
+                    "Suri"
+                ],
+                "oldStart": {
+                    "date": "12.07.2026",
+                    "time": "15:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "14.07.2026",
+                    "time": "15:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "South Tower, Room 22",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: it@bluecanopyhealth.com\nFrom: ewa.wisniewska@bluecanopyhealth.com\nSubject: Updated time for Portal issue triage\n\nHi IT team,\n\nI need to move the Portal issue triage session that was originally set for 07.07.2026 at 12:00. The new confirmed time is 07.07.2026 at 13:15.\n\nThis is still a Zoom meeting for me, Lena, and Chris, and the link remains the same:\nhttps://bluecanopyhealth.zoom.us/j/8369102457\n\nFor reference, Meeting ID: cal-3a20bc91.\n\nThanks for noting the change on the BlueCanopy Health side.\n\nBest,\nEwa Wisniewska\nClinical Operations\nBlueCanopy Health",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ewa Wisniewska",
+                    "senderEmail": "ewa.wisniewska@bluecanopyhealth.com",
+                    "department": "Clinical Operations",
+                    "company": "BlueCanopy Health"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "it@bluecanopyhealth.com",
+                    "department": "IT",
+                    "company": "BlueCanopy Health"
+                },
+                "meetingId": "cal-3a20bc91",
+                "meetingTitle": "Portal issue triage",
+                "attendees": [
+                    "Ewa Wisniewska",
+                    "Lena",
+                    "Chris"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "12:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "07.07.2026",
+                    "time": "13:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://bluecanopyhealth.zoom.us/j/8369102457",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: brooke.simmons@meadowlink.com\nFrom: haruto.mori@meadowlink.com\nSubject: Re: Agreement redline review\n\nHi Brooke,\n\nCould we reschedule our Agreement redline review that was on the calendar for 11.07.2026 at 10:45? I have a conflict on that slot.\n\nWould either of these work for you instead?\n- 17.07.2026 at 10:30\n- 19.07.2026 at 11:15\n\nIt would still be over Zoom, using the same link below:\nhttps://meadowlink.zoom.us/j/8671209345\n\nRef: MTG-712944.\n\nIf one of those works, please just reply and I’ll lock it in. Since this is between Partnerships and Legal, I wanted to check with you directly before moving anything.\n\nBest regards,\nHaruto Mori\nPartnerships\nMeadowLink",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Haruto Mori",
+                    "senderEmail": "haruto.mori@meadowlink.com",
+                    "department": "Partnerships",
+                    "company": "MeadowLink"
+                },
+                "sentTo": {
+                    "recipientName": "Brooke Simmons",
+                    "recipientEmail": "brooke.simmons@meadowlink.com",
+                    "department": "Legal",
+                    "company": "MeadowLink"
+                },
+                "meetingId": "MTG-712944",
+                "meetingTitle": "Agreement redline review",
+                "attendees": [
+                    "Haruto Mori",
+                    "Brooke Simmons"
+                ],
+                "oldStart": {
+                    "date": "11.07.2026",
+                    "time": "10:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "17.07.2026",
+                        "time": "10:30"
+                    },
+                    {
+                        "date": "19.07.2026",
+                        "time": "11:15"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://meadowlink.zoom.us/j/8671209345",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: hr@verdelane.com\nFrom: laila.hassan@verdelane.com\nSubject: Training schedule update moved to 09:45\n\nHello HR team,\n\nPlease note that the Training schedule update meeting has been moved from 13.07.2026 at 08:30 to 13.07.2026 at 09:45.\n\nWe are keeping it in person at Training Center, Room 1. Finn and Amina are still attending with me.\n\nFor tracking, Meeting ID: MEET-2026-1414.\n\nJust sharing this so the Human Resources team has the correct timing on record. This is for VerdeLane, from the Operations side.\n\nKind regards,\nLaila Hassan\nOperations\nVerdeLane",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Laila Hassan",
+                    "senderEmail": "laila.hassan@verdelane.com",
+                    "department": "Operations",
+                    "company": "VerdeLane"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "hr@verdelane.com",
+                    "department": "Human Resources",
+                    "company": "VerdeLane"
+                },
+                "meetingId": "MEET-2026-1414",
+                "meetingTitle": "Training schedule update",
+                "attendees": [
+                    "Laila Hassan",
+                    "Finn",
+                    "Amina"
+                ],
+                "oldStart": {
+                    "date": "13.07.2026",
+                    "time": "08:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "13.07.2026",
+                    "time": "09:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Training Center, Room 1",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: megan.doyle@ironcedar.com\nFrom: thiago.lima@ironcedar.com\nSubject: Cancellation: Sprint scope adjustment\n\nHi Megan,\n\nI’m cancelling the Sprint scope adjustment meeting that was scheduled for 08.07.2026 at 17:00.\n\nPlease consider the session cancelled for everyone, including Bruno and Kira. No replacement time for now; we’ll regroup once Engineering and Product have aligned on next steps.\n\nFor reference, Meeting ID: MTG-260319.\n\nThe Zoom details that were attached to the booking were:\nhttps://ironcedar.zoom.us/j/8509123467\n\nThanks,\nThiago Lima\nEngineering\nIronCedar",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Thiago Lima",
+                    "senderEmail": "thiago.lima@ironcedar.com",
+                    "department": "Engineering",
+                    "company": "IronCedar"
+                },
+                "sentTo": {
+                    "recipientName": "Megan Doyle",
+                    "recipientEmail": "megan.doyle@ironcedar.com",
+                    "department": "Product",
+                    "company": "IronCedar"
+                },
+                "meetingId": "MTG-260319",
+                "meetingTitle": "Sprint scope adjustment",
+                "attendees": [
+                    "Thiago Lima",
+                    "Megan Doyle",
+                    "Bruno",
+                    "Kira"
+                ],
+                "oldStart": {
+                    "date": "08.07.2026",
+                    "time": "17:00"
+                },
+                "isCancelled": true,
+                "newDateStatus": "none",
+                "newStart": null,
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://ironcedar.zoom.us/j/8509123467",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: management@opalharbor.com\nFrom: nina.markovic@opalharbor.com\nSubject: Service backlog review rescheduled\n\nHello Management team,\n\nA quick update on the Service backlog review: I’ve moved it from 16.07.2026 at 09:15 to 16.07.2026 at 10:45.\n\nThis remains a Zoom call with Elias and me, using the same link:\nhttps://opalharbor.zoom.us/j/8765401239\n\nReference: cal-7ac912ef.\n\nWhen you receive the updated invite, please respond there so Management has the right attendance reflected. This is coming from Customer Experience at OpalHarbor.\n\nBest,\nNina Markovic\nCustomer Experience\nOpalHarbor",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Nina Markovic",
+                    "senderEmail": "nina.markovic@opalharbor.com",
+                    "department": "Customer Experience",
+                    "company": "OpalHarbor"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@opalharbor.com",
+                    "department": "Management",
+                    "company": "OpalHarbor"
+                },
+                "meetingId": "cal-7ac912ef",
+                "meetingTitle": "Service backlog review",
+                "attendees": [
+                    "Nina Markovic",
+                    "Elias"
+                ],
+                "oldStart": {
+                    "date": "16.07.2026",
+                    "time": "09:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "16.07.2026",
+                    "time": "10:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://opalharbor.zoom.us/j/8765401239",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: claire.hudson@rivermint.com\nFrom: youssef.amrani@rivermint.com\nSubject: Rescheduled: Vendor due diligence review\n\nHi Claire,\n\nI need to move our Vendor due diligence review with you, Pia, and the rest of the group from 03.07.2026 at 11:45.\n\nI have rescheduled it to 06.07.2026 at 12:15 instead. We will still meet in person in the Compliance Office, Room 9.\n\nAs this touches both Compliance and Operations, I’ve sent an updated invite across. Please respond on the calendar invite when you have a moment.\n\nFor reference, Meeting ID: MTG-811047.\n\nThanks,\nYoussef Amrani\nCompliance\nRiverMint",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Youssef Amrani",
+                    "senderEmail": "youssef.amrani@rivermint.com",
+                    "department": "Compliance",
+                    "company": "RiverMint"
+                },
+                "sentTo": {
+                    "recipientName": "Claire Hudson",
+                    "recipientEmail": "claire.hudson@rivermint.com",
+                    "department": "Operations",
+                    "company": "RiverMint"
+                },
+                "meetingId": "MTG-811047",
+                "meetingTitle": "Vendor due diligence review",
+                "attendees": [
+                    "Youssef Amrani",
+                    "Claire Hudson",
+                    "Pia"
+                ],
+                "oldStart": {
+                    "date": "03.07.2026",
+                    "time": "11:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "12:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Compliance Office, Room 9",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: legal@pinecrestadvisory.com\nFrom: greta.muller@pinecrestadvisory.com\nSubject: Re: Engagement letter review - new time needed\n\nHello Legal team,\n\nCould we please reschedule the Engagement letter review that was originally booked for 09.07.2026 at 13:30?\n\nAdvisory is still trying to line up Greta Muller, Sam, Lina, and Tobias, so I wanted to send a few options that work on our side:\n- 15.07.2026 at 13:45\n- 16.07.2026 at 14:15\n- 17.07.2026 at 13:30\n\nThis will stay on Zoom, using the same link below:\nhttps://pinecrestadvisory.zoom.us/j/8123456709\n\nPlease reply and let me know which slot the Legal team can support, and I’ll lock it in once I hear back.\n\nRef: MEET-2026-1552\n\nBest,\nGreta Muller\nAdvisory\nPineCrest Advisory",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Greta Muller",
+                    "senderEmail": "greta.muller@pinecrestadvisory.com",
+                    "department": "Advisory",
+                    "company": "PineCrest Advisory"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "legal@pinecrestadvisory.com",
+                    "department": "Legal",
+                    "company": "PineCrest Advisory"
+                },
+                "meetingId": "MEET-2026-1552",
+                "meetingTitle": "Engagement letter review",
+                "attendees": [
+                    "Greta Muller",
+                    "Sam",
+                    "Lina",
+                    "Tobias"
+                ],
+                "oldStart": {
+                    "date": "09.07.2026",
+                    "time": "13:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "15.07.2026",
+                        "time": "13:45"
+                    },
+                    {
+                        "date": "16.07.2026",
+                        "time": "14:15"
+                    },
+                    {
+                        "date": "17.07.2026",
+                        "time": "13:30"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://pinecrestadvisory.zoom.us/j/8123456709",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: ryan.cooper@bluehollow.com\nFrom: sara.jafari@bluehollow.com\nSubject: Webinar planning sync moved to 17:30\n\nHi Ryan,\n\nQuick note from Marketing: I’ve pushed our Webinar planning sync from 06.07.2026 at 16:00 to 06.07.2026 at 17:30.\n\nNo other changes for the Sales side, and we’ll keep it on Zoom here:\nhttps://bluehollow.zoom.us/j/8789012456\n\nMeeting ID: MTG-433870\n\nThanks,\nSara Jafari\nMarketing\nBlueHollow",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Sara Jafari",
+                    "senderEmail": "sara.jafari@bluehollow.com",
+                    "department": "Marketing",
+                    "company": "BlueHollow"
+                },
+                "sentTo": {
+                    "recipientName": "Ryan Cooper",
+                    "recipientEmail": "ryan.cooper@bluehollow.com",
+                    "department": "Sales",
+                    "company": "BlueHollow"
+                },
+                "meetingId": "MTG-433870",
+                "meetingTitle": "Webinar planning sync",
+                "attendees": [
+                    "Sara Jafari",
+                    "Ryan Cooper"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "16:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "17:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://bluehollow.zoom.us/j/8789012456",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: risk@oakriverbank.com\nFrom: tomoko.arai@oakriverbank.com\nSubject: Cash forecast review rescheduled\n\nHello Risk team,\n\nI’m moving the Cash forecast review that was set for 14.07.2026 at 10:00.\n\nThe new time is 14.07.2026 at 11:15. Dina, Kyle, and I will plan to meet in person on the Treasury Floor, Room 5.\n\nPlease accept or decline the updated invite when it comes through so both Treasury and Risk are aligned.\n\nReference: cal-b3419a7e\n\nKind regards,\nTomoko Arai\nTreasury\nOakRiver Bank",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Tomoko Arai",
+                    "senderEmail": "tomoko.arai@oakriverbank.com",
+                    "department": "Treasury",
+                    "company": "OakRiver Bank"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "risk@oakriverbank.com",
+                    "department": "Risk",
+                    "company": "OakRiver Bank"
+                },
+                "meetingId": "cal-b3419a7e",
+                "meetingTitle": "Cash forecast review",
+                "attendees": [
+                    "Tomoko Arai",
+                    "Dina",
+                    "Kyle"
+                ],
+                "oldStart": {
+                    "date": "14.07.2026",
+                    "time": "10:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "14.07.2026",
+                    "time": "11:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Treasury Floor, Room 5",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: hannah.price@seabrightlogix.com\nFrom: bilal.qureshi@seabrightlogix.com\nSubject: Re: System cutover review - can we move it?\n\nHi Hannah,\n\nI need to move the System cutover review we had scheduled for 11.07.2026 at 15:15.\n\nIT has a conflict on that slot, so for you and the Operations side, the two options I can offer are:\n- 18.07.2026 at 15:00\n- 19.07.2026 at 15:30\n\nYuki and Dario should be able to make either one. We’ll keep this as a Zoom meeting:\nhttps://seabrightlogix.zoom.us/j/8356712094\n\nCould you reply with the option that works best for you, and I’ll send the final update once confirmed?\n\nMeeting ID: MTG-295601\n\nBest,\nBilal Qureshi\nIT\nSeaBright Logix",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Bilal Qureshi",
+                    "senderEmail": "bilal.qureshi@seabrightlogix.com",
+                    "department": "IT",
+                    "company": "SeaBright Logix"
+                },
+                "sentTo": {
+                    "recipientName": "Hannah Price",
+                    "recipientEmail": "hannah.price@seabrightlogix.com",
+                    "department": "Operations",
+                    "company": "SeaBright Logix"
+                },
+                "meetingId": "MTG-295601",
+                "meetingTitle": "System cutover review",
+                "attendees": [
+                    "Bilal Qureshi",
+                    "Hannah Price",
+                    "Yuki",
+                    "Dario"
+                ],
+                "oldStart": {
+                    "date": "11.07.2026",
+                    "time": "15:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "18.07.2026",
+                        "time": "15:00"
+                    },
+                    {
+                        "date": "19.07.2026",
+                        "time": "15:30"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://seabrightlogix.zoom.us/j/8356712094",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: hr@sunfieldworks.com\nFrom: katarina.jovic@sunfieldworks.com\nSubject: Rescheduled: Benefits enrollment review (Ref: MEET-2026-1667)\n\nHello Human Resources team,\n\nI need to move the Benefits enrollment review that was originally set for 08.07.2026 at 09:45 with Milo.\n\nIt has been rescheduled to 08.07.2026 at 11:00 instead. This will still be held over Zoom, and the link has changed, so please use the updated one below:\nhttps://sunfieldworks.zoom.us/j/8892301456\n\nPlease accept or decline on the revised calendar invite when you have a moment.\n\nThanks,\nKatarina Jovic\nPeople Operations\nSunfield Works",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Katarina Jovic",
+                    "senderEmail": "katarina.jovic@sunfieldworks.com",
+                    "department": "People Operations",
+                    "company": "Sunfield Works"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "hr@sunfieldworks.com",
+                    "department": "Human Resources",
+                    "company": "Sunfield Works"
+                },
+                "meetingId": "MEET-2026-1667",
+                "meetingTitle": "Benefits enrollment review",
+                "attendees": [
+                    "Katarina Jovic",
+                    "Milo"
+                ],
+                "oldStart": {
+                    "date": "08.07.2026",
+                    "time": "09:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "08.07.2026",
+                    "time": "11:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://sunfieldworks.zoom.us/j/8892301456",
+                "linkChanged": true,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: david.nguyen@lakeshorefoods.com\nFrom: amina.yusuf@lakeshorefoods.com\nSubject: Re: Ingredient supply review moved to 06 July\n\nHi David,\n\nQuick note from Procurement: I’ve moved our Ingredient supply review with you, Marta, and me from 05.07.2026 at 13:15 to 06.07.2026 at 13:30.\n\nWe’ll still meet in person in Operations Annex, Room 10. I know the Operations side has a few schedule shifts this week, so this seemed like the cleanest move.\n\nFor tracking, the reference is MTG-548310.\n\nNo action needed from your side — just wanted to make sure you had the updated time.\n\nBest,\nAmina Yusuf\nProcurement\nLakeShore Foods",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Amina Yusuf",
+                    "senderEmail": "amina.yusuf@lakeshorefoods.com",
+                    "department": "Procurement",
+                    "company": "LakeShore Foods"
+                },
+                "sentTo": {
+                    "recipientName": "David Nguyen",
+                    "recipientEmail": "david.nguyen@lakeshorefoods.com",
+                    "department": "Operations",
+                    "company": "LakeShore Foods"
+                },
+                "meetingId": "MTG-548310",
+                "meetingTitle": "Ingredient supply review",
+                "attendees": [
+                    "Amina Yusuf",
+                    "David Nguyen",
+                    "Marta"
+                ],
+                "oldStart": {
+                    "date": "05.07.2026",
+                    "time": "13:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "13:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Operations Annex, Room 10",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: management@ivyquartz.com\nFrom: renata.silva@ivyquartz.com\nSubject: Portfolio status review rescheduled today - cal-efa32044\n\nHello Management team,\n\nJust flagging a time change for today’s Portfolio status review. The session that was on the calendar for 15.07.2026 at 14:00 has been moved to 15.07.2026 at 15:30.\n\nCole and Aya are still included, and the meeting remains on Zoom using the same link:\nhttps://ivyquartz.zoom.us/j/8456789012\n\nPlease respond on the updated invite so we can keep attendance current for the Program Office side.\n\nReference: cal-efa32044\n\nKind regards,\nRenata Silva\nProgram Office\nIvyQuartz",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Renata Silva",
+                    "senderEmail": "renata.silva@ivyquartz.com",
+                    "department": "Program Office",
+                    "company": "IvyQuartz"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@ivyquartz.com",
+                    "department": "Management",
+                    "company": "IvyQuartz"
+                },
+                "meetingId": "cal-efa32044",
+                "meetingTitle": "Portfolio status review",
+                "attendees": [
+                    "Renata Silva",
+                    "Cole",
+                    "Aya"
+                ],
+                "oldStart": {
+                    "date": "15.07.2026",
+                    "time": "14:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "15.07.2026",
+                    "time": "15:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://ivyquartz.zoom.us/j/8456789012",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: sophia.lane@northbeamenergy.com\nFrom: omar.farouk@northbeamenergy.com\nSubject: Need your pick for Maintenance outage planning (MTG-681024)\n\nHi Sophia,\n\nI need to move the Maintenance outage planning meeting we had down for 07.07.2026 at 08:15. With schedules shifting across Engineering and Project Controls, that original slot won’t work anymore for me, and I want to keep Rami and Jade in the loop as well.\n\nCould you please reply with which of these options works best for you?\n\n- 10.07.2026 at 08:30\n- 11.07.2026 at 09:00\n- 12.07.2026 at 08:45\n\nOnce you confirm, I’ll lock it in for the group. The meeting would still be in person in Engineering Block, Room 4.\n\nFor reference, Meeting ID: MTG-681024.\n\nThanks,\nOmar Farouk\nEngineering\nNorthBeam Energy",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Omar Farouk",
+                    "senderEmail": "omar.farouk@northbeamenergy.com",
+                    "department": "Engineering",
+                    "company": "NorthBeam Energy"
+                },
+                "sentTo": {
+                    "recipientName": "Sophia Lane",
+                    "recipientEmail": "sophia.lane@northbeamenergy.com",
+                    "department": "Project Controls",
+                    "company": "NorthBeam Energy"
+                },
+                "meetingId": "MTG-681024",
+                "meetingTitle": "Maintenance outage planning",
+                "attendees": [
+                    "Omar Farouk",
+                    "Sophia Lane",
+                    "Rami",
+                    "Jade"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "08:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "10.07.2026",
+                        "time": "08:30"
+                    },
+                    {
+                        "date": "11.07.2026",
+                        "time": "09:00"
+                    },
+                    {
+                        "date": "12.07.2026",
+                        "time": "08:45"
+                    }
+                ],
+                "isVirtual": false,
+                "physicalLocation": "Engineering Block, Room 4",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: facilities@clearwaterops.com\nFrom: milica.stojanovic@clearwaterops.com\nSubject: Floor plan review time update - MEET-2026-1733\n\nHello Facilities team,\n\nPlease note a time change for the Floor plan review. The meeting that was scheduled for 12.07.2026 at 11:30 has been moved to 12.07.2026 at 12:45.\n\nThe room remains the same: Operations Hub, Room 3B. This is for Nico and me, so no other setup changes should be needed beyond the revised time.\n\nReference: MEET-2026-1733.\n\nThank you,\nMilica Stojanovic\nOperations\nClearWater Ops",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Milica Stojanovic",
+                    "senderEmail": "milica.stojanovic@clearwaterops.com",
+                    "department": "Operations",
+                    "company": "ClearWater Ops"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "facilities@clearwaterops.com",
+                    "department": "Facilities",
+                    "company": "ClearWater Ops"
+                },
+                "meetingId": "MEET-2026-1733",
+                "meetingTitle": "Floor plan review",
+                "attendees": [
+                    "Milica Stojanovic",
+                    "Nico"
+                ],
+                "oldStart": {
+                    "date": "12.07.2026",
+                    "time": "11:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "12.07.2026",
+                    "time": "12:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Operations Hub, Room 3B",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: luke.parker@wintermap.com\nFrom: hana.kim@wintermap.com\nSubject: Re: Roadmap priority review moved to 14:00 on 10.07.2026\n\nHi Luke,\n\nI need to shift our Roadmap priority review with you and Ari from the original 10.07.2026 slot at 12:45.\n\nI’ve moved it to 14:00 on 10.07.2026 instead. It will stay on Zoom, and the same link applies: https://wintermap.zoom.us/j/8145092367\n\nPlease accept the updated invite when it comes through.\n\nFor reference: Meeting ID MTG-770552.\n\nThanks,\nHana Kim\nProduct, WinterMap\n\ncc: Engineering",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Hana Kim",
+                    "senderEmail": "hana.kim@wintermap.com",
+                    "department": "Product",
+                    "company": "WinterMap"
+                },
+                "sentTo": {
+                    "recipientName": "Luke Parker",
+                    "recipientEmail": "luke.parker@wintermap.com",
+                    "department": "Engineering",
+                    "company": "WinterMap"
+                },
+                "meetingId": "MTG-770552",
+                "meetingTitle": "Roadmap priority review",
+                "attendees": [
+                    "Hana Kim",
+                    "Luke Parker",
+                    "Ari"
+                ],
+                "oldStart": {
+                    "date": "10.07.2026",
+                    "time": "12:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "10.07.2026",
+                    "time": "14:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://wintermap.zoom.us/j/8145092367",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: legal@stonepineventures.com\nFrom: adriana.lopes@stonepineventures.com\nSubject: Investment memo review - request to move\n\nHello Legal team,\n\nI’m writing from Finance at StonePine Ventures about the Investment memo review currently on the calendar for 16.07.2026 at 16:15. I need to move that session and wanted to check which alternative works better on your side before I update everyone.\n\nThe two options I can make work are:\n- 20.07.2026 at 16:00\n- 22.07.2026 at 15:30\n\nThis will remain a Zoom meeting, with the same link for Legal and the rest of the group (Finn, Naomi, and Olek): https://stonepineventures.zoom.us/j/8523401976\n\nPlease reply with your preferred option, or let me know if neither slot works for the Legal team.\n\nRef: cal-441ad2e8\n\nBest,\nAdriana Lopes\nFinance, StonePine Ventures",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Adriana Lopes",
+                    "senderEmail": "adriana.lopes@stonepineventures.com",
+                    "department": "Finance",
+                    "company": "StonePine Ventures"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "legal@stonepineventures.com",
+                    "department": "Legal",
+                    "company": "StonePine Ventures"
+                },
+                "meetingId": "cal-441ad2e8",
+                "meetingTitle": "Investment memo review",
+                "attendees": [
+                    "Adriana Lopes",
+                    "Finn",
+                    "Naomi",
+                    "Olek"
+                ],
+                "oldStart": {
+                    "date": "16.07.2026",
+                    "time": "16:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "20.07.2026",
+                        "time": "16:00"
+                    },
+                    {
+                        "date": "22.07.2026",
+                        "time": "15:30"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://stonepineventures.zoom.us/j/8523401976",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: emma.walsh@orchidstream.com\nFrom: karim.belkacem@orchidstream.com\nSubject: Identity access review rescheduled for today\n\nHi Emma,\n\nQuick update from Security: I need to push our Identity access review from 06.07.2026 at 11:15 to 12:45 the same day.\n\nLet’s still meet in person in Security Office, Meeting Room 2. Since it’s just you and me from IT and Security on this one, I’ve already updated the invite.\n\nPlease respond on the revised calendar invite when you get a moment.\n\nMeeting ID: MTG-905661\n\nRegards,\nKarim Belkacem\nSecurity, OrchidStream",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Karim Belkacem",
+                    "senderEmail": "karim.belkacem@orchidstream.com",
+                    "department": "Security",
+                    "company": "OrchidStream"
+                },
+                "sentTo": {
+                    "recipientName": "Emma Walsh",
+                    "recipientEmail": "emma.walsh@orchidstream.com",
+                    "department": "IT",
+                    "company": "OrchidStream"
+                },
+                "meetingId": "MTG-905661",
+                "meetingTitle": "Identity access review",
+                "attendees": [
+                    "Karim Belkacem",
+                    "Emma Walsh"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "11:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "12:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Security Office, Meeting Room 2",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: management@crestlighthr.com\nFrom: elif.demir@crestlighthr.com\nSubject: Policy rollout update moved to 17:15\n\nHello Management team,\n\nA quick scheduling note from People Operations at CrestLight HR: the Policy rollout update that was set for 09.07.2026 at 15:45 has been moved to 17:15 on 09.07.2026.\n\nTara, Ivo, and I will join on Zoom as planned. The link is unchanged:\nhttps://crestlighthr.zoom.us/j/8667012453\n\nNo action needed from Management on this email; this is just to keep everyone aligned.\n\nReference: MEET-2026-1889\n\nKind regards,\nElif Demir\nPeople Operations, CrestLight HR",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Elif Demir",
+                    "senderEmail": "elif.demir@crestlighthr.com",
+                    "department": "People Operations",
+                    "company": "CrestLight HR"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@crestlighthr.com",
+                    "department": "Management",
+                    "company": "CrestLight HR"
+                },
+                "meetingId": "MEET-2026-1889",
+                "meetingTitle": "Policy rollout update",
+                "attendees": [
+                    "Elif Demir",
+                    "Tara",
+                    "Ivo"
+                ],
+                "oldStart": {
+                    "date": "09.07.2026",
+                    "time": "15:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "09.07.2026",
+                    "time": "17:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://crestlighthr.zoom.us/j/8667012453",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: claire.martin@amberfield.com\nFrom: miguel.santos@amberfield.com\nSubject: Cost center review - can we move it?\n\nHi Claire,\n\nI need to reschedule the Cost center review that was originally booked for 04.07.2026 at 10:30.\n\nFrom the Operations side, the two in-person options I can offer are:\n- 06.07.2026 at 10:45\n- 07.07.2026 at 11:15\n\nIf either works for Finance, we’ll keep the meeting in Main Building, Room 204. Pavel and Nina are still expected to join once we lock the time.\n\nPlease reply with the slot that suits you best, or tell me if neither of those works and I’ll check again.\n\nMeeting ID: MTG-117402\n\nThanks,\nMiguel Santos\nOperations, AmberField",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Miguel Santos",
+                    "senderEmail": "miguel.santos@amberfield.com",
+                    "department": "Operations",
+                    "company": "AmberField"
+                },
+                "sentTo": {
+                    "recipientName": "Claire Martin",
+                    "recipientEmail": "claire.martin@amberfield.com",
+                    "department": "Finance",
+                    "company": "AmberField"
+                },
+                "meetingId": "MTG-117402",
+                "meetingTitle": "Cost center review",
+                "attendees": [
+                    "Miguel Santos",
+                    "Claire Martin",
+                    "Pavel",
+                    "Nina"
+                ],
+                "oldStart": {
+                    "date": "04.07.2026",
+                    "time": "10:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "06.07.2026",
+                        "time": "10:45"
+                    },
+                    {
+                        "date": "07.07.2026",
+                        "time": "11:15"
+                    }
+                ],
+                "isVirtual": false,
+                "physicalLocation": "Main Building, Room 204",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: marketing@glowridge.com\nFrom: rika.matsumoto@glowridge.com\nSubject: Re: Creative asset review moved to 12:15 today\n\nHi Marketing team,\n\nI need to shift the Creative asset review that was scheduled for 14.07.2026 at 11:00.\n\nIt has been moved to 14.07.2026 at 12:15 instead. This will still be a Zoom meeting, and the link is the same as before: https://glowridge.zoom.us/j/8045123796\n\nElena and I will use the new time, and I’ve updated the invite accordingly. Please respond on the revised calendar invite when you have a moment.\n\nRef: cal-f0a51d62\n\nThanks,\nRika Matsumoto\nDesign, GlowRidge",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Rika Matsumoto",
+                    "senderEmail": "rika.matsumoto@glowridge.com",
+                    "department": "Design",
+                    "company": "GlowRidge"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "marketing@glowridge.com",
+                    "department": "Marketing",
+                    "company": "GlowRidge"
+                },
+                "meetingId": "cal-f0a51d62",
+                "meetingTitle": "Creative asset review",
+                "attendees": [
+                    "Rika Matsumoto",
+                    "Elena"
+                ],
+                "oldStart": {
+                    "date": "14.07.2026",
+                    "time": "11:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "14.07.2026",
+                    "time": "12:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://glowridge.zoom.us/j/8045123796",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: laura.king@brooklinenexus.com\nFrom: ziad.rahman@brooklinenexus.com\nSubject: ERP rollout check-in rescheduled\n\nHi Laura,\n\nQuick note from Business Systems: I’ve moved our ERP rollout check-in with you and Hugo from 07.07.2026 at 14:45 to 07.07.2026 at 16:15.\n\nPlease note that this is still on Zoom, but the meeting link has changed, so use the new one below rather than the earlier invite:\nhttps://brooklinenexus.zoom.us/j/8823419056\n\nNo action needed on your side — just wanted to make sure Finance has the updated time and the correct link.\n\nMeeting ID: MTG-556901\n\nBest,\nZiad Rahman\nBusiness Systems\nBrookline Nexus",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ziad Rahman",
+                    "senderEmail": "ziad.rahman@brooklinenexus.com",
+                    "department": "Business Systems",
+                    "company": "Brookline Nexus"
+                },
+                "sentTo": {
+                    "recipientName": "Laura King",
+                    "recipientEmail": "laura.king@brooklinenexus.com",
+                    "department": "Finance",
+                    "company": "Brookline Nexus"
+                },
+                "meetingId": "MTG-556901",
+                "meetingTitle": "ERP rollout check-in",
+                "attendees": [
+                    "Ziad Rahman",
+                    "Laura King",
+                    "Hugo"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "14:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "07.07.2026",
+                    "time": "16:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://brooklinenexus.zoom.us/j/8823419056",
+                "linkChanged": true,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Priya Nair <priya.nair@lumenpathsystems.com>\nFrom: Sven Larsen <sven.larsen@lumenpathsystems.com>\nSubject: Re: Access control update – rescheduling options\n\nHi Priya,\n\nI need to move our Access control update session that was scheduled for 06.07.2026 at 09:00. This is the one with you, me, Jonas and Amira.\n\nCould you please let me know by reply whether either of these works for the Security side?\n- 08.07.2026 at 09:30\n- 09.07.2026 at 10:00\n\nWe can keep the same Zoom details once we lock it in:\nhttps://lumenpathsystems.zoom.us/j/8451102936\n\nFor reference: Meeting ID MTG-773018.\n\nThanks,\nSven Larsen\nIT\nLumenPath Systems",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Sven Larsen",
+                    "senderEmail": "sven.larsen@lumenpathsystems.com",
+                    "department": "IT",
+                    "company": "LumenPath Systems"
+                },
+                "sentTo": {
+                    "recipientName": "Priya Nair",
+                    "recipientEmail": "priya.nair@lumenpathsystems.com",
+                    "department": "Security",
+                    "company": "LumenPath Systems"
+                },
+                "meetingId": "MTG-773018",
+                "meetingTitle": "Access control update",
+                "attendees": [
+                    "Sven Larsen",
+                    "Priya Nair",
+                    "Jonas",
+                    "Amira"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "09:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "08.07.2026",
+                        "time": "09:30"
+                    },
+                    {
+                        "date": "09.07.2026",
+                        "time": "10:00"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://lumenpathsystems.zoom.us/j/8451102936",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: peopleops@marblecirrus.com\nFrom: Nadia El-Sayed <nadia.el-sayed@marblecirrus.com>\nSubject: Team offsite planning moved to 14.07 at 16:30\n\nHello People Operations team,\n\nA quick note from Marketing: the Team offsite planning meeting originally set for 14.07.2026 at 15:15 has been moved later the same day to 16:30.\n\nThis will still be a Zoom session for Clara, Ben and me. The link remains the same:\nhttps://zoom.us/j/8712345678\n\nPlease use the updated invite for your records. If needed, the reference is MEET-2026-1189.\n\nI’ve already sent the revised calendar hold, so please RSVP there rather than replying here.\n\nBest,\nNadia El-Sayed\nMarketing\nMarbleCirrus Media",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Nadia El-Sayed",
+                    "senderEmail": "nadia.el-sayed@marblecirrus.com",
+                    "department": "Marketing",
+                    "company": "MarbleCirrus Media"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "peopleops@marblecirrus.com",
+                    "department": "People Operations",
+                    "company": "MarbleCirrus Media"
+                },
+                "meetingId": "MEET-2026-1189",
+                "meetingTitle": "Team offsite planning",
+                "attendees": [
+                    "Nadia El-Sayed",
+                    "Clara",
+                    "Ben"
+                ],
+                "oldStart": {
+                    "date": "14.07.2026",
+                    "time": "15:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "14.07.2026",
+                    "time": "16:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://zoom.us/j/8712345678",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: Michael Reed <michael.reed@oakmeridian.com>\nFrom: Ji-eun Park <ji-eun.park@oakmeridian.com>\nSubject: Rescheduled: Quarterly spend review\n\nHi Michael,\n\nJust confirming that our Quarterly spend review has been moved from 04.07.2026 at 13:00 to 07.07.2026 at 13:45.\n\nWe will still meet in person. I have the Aspen Room booked in Main Tower, 8th Floor. Since this is for Finance and the Executive Office, I wanted to send a clean note so the time change is easy to track.\n\nReference: MTG-620441.\n\nNo action needed from your side; I’ll see you there.\n\nRegards,\nJi-eun Park\nFinance\nOak Meridian Group",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ji-eun Park",
+                    "senderEmail": "ji-eun.park@oakmeridian.com",
+                    "department": "Finance",
+                    "company": "Oak Meridian Group"
+                },
+                "sentTo": {
+                    "recipientName": "Michael Reed",
+                    "recipientEmail": "michael.reed@oakmeridian.com",
+                    "department": "Executive Office",
+                    "company": "Oak Meridian Group"
+                },
+                "meetingId": "MTG-620441",
+                "meetingTitle": "Quarterly spend review",
+                "attendees": [
+                    "Ji-eun Park",
+                    "Michael Reed"
+                ],
+                "oldStart": {
+                    "date": "04.07.2026",
+                    "time": "13:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "07.07.2026",
+                    "time": "13:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Main Tower, 8th Floor, Aspen Room",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: management@auroragrid.com\nFrom: Thabo Dlamini <thabo.dlamini@auroragrid.com>\nSubject: Site readiness briefing – request to reschedule\n\nHello Management team,\n\nI’m writing from Field Operations to move the Site readiness briefing that was booked for 10.07.2026 at 08:45 in Operations Center, Room 12.\n\nBecause a few field dependencies shifted, the original slot is no longer workable for Ethan, Lebo, Rina and me. Could you please reply with the option that suits Management best from the below?\n\n- 16.07.2026 at 09:00\n- 19.07.2026 at 08:30\n- 22.07.2026 at 09:15\n\nThe meeting will remain in person in Operations Center, Room 12 unless you’d prefer otherwise, but for now I’m only trying to settle the date and time.\n\nFor tracking, the reference is cal-c903ad11.\n\nThanks in advance,\nThabo Dlamini\nField Operations\nAuroraGrid Power",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Thabo Dlamini",
+                    "senderEmail": "thabo.dlamini@auroragrid.com",
+                    "department": "Field Operations",
+                    "company": "AuroraGrid Power"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@auroragrid.com",
+                    "department": "Management",
+                    "company": "AuroraGrid Power"
+                },
+                "meetingId": "cal-c903ad11",
+                "meetingTitle": "Site readiness briefing",
+                "attendees": [
+                    "Thabo Dlamini",
+                    "Ethan",
+                    "Lebo",
+                    "Rina"
+                ],
+                "oldStart": {
+                    "date": "10.07.2026",
+                    "time": "08:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "16.07.2026",
+                        "time": "09:00"
+                    },
+                    {
+                        "date": "19.07.2026",
+                        "time": "08:30"
+                    },
+                    {
+                        "date": "22.07.2026",
+                        "time": "09:15"
+                    }
+                ],
+                "isVirtual": false,
+                "physicalLocation": "Operations Center, Room 12",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: Omar Haddad <omar.haddad@verdepulse.co>\nFrom: Camila Rojas <camila.rojas@verdepulse.co>\nSubject: Client renewal prep rescheduled to 20 July\n\nHi Omar,\n\nOur Client renewal prep meeting has been moved from 12.07.2026 at 10:45 to 20.07.2026 at 11:00.\n\nThis is still a Zoom call for you, me and Tessa as we line things up across Customer Success and Sales. Same link below:\nhttps://verdepulse.zoom.us/j/8021945671\n\nRef: MTG-118560.\n\nWhen you have a moment, please respond on the updated calendar invite.\n\nThanks,\nCamila Rojas\nCustomer Success\nVerdePulse",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Camila Rojas",
+                    "senderEmail": "camila.rojas@verdepulse.co",
+                    "department": "Customer Success",
+                    "company": "VerdePulse"
+                },
+                "sentTo": {
+                    "recipientName": "Omar Haddad",
+                    "recipientEmail": "omar.haddad@verdepulse.co",
+                    "department": "Sales",
+                    "company": "VerdePulse"
+                },
+                "meetingId": "MTG-118560",
+                "meetingTitle": "Client renewal prep",
+                "attendees": [
+                    "Camila Rojas",
+                    "Omar Haddad",
+                    "Tessa"
+                ],
+                "oldStart": {
+                    "date": "12.07.2026",
+                    "time": "10:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "20.07.2026",
+                    "time": "11:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://verdepulse.zoom.us/j/8021945671",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: it@stonebrookanalytics.com\nFrom: yuki.sato@stonebrookanalytics.com\nSubject: Updated time for Dashboard migration review (Ref: MEET-2026-2051)\n\nHi IT team,\n\nJust a note from Analytics that the Dashboard migration review with Felix has been moved on 05.07.2026. It was originally scheduled for 15:00, but the new confirmed start time is 16:15 the same day.\n\nThis is still a Zoom meeting, and the link has changed, so please use the updated one below:\nhttps://zoom.us/j/9456781234\n\nNo action needed on your side; I just wanted to make sure the IT team had the correct details for the StoneBrook Analytics meeting record.\n\nBest,\nYuki Sato\nAnalytics\nStoneBrook Analytics",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Yuki Sato",
+                    "senderEmail": "yuki.sato@stonebrookanalytics.com",
+                    "department": "Analytics",
+                    "company": "StoneBrook Analytics"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "it@stonebrookanalytics.com",
+                    "department": "IT",
+                    "company": "StoneBrook Analytics"
+                },
+                "meetingId": "MEET-2026-2051",
+                "meetingTitle": "Dashboard migration review",
+                "attendees": [
+                    "Yuki Sato",
+                    "Felix"
+                ],
+                "oldStart": {
+                    "date": "05.07.2026",
+                    "time": "15:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "05.07.2026",
+                    "time": "16:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://zoom.us/j/9456781234",
+                "linkChanged": true,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: emily.carter@silverpinebio.com\nFrom: rohan.mehta@silverpinebio.com\nSubject: Re: Trial documentation review rescheduled - MTG-309774\n\nHi Emily,\n\nQuick update on the Trial documentation review. The Research side needed to shift the timing a bit, so the meeting that was on 11.07.2026 at 13:15 has now been moved to 14:45 that same afternoon.\n\nWe’ll still meet in person in Lab Building 2, Conference Room B. Nina and Arjun are still included with us.\n\nSince Regulatory is involved, could you please respond on the updated calendar invite when you get a moment so I know the revised slot still works from your end?\n\nMeeting ID: MTG-309774\n\nThanks,\nRohan Mehta\nResearch\nSilverPine Bio",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Rohan Mehta",
+                    "senderEmail": "rohan.mehta@silverpinebio.com",
+                    "department": "Research",
+                    "company": "SilverPine Bio"
+                },
+                "sentTo": {
+                    "recipientName": "Emily Carter",
+                    "recipientEmail": "emily.carter@silverpinebio.com",
+                    "department": "Regulatory",
+                    "company": "SilverPine Bio"
+                },
+                "meetingId": "MTG-309774",
+                "meetingTitle": "Trial documentation review",
+                "attendees": [
+                    "Rohan Mehta",
+                    "Emily Carter",
+                    "Nina",
+                    "Arjun"
+                ],
+                "oldStart": {
+                    "date": "11.07.2026",
+                    "time": "13:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "11.07.2026",
+                    "time": "14:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Lab Building 2, Conference Room B",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: procurement@glacierroute.com\nFrom: fatima.zahra@glacierroute.com\nSubject: Carrier contract discussion - new time options (cal-48de2f91)\n\nHello Procurement team,\n\nI need to move our Carrier contract discussion that had been set for 03.07.2026 at 10:30. Nothing is finalized yet, but from the Logistics side I can offer these two replacement options for the same discussion with Liam and Yara:\n\n- 07.07.2026 at 11:00\n- 08.07.2026 at 10:45\n\nIf either of those works for Procurement, please reply and let me know which one you prefer, and I’ll lock it in.\n\nOnce confirmed, we’ll keep it on Zoom here:\nhttps://glacierroute.zoom.us/j/8734412095\n\nReference: cal-48de2f91\n\nKind regards,\nFatima Zahra\nLogistics\nGlacierRoute Logistics",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Fatima Zahra",
+                    "senderEmail": "fatima.zahra@glacierroute.com",
+                    "department": "Logistics",
+                    "company": "GlacierRoute Logistics"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "procurement@glacierroute.com",
+                    "department": "Procurement",
+                    "company": "GlacierRoute Logistics"
+                },
+                "meetingId": "cal-48de2f91",
+                "meetingTitle": "Carrier contract discussion",
+                "attendees": [
+                    "Fatima Zahra",
+                    "Liam",
+                    "Yara"
+                ],
+                "oldStart": {
+                    "date": "03.07.2026",
+                    "time": "10:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "07.07.2026",
+                        "time": "11:00"
+                    },
+                    {
+                        "date": "08.07.2026",
+                        "time": "10:45"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://glacierroute.zoom.us/j/8734412095",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: jacob.miller@suncrestretail.com\nFrom: anya.volkov@suncrestretail.com\nSubject: Re: Seasonal assortment review moved to 13:30 - MTG-664280\n\nHi Jacob,\n\nI’ve rescheduled our Seasonal assortment review for later that day. The original time was 16.07.2026 at 12:00, and the new confirmed slot is 16.07.2026 at 13:30.\n\nStill planning to do this over Zoom, same link below:\nhttps://zoom.us/j/8219056734\n\nAs this touches both Merchandising and Planning, please accept or decline the updated invite when it comes through.\n\nMeeting ID: MTG-664280\n\nThanks,\nAnya Volkov\nMerchandising\nSuncrest Retail",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Anya Volkov",
+                    "senderEmail": "anya.volkov@suncrestretail.com",
+                    "department": "Merchandising",
+                    "company": "Suncrest Retail"
+                },
+                "sentTo": {
+                    "recipientName": "Jacob Miller",
+                    "recipientEmail": "jacob.miller@suncrestretail.com",
+                    "department": "Planning",
+                    "company": "Suncrest Retail"
+                },
+                "meetingId": "MTG-664280",
+                "meetingTitle": "Seasonal assortment review",
+                "attendees": [
+                    "Anya Volkov",
+                    "Jacob Miller"
+                ],
+                "oldStart": {
+                    "date": "16.07.2026",
+                    "time": "12:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "16.07.2026",
+                    "time": "13:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://zoom.us/j/8219056734",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: legal@clearbaysecurity.com\nFrom: diego.alvarez@clearbaysecurity.com\nSubject: Policy exception review rescheduled to 07.07 - MEET-2026-3330\n\nHello Legal team,\n\nFrom Compliance, I’m sending over an updated time for the Policy exception review with Maya and Tom. It had been booked for 06.07.2026 at 17:00, but we’ve now moved it to 07.07.2026 at 10:15.\n\nThe meeting remains in person at North Wing, Room 5A.\n\nFor tracking, the reference is MEET-2026-3330. No response is needed from Legal; this is just to keep everyone aligned on the revised schedule for ClearBay Security.\n\nRegards,\nDiego Alvarez\nCompliance\nClearBay Security",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Diego Alvarez",
+                    "senderEmail": "diego.alvarez@clearbaysecurity.com",
+                    "department": "Compliance",
+                    "company": "ClearBay Security"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "legal@clearbaysecurity.com",
+                    "department": "Legal",
+                    "company": "ClearBay Security"
+                },
+                "meetingId": "MEET-2026-3330",
+                "meetingTitle": "Policy exception review",
+                "attendees": [
+                    "Diego Alvarez",
+                    "Maya",
+                    "Tom"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "17:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "07.07.2026",
+                    "time": "10:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "North Wing, Room 5A",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Ethan Walker <ethan.walker@pixelcrafthouse.com>\nFrom: Leila Rahimi <leila.rahimi@pixelcrafthouse.com>\nSubject: Rescheduling prototype feedback session (Ref: MTG-841992)\n\nHi Ethan,\n\nI need to move our Prototype feedback session that was scheduled for 15.07.2026 at 14:00. I’m trying to find a new slot that works for Engineering as well as for Sofia and Kenji.\n\nCould you please reply and let me know which of these works best for you?\n- 18.07.2026 at 14:15\n- 19.07.2026 at 13:45\n- 20.07.2026 at 15:00\n- 21.07.2026 at 14:30\n\nWe’ll keep it on Zoom, and the link remains the same:\nhttps://pixelcrafthouse.zoom.us/j/8965401123\n\nOnce I hear back, I’ll lock the time for the group. Thanks for coordinating from the Engineering side.\n\nBest,\nLeila Rahimi\nDesign\nPixelCraft House",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Leila Rahimi",
+                    "senderEmail": "leila.rahimi@pixelcrafthouse.com",
+                    "department": "Design",
+                    "company": "PixelCraft House"
+                },
+                "sentTo": {
+                    "recipientName": "Ethan Walker",
+                    "recipientEmail": "ethan.walker@pixelcrafthouse.com",
+                    "department": "Engineering",
+                    "company": "PixelCraft House"
+                },
+                "meetingId": "MTG-841992",
+                "meetingTitle": "Prototype feedback session",
+                "attendees": [
+                    "Leila Rahimi",
+                    "Ethan Walker",
+                    "Sofia",
+                    "Kenji"
+                ],
+                "oldStart": {
+                    "date": "15.07.2026",
+                    "time": "14:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "18.07.2026",
+                        "time": "14:15"
+                    },
+                    {
+                        "date": "19.07.2026",
+                        "time": "13:45"
+                    },
+                    {
+                        "date": "20.07.2026",
+                        "time": "15:00"
+                    },
+                    {
+                        "date": "21.07.2026",
+                        "time": "14:30"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://pixelcrafthouse.zoom.us/j/8965401123",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: management@harborlynx.com\nFrom: Mpho Nkosi <mpho.nkosi@harborlynx.com>\nSubject: Updated time for Headcount planning update - cal-11a7e4d9\n\nHello Management team,\n\nPlease note that the Headcount planning update with Iris has been moved from 13.07.2026 at 09:45 to 13.07.2026 at 11:00.\n\nThis remains a Zoom meeting for the Management side and People Operations. The link is unchanged:\nhttps://harborlynx.zoom.us/j/8102234591\n\nPlease respond on the updated calendar invite when convenient.\n\nKind regards,\nMpho Nkosi\nPeople Operations\nHarborLynx",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Mpho Nkosi",
+                    "senderEmail": "mpho.nkosi@harborlynx.com",
+                    "department": "People Operations",
+                    "company": "HarborLynx"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@harborlynx.com",
+                    "department": "Management",
+                    "company": "HarborLynx"
+                },
+                "meetingId": "cal-11a7e4d9",
+                "meetingTitle": "Headcount planning update",
+                "attendees": [
+                    "Mpho Nkosi",
+                    "Iris"
+                ],
+                "oldStart": {
+                    "date": "13.07.2026",
+                    "time": "09:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "13.07.2026",
+                    "time": "11:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://harborlynx.zoom.us/j/8102234591",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: Patrick O'Neill <patrick.o'neill@evergrovefoods.com>\nFrom: Luciana Ferreira <luciana.ferreira@evergrovefoods.com>\nSubject: Supplier audit debrief moved to 10:00 - MTG-551887\n\nHi Patrick,\n\nA quick note that our Supplier audit debrief has been pushed back from 07.07.2026 at 08:30 to 07.07.2026 at 10:00.\n\nWe’ll still meet in person in Plant 1, Meeting Room Delta. Ana is still included, and this timing should give Production a little more breathing room after the morning line checks. From the Quality Assurance side, nothing else has changed.\n\nNo action needed from you; I just wanted to make sure the updated time was clear.\n\nBest regards,\nLuciana Ferreira\nQuality Assurance\nEverGrove Foods",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Luciana Ferreira",
+                    "senderEmail": "luciana.ferreira@evergrovefoods.com",
+                    "department": "Quality Assurance",
+                    "company": "EverGrove Foods"
+                },
+                "sentTo": {
+                    "recipientName": "Patrick O'Neill",
+                    "recipientEmail": "patrick.o'neill@evergrovefoods.com",
+                    "department": "Production",
+                    "company": "EverGrove Foods"
+                },
+                "meetingId": "MTG-551887",
+                "meetingTitle": "Supplier audit debrief",
+                "attendees": [
+                    "Luciana Ferreira",
+                    "Patrick O'Neill",
+                    "Ana"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "08:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "07.07.2026",
+                    "time": "10:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Plant 1, Meeting Room Delta",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: salesops@novafieldsolutions.com\nFrom: Tariq Mahmood <tariq.mahmood@novafieldsolutions.com>\nSubject: Updated invite: Pipeline review at 17:15 today (MEET-2026-4177)\n\nHello Sales Operations team,\n\nPlease update the Pipeline review for today. The meeting was previously set for 10.07.2026 at 16:15 and is now confirmed for 10.07.2026 at 17:15.\n\nImportant note: the Zoom link has changed, so please use the new one below for Business Development and the rest of the group, including Hana, Victor, and Mila:\nhttps://novafieldsolutions.zoom.us/j/8642390154\n\nIf you could respond through the revised calendar invite, that would be appreciated.\n\nThank you,\nTariq Mahmood\nBusiness Development\nNovaField Solutions",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Tariq Mahmood",
+                    "senderEmail": "tariq.mahmood@novafieldsolutions.com",
+                    "department": "Business Development",
+                    "company": "NovaField Solutions"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "salesops@novafieldsolutions.com",
+                    "department": "Sales Operations",
+                    "company": "NovaField Solutions"
+                },
+                "meetingId": "MEET-2026-4177",
+                "meetingTitle": "Pipeline review",
+                "attendees": [
+                    "Tariq Mahmood",
+                    "Hana",
+                    "Victor",
+                    "Mila"
+                ],
+                "oldStart": {
+                    "date": "10.07.2026",
+                    "time": "16:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "10.07.2026",
+                    "time": "17:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://novafieldsolutions.zoom.us/j/8642390154",
+                "linkChanged": true,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: Samuel Lee <samuel.lee@wildpinesoftware.com>\nFrom: Ines Duarte <ines.duarte@wildpinesoftware.com>\nSubject: Re: Release readiness check reschedule options (MTG-730015)\n\nHi Samuel,\n\nI need to move our Release readiness check that was on the calendar for 04.07.2026 at 11:15.\n\nCan you reply with which of these would work best from the Product side?\n- 06.07.2026 at 11:30\n- 08.07.2026 at 10:45\n- 12.07.2026 at 11:15\n\nI’m keeping this as a Zoom call for now, same link below:\nhttps://wildpinesoftware.zoom.us/j/8321189076\n\nOnce you confirm, I’ll send the final time across. This is just between us from Engineering and Product, so hopefully we can lock it quickly.\n\nThanks,\nInes Duarte\nEngineering\nWildPine Software",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ines Duarte",
+                    "senderEmail": "ines.duarte@wildpinesoftware.com",
+                    "department": "Engineering",
+                    "company": "WildPine Software"
+                },
+                "sentTo": {
+                    "recipientName": "Samuel Lee",
+                    "recipientEmail": "samuel.lee@wildpinesoftware.com",
+                    "department": "Product",
+                    "company": "WildPine Software"
+                },
+                "meetingId": "MTG-730015",
+                "meetingTitle": "Release readiness check",
+                "attendees": [
+                    "Ines Duarte",
+                    "Samuel Lee"
+                ],
+                "oldStart": {
+                    "date": "04.07.2026",
+                    "time": "11:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "06.07.2026",
+                        "time": "11:30"
+                    },
+                    {
+                        "date": "08.07.2026",
+                        "time": "10:45"
+                    },
+                    {
+                        "date": "12.07.2026",
+                        "time": "11:15"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://wildpinesoftware.zoom.us/j/8321189076",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: compliance@cobaltshore.com\nFrom: ahmed.benali@cobaltshore.com\nSubject: Rescheduled: Control review follow-up\n\nHi Compliance team,\n\nI need to move the Control review follow-up that was originally booked for 11.07.2026 at 12:30.\n\nIt has now been rescheduled to 22.07.2026 at 13:00. We will keep it in person in Tower 2, Room 19. Grace and Jon are still expected to join with me from Risk, unless anything changes on their side.\n\nFor reference, Meeting ID: cal-a4b92310.\n\nPlease RSVP on the updated calendar invite when you have a moment so the Compliance side is fully aligned.\n\nBest regards,\nAhmed Benali\nRisk\nCobaltShore Capital",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ahmed Benali",
+                    "senderEmail": "ahmed.benali@cobaltshore.com",
+                    "department": "Risk",
+                    "company": "CobaltShore Capital"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "compliance@cobaltshore.com",
+                    "department": "Compliance",
+                    "company": "CobaltShore Capital"
+                },
+                "meetingId": "cal-a4b92310",
+                "meetingTitle": "Control review follow-up",
+                "attendees": [
+                    "Ahmed Benali",
+                    "Grace",
+                    "Jon"
+                ],
+                "oldStart": {
+                    "date": "11.07.2026",
+                    "time": "12:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "22.07.2026",
+                    "time": "13:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Tower 2, Room 19",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: henry.collins@mistvalecreative.com\nFrom: sakura.ito@mistvalecreative.com\nSubject: Re: Campaign kickoff revision moved to 16:45\n\nHi Henry,\n\nQuick note from Creative: I’ve pushed our Campaign kickoff revision later today. It was set for 08.07.2026 at 15:30, and the new time is 08.07.2026 at 16:45.\n\nWe’ll keep the same Zoom link for the call with you, Pablo, and Nora:\nhttps://mistvalecreative.zoom.us/j/8870012456\n\nNo action needed from Accounts beyond just joining at the updated time.\n\nRef: MTG-401226.\n\nThanks,\nSakura Ito\nCreative\nMistVale Creative",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Sakura Ito",
+                    "senderEmail": "sakura.ito@mistvalecreative.com",
+                    "department": "Creative",
+                    "company": "MistVale Creative"
+                },
+                "sentTo": {
+                    "recipientName": "Henry Collins",
+                    "recipientEmail": "henry.collins@mistvalecreative.com",
+                    "department": "Accounts",
+                    "company": "MistVale Creative"
+                },
+                "meetingId": "MTG-401226",
+                "meetingTitle": "Campaign kickoff revision",
+                "attendees": [
+                    "Sakura Ito",
+                    "Henry Collins",
+                    "Pablo",
+                    "Nora"
+                ],
+                "oldStart": {
+                    "date": "08.07.2026",
+                    "time": "15:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "08.07.2026",
+                    "time": "16:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://mistvalecreative.zoom.us/j/8870012456",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: operations@ironmaplogistics.com\nFrom: lina.haddad@ironmaplogistics.com\nSubject: Route exception review - request to move meeting\n\nHello Operations team,\n\nI need to reschedule the Route exception review that was on the calendar for 14.07.2026 at 10:15.\n\nI do not have a final replacement time yet, but these two options would work from the Fleet side:\n- 15.07.2026 at 10:45\n- 17.07.2026 at 09:30\n\nIf we keep it in person, the location would remain Dispatch Center, Bay 4 Office. At the moment it would just be me and Marco attending.\n\nPlease reply and let me know which of those slots works better for Operations so I can lock it in.\n\nMeeting ID: MEET-2026-5220.\n\nRegards,\nLina Haddad\nFleet\nIronMap Logistics",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Lina Haddad",
+                    "senderEmail": "lina.haddad@ironmaplogistics.com",
+                    "department": "Fleet",
+                    "company": "IronMap Logistics"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "operations@ironmaplogistics.com",
+                    "department": "Operations",
+                    "company": "IronMap Logistics"
+                },
+                "meetingId": "MEET-2026-5220",
+                "meetingTitle": "Route exception review",
+                "attendees": [
+                    "Lina Haddad",
+                    "Marco"
+                ],
+                "oldStart": {
+                    "date": "14.07.2026",
+                    "time": "10:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "15.07.2026",
+                        "time": "10:45"
+                    },
+                    {
+                        "date": "17.07.2026",
+                        "time": "09:30"
+                    }
+                ],
+                "isVirtual": false,
+                "physicalLocation": "Dispatch Center, Bay 4 Office",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: rachel.adams@skylattice.com\nFrom: mateusz.kowalski@skylattice.com\nSubject: Updated invite: Cloud cost review\n\nHi Rachel,\n\nA scheduling conflict came up on the Platform Engineering side, so I’ve moved the Cloud cost review. It was previously set for 05.07.2026 at 09:30, and the new time is 06.07.2026 at 09:45.\n\nThis is still a Zoom meeting with you, me, and Ivy. The link has not changed:\nhttps://skylattice.zoom.us/j/8015672345\n\nFor tracking, Meeting ID: MTG-275441.\n\nPlease accept or decline the updated invite when you can so Infrastructure has the revised time reflected correctly.\n\nBest,\nMateusz Kowalski\nPlatform Engineering\nSkyLattice",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Mateusz Kowalski",
+                    "senderEmail": "mateusz.kowalski@skylattice.com",
+                    "department": "Platform Engineering",
+                    "company": "SkyLattice"
+                },
+                "sentTo": {
+                    "recipientName": "Rachel Adams",
+                    "recipientEmail": "rachel.adams@skylattice.com",
+                    "department": "Infrastructure",
+                    "company": "SkyLattice"
+                },
+                "meetingId": "MTG-275441",
+                "meetingTitle": "Cloud cost review",
+                "attendees": [
+                    "Mateusz Kowalski",
+                    "Rachel Adams",
+                    "Ivy"
+                ],
+                "oldStart": {
+                    "date": "05.07.2026",
+                    "time": "09:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "09:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://skylattice.zoom.us/j/8015672345",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: finance@crestpointlegal.com\nFrom: noemi.silva@crestpointlegal.com\nSubject: Matter budgeting review rescheduled for today\n\nHi Finance team,\n\nJust letting you know the Matter budgeting review has been moved slightly later today. The original time was 12.07.2026 at 11:00, and the revised start is 12.07.2026 at 12:15.\n\nWe will still meet in person at West Office, Room 301. Derek, Alma, and Rui should all still be on for it from my side in Legal Operations.\n\nFor reference, Meeting ID: cal-90ce1f24.\n\nNo need to reply; I just wanted to make sure Finance had the updated slot.\n\nKind regards,\nNoemi Silva\nLegal Operations\nCrestPoint Legal",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Noemi Silva",
+                    "senderEmail": "noemi.silva@crestpointlegal.com",
+                    "department": "Legal Operations",
+                    "company": "CrestPoint Legal"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "finance@crestpointlegal.com",
+                    "department": "Finance",
+                    "company": "CrestPoint Legal"
+                },
+                "meetingId": "cal-90ce1f24",
+                "meetingTitle": "Matter budgeting review",
+                "attendees": [
+                    "Noemi Silva",
+                    "Derek",
+                    "Alma",
+                    "Rui"
+                ],
+                "oldStart": {
+                    "date": "12.07.2026",
+                    "time": "11:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "12.07.2026",
+                    "time": "12:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "West Office, Room 301",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Isabella Moore <isabella.moore@moonrivermobility.com>\nFrom: Kenji Watanabe <kenji.watanabe@moonrivermobility.com>\nSubject: Re: Partner rollout sync moved to 15:15 on 06.07.2026\n\nHi Isabella,\n\nI need to move our Partner rollout sync that was originally set for 06.07.2026 at 13:45.\n\nI have rescheduled it to 06.07.2026 at 15:15 instead. This will still be a Zoom meeting, but please note the link has changed, so use the updated one below:\nhttps://moonrivermobility.zoom.us/j/8546712309\n\nMeeting ID: MTG-992104\n\nIf that still works for you from the Operations side, please RSVP on the updated invite. I only kept this to the two of us for now.\n\nThanks,\nKenji Watanabe\nPartnerships\nMoonRiver Mobility",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Kenji Watanabe",
+                    "senderEmail": "kenji.watanabe@moonrivermobility.com",
+                    "department": "Partnerships",
+                    "company": "MoonRiver Mobility"
+                },
+                "sentTo": {
+                    "recipientName": "Isabella Moore",
+                    "recipientEmail": "isabella.moore@moonrivermobility.com",
+                    "department": "Operations",
+                    "company": "MoonRiver Mobility"
+                },
+                "meetingId": "MTG-992104",
+                "meetingTitle": "Partner rollout sync",
+                "attendees": [
+                    "Kenji Watanabe",
+                    "Isabella Moore"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "13:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "06.07.2026",
+                    "time": "15:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://moonrivermobility.zoom.us/j/8546712309",
+                "linkChanged": true,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: quality@northcanyonfoods.com\nFrom: Amaka Okafor <amaka.okafor@northcanyonfoods.com>\nSubject: Packaging change review - new time options\n\nHello Quality team,\n\nI’m writing from Supply Chain to reschedule the Packaging change review that was on the calendar for 13.07.2026 at 14:45.\n\nLuca and Erin still need to be part of the discussion, but the original slot no longer works on our side. Could you please let me know by reply which of the below options works best for the Quality team?\n\n- 17.07.2026 at 14:30\n- 18.07.2026 at 15:00\n- 19.07.2026 at 14:15\n\nWe’ll keep this as a Zoom meeting, and the link remains the same:\nhttps://northcanyonfoods.zoom.us/j/8932011456\n\nMeeting ID: MEET-2026-6114\n\nOnce I hear back, I’ll lock in the final time.\n\nBest,\nAmaka Okafor\nSupply Chain\nNorthCanyon Foods",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Amaka Okafor",
+                    "senderEmail": "amaka.okafor@northcanyonfoods.com",
+                    "department": "Supply Chain",
+                    "company": "NorthCanyon Foods"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "quality@northcanyonfoods.com",
+                    "department": "Quality",
+                    "company": "NorthCanyon Foods"
+                },
+                "meetingId": "MEET-2026-6114",
+                "meetingTitle": "Packaging change review",
+                "attendees": [
+                    "Amaka Okafor",
+                    "Luca",
+                    "Erin"
+                ],
+                "oldStart": {
+                    "date": "13.07.2026",
+                    "time": "14:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "17.07.2026",
+                        "time": "14:30"
+                    },
+                    {
+                        "date": "18.07.2026",
+                        "time": "15:00"
+                    },
+                    {
+                        "date": "19.07.2026",
+                        "time": "14:15"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://northcanyonfoods.zoom.us/j/8932011456",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: Brandon Scott <brandon.scott@redsprucestudio.com>\nFrom: Helena Novak <helena.novak@redsprucestudio.com>\nSubject: Brand refresh alignment rescheduled\n\nHi Brandon,\n\nQuick note from Brand Strategy: I’ve moved the Brand refresh alignment session we had booked for 07.07.2026 at 10:00.\n\nThe new time is 09.07.2026 at 10:30, and we’ll meet in person in Studio A, Workshop Room. I expect Zoe and Rafael to join as planned, along with you from Client Services.\n\nMeeting ID: MTG-188402\n\nWhen you get a chance, please respond on the updated calendar invite so I know the new time still works.\n\nThank you,\nHelena Novak\nBrand Strategy\nRedSpruce Studio",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Helena Novak",
+                    "senderEmail": "helena.novak@redsprucestudio.com",
+                    "department": "Brand Strategy",
+                    "company": "RedSpruce Studio"
+                },
+                "sentTo": {
+                    "recipientName": "Brandon Scott",
+                    "recipientEmail": "brandon.scott@redsprucestudio.com",
+                    "department": "Client Services",
+                    "company": "RedSpruce Studio"
+                },
+                "meetingId": "MTG-188402",
+                "meetingTitle": "Brand refresh alignment",
+                "attendees": [
+                    "Helena Novak",
+                    "Brandon Scott",
+                    "Zoe",
+                    "Rafael"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "10:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "09.07.2026",
+                    "time": "10:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Studio A, Workshop Room",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: management@pinewavefinance.com\nFrom: Carlos Mendes <carlos.mendes@pinewavefinance.com>\nSubject: Liquidity planning review moved to 09:15\n\nHello Management team,\n\nJust an update from Treasury: the Liquidity planning review that Carlos Mendes had scheduled with Mia for 15.07.2026 at 08:00 has been shifted to 09:15 that same day.\n\nThe meeting will remain on Zoom, using the existing link below:\nhttps://pinewavefinance.zoom.us/j/8190345621\n\nMeeting ID: cal-6d7e8c31\n\nNo action needed from the Management side; this is only so your records reflect the revised time.\n\nRegards,\nCarlos Mendes\nTreasury\nPineWave Finance",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Carlos Mendes",
+                    "senderEmail": "carlos.mendes@pinewavefinance.com",
+                    "department": "Treasury",
+                    "company": "PineWave Finance"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@pinewavefinance.com",
+                    "department": "Management",
+                    "company": "PineWave Finance"
+                },
+                "meetingId": "cal-6d7e8c31",
+                "meetingTitle": "Liquidity planning review",
+                "attendees": [
+                    "Carlos Mendes",
+                    "Mia"
+                ],
+                "oldStart": {
+                    "date": "15.07.2026",
+                    "time": "08:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "15.07.2026",
+                    "time": "09:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://pinewavefinance.zoom.us/j/8190345621",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Grace Turner <grace.turner@elmbridgepharma.com>\nFrom: Aarav Sharma <aarav.sharma@elmbridgepharma.com>\nSubject: Re: Launch readiness sync rescheduled to 8 July\n\nHi Grace,\n\nI need to move our Launch readiness sync from 02.07.2026 at 16:30.\n\nThe new slot is 08.07.2026 at 16:00. We’ll keep it as a Zoom meeting, same link here:\nhttps://elmbridgepharma.zoom.us/j/8421765903\n\nMeeting ID: MTG-720018\n\nPriyanka is still included, and I’d appreciate it if you could accept or decline the updated invite when it comes through so Medical Affairs and Commercial are aligned on the revised time.\n\nBest regards,\nAarav Sharma\nMedical Affairs\nElmBridge Pharma",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Aarav Sharma",
+                    "senderEmail": "aarav.sharma@elmbridgepharma.com",
+                    "department": "Medical Affairs",
+                    "company": "ElmBridge Pharma"
+                },
+                "sentTo": {
+                    "recipientName": "Grace Turner",
+                    "recipientEmail": "grace.turner@elmbridgepharma.com",
+                    "department": "Commercial",
+                    "company": "ElmBridge Pharma"
+                },
+                "meetingId": "MTG-720018",
+                "meetingTitle": "Launch readiness sync",
+                "attendees": [
+                    "Aarav Sharma",
+                    "Grace Turner",
+                    "Priyanka"
+                ],
+                "oldStart": {
+                    "date": "02.07.2026",
+                    "time": "16:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "08.07.2026",
+                    "time": "16:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://elmbridgepharma.zoom.us/j/8421765903",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: it@tidalroot.com\nFrom: zanele.mokoena@tidalroot.com\nSubject: Rescheduling CRM outage review - MEET-2026-7003\n\nHello IT team,\n\nI need to move our CRM outage review that was scheduled for 06.07.2026 at 12:15. This is the session with Neil, Aya and Theo from the wider group, and I wanted to check availability with IT before I send an updated hold.\n\nCould you please let me know by reply which of the following works better?\n- 09.07.2026 at 12:30\n- 10.07.2026 at 13:00\n\nThe meeting will remain on Zoom, using the same link:\nhttps://tidalroot.zoom.us/j/8756190243\n\nFor reference: Meeting ID MEET-2026-7003.\n\nThanks for the help from the IT side.\n\nKind regards,\nZanele Mokoena\nCustomer Operations\nTidalRoot Services",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Zanele Mokoena",
+                    "senderEmail": "zanele.mokoena@tidalroot.com",
+                    "department": "Customer Operations",
+                    "company": "TidalRoot Services"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "it@tidalroot.com",
+                    "department": "IT",
+                    "company": "TidalRoot Services"
+                },
+                "meetingId": "MEET-2026-7003",
+                "meetingTitle": "CRM outage review",
+                "attendees": [
+                    "Zanele Mokoena",
+                    "Neil",
+                    "Aya",
+                    "Theo"
+                ],
+                "oldStart": {
+                    "date": "06.07.2026",
+                    "time": "12:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "09.07.2026",
+                        "time": "12:30"
+                    },
+                    {
+                        "date": "10.07.2026",
+                        "time": "13:00"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://tidalroot.zoom.us/j/8756190243",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: julian.price@clearhearthospitality.com\nFrom: marta.zielinska@clearhearthospitality.com\nSubject: Re: Venue staffing review moved to 18:00\n\nHi Julian,\n\nJust a quick note that I’ve moved our Venue staffing review from 09.07.2026 at 17:15 to 09.07.2026 at 18:00.\n\nWe’ll still meet in person at Hotel East, Conference Office 2. Since this is for the Operations side as well as Events planning, I wanted to make sure the updated time was clear on your end too.\n\nRef: MTG-581046.\n\nBest,\nMarta Zielinska\nEvents\nClearHeart Hospitality",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Marta Zielinska",
+                    "senderEmail": "marta.zielinska@clearhearthospitality.com",
+                    "department": "Events",
+                    "company": "ClearHeart Hospitality"
+                },
+                "sentTo": {
+                    "recipientName": "Julian Price",
+                    "recipientEmail": "julian.price@clearhearthospitality.com",
+                    "department": "Operations",
+                    "company": "ClearHeart Hospitality"
+                },
+                "meetingId": "MTG-581046",
+                "meetingTitle": "Venue staffing review",
+                "attendees": [
+                    "Marta Zielinska",
+                    "Julian Price"
+                ],
+                "oldStart": {
+                    "date": "09.07.2026",
+                    "time": "17:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "09.07.2026",
+                    "time": "18:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Hotel East, Conference Office 2",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: facilities@quarryleaf.com\nFrom: farah.alami@quarryleaf.com\nSubject: Updated time for Warehouse safety walkthrough (cal-55aa8f10)\n\nHello Facilities team,\n\nPlease note the Warehouse safety walkthrough has been moved from 08.07.2026 at 09:15 to 08.07.2026 at 10:15.\n\nWe will still meet in Warehouse 3, Safety Briefing Room. Dean and Salma are still attending with me, and nothing else about the session has changed from the Procurement side.\n\nCould you please update the booking on your side and respond on the revised calendar invite when it comes through?\n\nReference: cal-55aa8f10.\n\nThank you,\nFarah Alami\nProcurement\nQuarryLeaf Manufacturing",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Farah Alami",
+                    "senderEmail": "farah.alami@quarryleaf.com",
+                    "department": "Procurement",
+                    "company": "QuarryLeaf Manufacturing"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "facilities@quarryleaf.com",
+                    "department": "Facilities",
+                    "company": "QuarryLeaf Manufacturing"
+                },
+                "meetingId": "cal-55aa8f10",
+                "meetingTitle": "Warehouse safety walkthrough",
+                "attendees": [
+                    "Farah Alami",
+                    "Dean",
+                    "Salma"
+                ],
+                "oldStart": {
+                    "date": "08.07.2026",
+                    "time": "09:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "08.07.2026",
+                    "time": "10:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Warehouse 3, Safety Briefing Room",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: chloe.bennett@blueorbitcloud.com\nFrom: ivan.petrov@blueorbitcloud.com\nSubject: Re: Implementation timeline review - new options\n\nHi Chloe,\n\nI need to reschedule the Implementation timeline review we had down for 05.07.2026 at 14:00.\n\nRather than locking a new slot without checking with Customer Success, can you reply with which of these works best for you and the rest of the group? Riko and Ella are still expected to join.\n\nOptions:\n- 13.07.2026 at 14:15\n- 16.07.2026 at 13:30\n- 19.07.2026 at 15:00\n\nWe’ll keep this as a Zoom meeting, same link below:\nhttps://blueorbitcloud.zoom.us/j/8067312459\n\nMeeting ID: MTG-339145.\n\nThanks,\nIvan Petrov\nSolutions Engineering\nBlueOrbit Cloud",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ivan Petrov",
+                    "senderEmail": "ivan.petrov@blueorbitcloud.com",
+                    "department": "Solutions Engineering",
+                    "company": "BlueOrbit Cloud"
+                },
+                "sentTo": {
+                    "recipientName": "Chloe Bennett",
+                    "recipientEmail": "chloe.bennett@blueorbitcloud.com",
+                    "department": "Customer Success",
+                    "company": "BlueOrbit Cloud"
+                },
+                "meetingId": "MTG-339145",
+                "meetingTitle": "Implementation timeline review",
+                "attendees": [
+                    "Ivan Petrov",
+                    "Chloe Bennett",
+                    "Riko",
+                    "Ella"
+                ],
+                "oldStart": {
+                    "date": "05.07.2026",
+                    "time": "14:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "13.07.2026",
+                        "time": "14:15"
+                    },
+                    {
+                        "date": "16.07.2026",
+                        "time": "13:30"
+                    },
+                    {
+                        "date": "19.07.2026",
+                        "time": "15:00"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://blueorbitcloud.zoom.us/j/8067312459",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: marketing@emberlinepress.com\nFrom: sofia.marin@emberlinepress.com\nSubject: Launch copy review rescheduled to 15 July\n\nHello Marketing team,\n\nOur Launch copy review has been rescheduled from 14.07.2026 at 13:30 to 15.07.2026 at 13:45.\n\nThis will still be a Zoom meeting, and the link remains the same:\nhttps://emberlinepress.zoom.us/j/8312459076\n\nOwen is still included from my side in Editorial. Please accept or decline the updated invite when it reaches you so we can keep calendars accurate.\n\nMeeting ID: MEET-2026-8122.\n\nBest regards,\nSofia Marin\nEditorial\nEmberLine Press",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Sofia Marin",
+                    "senderEmail": "sofia.marin@emberlinepress.com",
+                    "department": "Editorial",
+                    "company": "EmberLine Press"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "marketing@emberlinepress.com",
+                    "department": "Marketing",
+                    "company": "EmberLine Press"
+                },
+                "meetingId": "MEET-2026-8122",
+                "meetingTitle": "Launch copy review",
+                "attendees": [
+                    "Sofia Marin",
+                    "Owen"
+                ],
+                "oldStart": {
+                    "date": "14.07.2026",
+                    "time": "13:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "15.07.2026",
+                    "time": "13:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://emberlinepress.zoom.us/j/8312459076",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: Olivia Harris <olivia.harris@goldcrestmarine.com>\nFrom: Nikos Papadopoulos <nikos.papadopoulos@goldcrestmarine.com>\nSubject: Rescheduled: Port readiness review (Ref: MTG-447201)\n\nHi Olivia,\n\nA quick note from Marine Operations to let you know I’ve moved our Port readiness review with you and Kian.\n\nThe meeting was originally set for 10.07.2026 at 11:45, and it has now been rescheduled to 10.07.2026 at 13:15.\n\nWe’ll still meet in person at Harbor Office, Room 7. No other changes from my side.\n\nJust wanted to make sure Safety has the updated time, since I know your morning was already looking tight.\n\nRef: MTG-447201\n\nBest,\nNikos Papadopoulos\nMarine Operations\nGoldcrest Marine",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Nikos Papadopoulos",
+                    "senderEmail": "nikos.papadopoulos@goldcrestmarine.com",
+                    "department": "Marine Operations",
+                    "company": "Goldcrest Marine"
+                },
+                "sentTo": {
+                    "recipientName": "Olivia Harris",
+                    "recipientEmail": "olivia.harris@goldcrestmarine.com",
+                    "department": "Safety",
+                    "company": "Goldcrest Marine"
+                },
+                "meetingId": "MTG-447201",
+                "meetingTitle": "Port readiness review",
+                "attendees": [
+                    "Nikos Papadopoulos",
+                    "Olivia Harris",
+                    "Kian"
+                ],
+                "oldStart": {
+                    "date": "10.07.2026",
+                    "time": "11:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "10.07.2026",
+                    "time": "13:15"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Harbor Office, Room 7",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Legal <legal@frostbridgeventures.com>\nFrom: Linh Nguyen <linh.nguyen@frostbridgeventures.com>\nSubject: Updated invite - Board materials review (Meeting ID: cal-1bbf45c8)\n\nHello Legal team,\n\nI’m rescheduling the Board materials review from 03.07.2026 at 09:00 to 07.07.2026 at 09:30.\n\nThis is for the Investor Relations review with Ava, Mason, and Hiro. Please note that the Zoom link has changed, so please use the new one below for the session:\nhttps://frostbridgeventures.zoom.us/j/8882341056\n\nIf you could respond on the revised calendar invite when it comes through, that would be helpful.\n\nMeeting ID: cal-1bbf45c8\n\nThanks,\nLinh Nguyen\nInvestor Relations\nFrostBridge Ventures",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Linh Nguyen",
+                    "senderEmail": "linh.nguyen@frostbridgeventures.com",
+                    "department": "Investor Relations",
+                    "company": "FrostBridge Ventures"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "legal@frostbridgeventures.com",
+                    "department": "Legal",
+                    "company": "FrostBridge Ventures"
+                },
+                "meetingId": "cal-1bbf45c8",
+                "meetingTitle": "Board materials review",
+                "attendees": [
+                    "Linh Nguyen",
+                    "Ava",
+                    "Mason",
+                    "Hiro"
+                ],
+                "oldStart": {
+                    "date": "03.07.2026",
+                    "time": "09:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "07.07.2026",
+                    "time": "09:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://frostbridgeventures.zoom.us/j/8882341056",
+                "linkChanged": true,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: Colin Wright <colin.wright@verdantaxis.com>\nFrom: Rania Haddouchi <rania.haddouchi@verdantaxis.com>\nSubject: Re: ESG metrics review - can we move it? (MTG-801566)\n\nHi Colin,\n\nI need to shift our ESG metrics review that was booked for 16.07.2026 at 15:45.\n\nCould you let me know by reply which of these works better for you from the Operations side?\n\n- 17.07.2026 at 16:00\n- 18.07.2026 at 15:15\n\nI haven’t locked in a new time yet, so whichever one you confirm first, I’ll send through as final. We can keep it on Zoom using the same link:\nhttps://verdantaxis.zoom.us/j/8445092317\n\nThanks for being flexible. Sustainability is trying to get this wrapped before next week’s reporting cutoff.\n\nRef: MTG-801566\n\nBest regards,\nRania Haddouchi\nSustainability\nVerdant Axis",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Rania Haddouchi",
+                    "senderEmail": "rania.haddouchi@verdantaxis.com",
+                    "department": "Sustainability",
+                    "company": "Verdant Axis"
+                },
+                "sentTo": {
+                    "recipientName": "Colin Wright",
+                    "recipientEmail": "colin.wright@verdantaxis.com",
+                    "department": "Operations",
+                    "company": "Verdant Axis"
+                },
+                "meetingId": "MTG-801566",
+                "meetingTitle": "ESG metrics review",
+                "attendees": [
+                    "Rania Haddouchi",
+                    "Colin Wright"
+                ],
+                "oldStart": {
+                    "date": "16.07.2026",
+                    "time": "15:45"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "17.07.2026",
+                        "time": "16:00"
+                    },
+                    {
+                        "date": "18.07.2026",
+                        "time": "15:15"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://verdantaxis.zoom.us/j/8445092317",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: Human Resources <hr@granitebloom.com>\nFrom: Tomasz Nowak <tomasz.nowak@granitebloom.com>\nSubject: Shift coverage planning moved to 09:45 today (MEET-2026-9008)\n\nHello HR team,\n\nPlease note the Shift coverage planning meeting has been moved from 11.07.2026 at 08:15 to 11.07.2026 at 09:45.\n\nWe’ll still hold it in person in Plant Admin Block, Room 6. Eli and Marta are staying on the meeting, and nothing else has changed.\n\nJust sharing this so Human Resources has the correct timing on file alongside Manufacturing.\n\nMeeting reference: MEET-2026-9008\n\nKind regards,\nTomasz Nowak\nManufacturing\nGraniteBloom",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Tomasz Nowak",
+                    "senderEmail": "tomasz.nowak@granitebloom.com",
+                    "department": "Manufacturing",
+                    "company": "GraniteBloom"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "hr@granitebloom.com",
+                    "department": "Human Resources",
+                    "company": "GraniteBloom"
+                },
+                "meetingId": "MEET-2026-9008",
+                "meetingTitle": "Shift coverage planning",
+                "attendees": [
+                    "Tomasz Nowak",
+                    "Eli",
+                    "Marta"
+                ],
+                "oldStart": {
+                    "date": "11.07.2026",
+                    "time": "08:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "11.07.2026",
+                    "time": "09:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Plant Admin Block, Room 6",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: Connor Bailey <connor.bailey@opalridgesystems.com>\nFrom: Priyanka Desai <priyanka.desai@opalridgesystems.com>\nSubject: Re: Integration milestone check rescheduled (MTG-670412)\n\nHi Connor,\n\nI’ve pushed the Integration milestone check from 12.07.2026 at 10:30 to 12.07.2026 at 12:00 so Engineering has a bit more room before the morning handoff.\n\nLara and Jun are still included, and we’ll keep this as a Zoom meeting. Same link as before:\nhttps://opalridgesystems.zoom.us/j/8221456790\n\nWhen the updated invite lands, please accept or decline there so Program Management can finalize attendance on our side.\n\nMeeting ID: MTG-670412\n\nThanks,\nPriyanka Desai\nProgram Management\nOpalRidge Systems",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Priyanka Desai",
+                    "senderEmail": "priyanka.desai@opalridgesystems.com",
+                    "department": "Program Management",
+                    "company": "OpalRidge Systems"
+                },
+                "sentTo": {
+                    "recipientName": "Connor Bailey",
+                    "recipientEmail": "connor.bailey@opalridgesystems.com",
+                    "department": "Engineering",
+                    "company": "OpalRidge Systems"
+                },
+                "meetingId": "MTG-670412",
+                "meetingTitle": "Integration milestone check",
+                "attendees": [
+                    "Priyanka Desai",
+                    "Connor Bailey",
+                    "Lara",
+                    "Jun"
+                ],
+                "oldStart": {
+                    "date": "12.07.2026",
+                    "time": "10:30"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "12.07.2026",
+                    "time": "12:00"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://opalridgesystems.zoom.us/j/8221456790",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: finance@silveroaktravel.com\nFrom: yara.nasser@silveroaktravel.com\nSubject: Rescheduling commission structure review\n\nHi Finance team,\n\nI need to move our Commission structure review that was booked for 08.07.2026 at 14:15. This is the session with Noel from your side and me from Partnerships.\n\nCould you let me know by reply which of the following works best?\n- 10.07.2026 at 14:30\n- 11.07.2026 at 15:00\n- 12.07.2026 at 13:45\n\nWe can keep the same Zoom link:\nhttps://silveroaktravel.zoom.us/j/8551204398\n\nMeeting ID: cal-77f0ad91\n\nThanks,\nYara Nasser\nPartnerships\nSilverOak Travel",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Yara Nasser",
+                    "senderEmail": "yara.nasser@silveroaktravel.com",
+                    "department": "Partnerships",
+                    "company": "SilverOak Travel"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "finance@silveroaktravel.com",
+                    "department": "Finance",
+                    "company": "SilverOak Travel"
+                },
+                "meetingId": "cal-77f0ad91",
+                "meetingTitle": "Commission structure review",
+                "attendees": [
+                    "Yara Nasser",
+                    "Noel"
+                ],
+                "oldStart": {
+                    "date": "08.07.2026",
+                    "time": "14:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "10.07.2026",
+                        "time": "14:30"
+                    },
+                    {
+                        "date": "11.07.2026",
+                        "time": "15:00"
+                    },
+                    {
+                        "date": "12.07.2026",
+                        "time": "13:45"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://silveroaktravel.zoom.us/j/8551204398",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        },
+        {
+            "emailText": "To: megan.foster@horizonmint.com\nFrom: bogdan.ionescu@horizonmint.com\nSubject: Cancellation - Month-end close sync\n\nHi Megan,\n\nJust a note that we are cancelling the Month-end close sync that was scheduled for 07.07.2026 at 16:45. Paul was also on the invite, but I need to drop this one entirely rather than move it.\n\nThe Zoom meeting will not go ahead.\n\nMeeting ID: MTG-234118\n\nRegards,\nBogdan Ionescu\nFinance\nHorizonMint\n\ncc Accounting context for reference",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Bogdan Ionescu",
+                    "senderEmail": "bogdan.ionescu@horizonmint.com",
+                    "department": "Finance",
+                    "company": "HorizonMint"
+                },
+                "sentTo": {
+                    "recipientName": "Megan Foster",
+                    "recipientEmail": "megan.foster@horizonmint.com",
+                    "department": "Accounting",
+                    "company": "HorizonMint"
+                },
+                "meetingId": "MTG-234118",
+                "meetingTitle": "Month-end close sync",
+                "attendees": [
+                    "Bogdan Ionescu",
+                    "Megan Foster",
+                    "Paul"
+                ],
+                "oldStart": {
+                    "date": "07.07.2026",
+                    "time": "16:45"
+                },
+                "isCancelled": true,
+                "newDateStatus": "none",
+                "newStart": null,
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://horizonmint.zoom.us/j/8234501765",
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: management@blueravendata.com\nFrom: ayumi.kato@blueravendata.com\nSubject: Updated time for Reporting priorities check-in\n\nHello Management team,\n\nPlease note that the Reporting priorities check-in originally set for 13.07.2026 at 11:15 has been moved to 13.07.2026 at 12:45.\n\nThis is the same discussion with Reed, Sana, Mateo and me from Business Intelligence; only the start time has changed. The Zoom details remain the same:\nhttps://blueravendata.zoom.us/j/8462190357\n\nMeeting ID: MEET-2026-9541\n\nPlease respond on the updated calendar invite when you have a moment.\n\nBest regards,\nAyumi Kato\nBusiness Intelligence\nBlueRaven Data",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Ayumi Kato",
+                    "senderEmail": "ayumi.kato@blueravendata.com",
+                    "department": "Business Intelligence",
+                    "company": "BlueRaven Data"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "management@blueravendata.com",
+                    "department": "Management",
+                    "company": "BlueRaven Data"
+                },
+                "meetingId": "MEET-2026-9541",
+                "meetingTitle": "Reporting priorities check-in",
+                "attendees": [
+                    "Ayumi Kato",
+                    "Reed",
+                    "Sana",
+                    "Mateo"
+                ],
+                "oldStart": {
+                    "date": "13.07.2026",
+                    "time": "11:15"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "13.07.2026",
+                    "time": "12:45"
+                },
+                "proposedStarts": [],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://blueravendata.zoom.us/j/8462190357",
+                "linkChanged": false,
+                "recipientAction": "rsvp_on_invite"
+            }
+        },
+        {
+            "emailText": "To: sophie.bennett@ivorypeak.com\nFrom: javier.morales@ivorypeak.com\nSubject: Office move coordination rescheduled\n\nHi Sophie,\n\nI have moved our Office move coordination meeting from 09.07.2026 at 10:00 to 23.07.2026 at 09:30.\n\nWe will still meet in person, in the Head Office, Ground Floor Briefing Room. Since this is for the Facilities and Operations coordination piece, I wanted to send the update directly so your schedule reflects the new time.\n\nMeeting ID: MTG-501993\n\nThanks,\nJavier Morales\nFacilities\nIvoryPeak Holdings",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Javier Morales",
+                    "senderEmail": "javier.morales@ivorypeak.com",
+                    "department": "Facilities",
+                    "company": "IvoryPeak Holdings"
+                },
+                "sentTo": {
+                    "recipientName": "Sophie Bennett",
+                    "recipientEmail": "sophie.bennett@ivorypeak.com",
+                    "department": "Operations",
+                    "company": "IvoryPeak Holdings"
+                },
+                "meetingId": "MTG-501993",
+                "meetingTitle": "Office move coordination",
+                "attendees": [
+                    "Javier Morales",
+                    "Sophie Bennett"
+                ],
+                "oldStart": {
+                    "date": "09.07.2026",
+                    "time": "10:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "confirmed",
+                "newStart": {
+                    "date": "23.07.2026",
+                    "time": "09:30"
+                },
+                "proposedStarts": [],
+                "isVirtual": false,
+                "physicalLocation": "Head Office, Ground Floor Briefing Room",
+                "zoomLink": null,
+                "linkChanged": false,
+                "recipientAction": "none"
+            }
+        },
+        {
+            "emailText": "To: peopleops@thundermeadow.com\nFrom: salma.idrissi@thundermeadow.com\nSubject: Re: Interview panel alignment - new options\n\nHi People Operations team,\n\nCan we please reschedule the Interview panel alignment that was on the calendar for 10.07.2026 at 15:00? Ruth, Ben and I from Talent Acquisition still need the discussion, but I can no longer make the original slot.\n\nThe two alternatives I can do are:\n- 14.07.2026 at 15:15\n- 16.07.2026 at 14:30\n\nIf one of those works for People Operations, just reply and I will send the final update around.\n\nZoom details stay the same:\nhttps://thundermeadow.zoom.us/j/8843201567\n\nMeeting ID: cal-02deaf77\n\nBest,\nSalma Idrissi\nTalent Acquisition\nThunderMeadow",
+            "groundTruth": {
+                "sentFrom": {
+                    "senderName": "Salma Idrissi",
+                    "senderEmail": "salma.idrissi@thundermeadow.com",
+                    "department": "Talent Acquisition",
+                    "company": "ThunderMeadow"
+                },
+                "sentTo": {
+                    "recipientName": null,
+                    "recipientEmail": "peopleops@thundermeadow.com",
+                    "department": "People Operations",
+                    "company": "ThunderMeadow"
+                },
+                "meetingId": "cal-02deaf77",
+                "meetingTitle": "Interview panel alignment",
+                "attendees": [
+                    "Salma Idrissi",
+                    "Ruth",
+                    "Ben"
+                ],
+                "oldStart": {
+                    "date": "10.07.2026",
+                    "time": "15:00"
+                },
+                "isCancelled": false,
+                "newDateStatus": "proposed",
+                "newStart": null,
+                "proposedStarts": [
+                    {
+                        "date": "14.07.2026",
+                        "time": "15:15"
+                    },
+                    {
+                        "date": "16.07.2026",
+                        "time": "14:30"
+                    }
+                ],
+                "isVirtual": true,
+                "physicalLocation": null,
+                "zoomLink": "https://thundermeadow.zoom.us/j/8843201567",
+                "linkChanged": false,
+                "recipientAction": "confirm_by_reply"
+            }
+        }
+    ],
+    "configs": {
+        "gt": {
+            "tier_id": "config_mid_clean",
+            "tier_name": "Midlength Clean Configuration",
+            "general": {
+                "base_date": "05.07.2026",
+                "name_diversity": 1,
+                "p_recipient_name_null": 0.5,
+                "p_sender_name_null": 0,
+                "number_of_jsons": 70,
+                "output_format": 0
+            },
+            "scenario": {
+                "p_department_involved": 0.35,
+                "p_cancelled": 0.08,
+                "p_confirmed_new_time": 0.7,
+                "p_virtual": 0.65,
+                "p_link_changed_when_virtual": 0.25,
+                "max_proposals": 4,
+                "min_attendees": 2,
+                "max_attendees": 4,
+                "p_rsvp_on_confirmed": 0.65
+            }
+        },
+        "json_message": {
+            "general": {
+                "e_tone": 1,
+                "e_length": 3,
+                "e_structure": 1,
+                "p_noise": 0,
+                "p_signature": 1,
+                "output_format": "json",
+                "language": "English"
+            },
+            "scenario": {}
+        }
+    }
+}

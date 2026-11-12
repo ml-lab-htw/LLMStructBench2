@@ -1,0 +1,11 @@
+# The human reference corpora (data/refs, the IDL text may not be redistributed),
+# the feature caches and the realism result caches stay local. Only the id files
+# of the references (enron_ids.json, idl_ids.json) are kept in the repository, they
+# hold identifiers and counts but no email text. The root .gitignore has the rules.
+data/refs/*.csv
+data/realism_refs/*.csv
+data/realism_refs/feat_cache/
+data/realism_refs/avocado/
+
+__pycache__/
+.ipynb_checkpoints/

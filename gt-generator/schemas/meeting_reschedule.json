@@ -1,0 +1,124 @@
+{
+  "title": "meeting_reschedule_request_batch",
+  "description": "Schema defining a batch of meeting reschedule requests between two employees or an employee and a department mailbox.",
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "description": "List of meeting reschedule requests.",
+      "items": {
+        "title": "meeting_reschedule_request",
+        "type": "object",
+        "properties": {
+          "sentFrom": {
+            "type": "object",
+            "properties": {
+              "senderName": { "type": ["string", "null"] },
+              "senderEmail": { "type": "string", "format": "email" },
+              "department": { "type": "string" },
+              "company": { "type": "string" }
+            },
+            "required": ["senderName", "senderEmail", "department", "company"],
+            "additionalProperties": false
+          },
+          "sentTo": {
+            "type": "object",
+            "properties": {
+              "recipientName": { "type": ["string", "null"] },
+              "recipientEmail": { "type": "string", "format": "email" },
+              "department": { "type": "string" },
+              "company": { "type": "string" }
+            },
+            "required": ["recipientName", "recipientEmail", "department", "company"],
+            "additionalProperties": false
+          },
+
+          "meetingId": { "type": "string", "minLength": 6, "maxLength": 64 },
+          "meetingTitle": { "type": "string", "minLength": 3, "maxLength": 140 },
+
+          "attendees": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 2, "maxLength": 80 },
+            "minItems": 1,
+            "maxItems": 80
+          },
+
+          "oldStart": {
+            "type": "object",
+            "properties": {
+              "date": { "type": "string", "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$" },
+              "time": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}$" }
+            },
+            "required": ["date", "time"],
+            "additionalProperties": false
+          },
+
+          "isCancelled": { "type": "boolean" },
+
+          "newDateStatus": {
+            "type": "string",
+            "enum": ["none", "proposed", "confirmed"]
+          },
+
+          "newStart": {
+            "type": ["object", "null"],
+            "properties": {
+              "date": { "type": "string", "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$" },
+              "time": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}$" }
+            },
+            "required": ["date", "time"],
+            "additionalProperties": false
+          },
+
+          "proposedStarts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "date": { "type": "string", "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$" },
+                "time": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}$" }
+              },
+              "required": ["date", "time"],
+              "additionalProperties": false
+            },
+            "minItems": 0,
+            "maxItems": 5
+          },
+
+          "isVirtual": {
+            "type": "boolean",
+            "description": "Whether the meeting being rescheduled or cancelled was configured as a virtual meeting. This remains true when a virtual meeting is cancelled."
+},
+          "physicalLocation": { "type": ["string", "null"], "minLength": 3, "maxLength": 120 },
+          "zoomLink": { "type": ["string", "null"], "minLength": 10, "maxLength": 200 },
+          "linkChanged": { "type": "boolean" },
+
+          "recipientAction": {
+            "type": "string",
+            "enum": ["none", "confirm_by_reply", "rsvp_on_invite"]
+          }
+        },
+        "required": [
+          "sentFrom",
+          "sentTo",
+          "meetingId",
+          "meetingTitle",
+          "attendees",
+          "oldStart",
+          "isCancelled",
+          "newDateStatus",
+          "newStart",
+          "proposedStarts",
+          "isVirtual",
+          "physicalLocation",
+          "zoomLink",
+          "linkChanged",
+          "recipientAction"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requests"],
+  "additionalProperties": false
+}

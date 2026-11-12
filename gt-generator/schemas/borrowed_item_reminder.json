@@ -1,0 +1,120 @@
+{
+  "title": "borrowed_items_return_reminder_request_batch",
+  "description": "Schema defining a batch of reminder requests for employees to return borrowed items.",
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "description": "List of borrowed items return reminder requests.",
+      "items": {
+        "title": "borrowed_items_return_reminder_request",
+        "description": "Schema defining the structure for sending a reminder email to an employee to return borrowed items, including item details, due dates, and potential late fees.",
+        "type": "object",
+        "properties": {
+          "sentTo": {
+            "type": "object",
+            "description": "Information about the recipient of the reminder email.",
+            "properties": {
+              "recipientName": {
+                "type": ["string", "null"],
+                "description": "Full name of the recipient. Can be null if unknown."
+              },
+              "recipientEmail": {
+                "type": "string",
+                "description": "Email address of the recipient.",
+                "format": "email"
+              },
+              "department": {
+                "type": "string",
+                "description": "Department or team of the recipient."
+              },
+              "company": {
+                "type": "string",
+                "description": "Company name of the recipient."
+              }
+            },
+            "required": [
+              "recipientName",
+              "recipientEmail",
+              "department",
+              "company"
+            ],
+            "additionalProperties": false
+          },
+          "borrowedItems": {
+            "type": "array",
+            "description": "List of items borrowed by the recipient that should be returned.",
+            "items": {
+              "type": "object",
+              "description": "Details for a single borrowed item.",
+              "properties": {
+                "itemName": {
+                  "type": "string",
+                  "description": "Name of the borrowed item."
+                },
+                "quantity": {
+                  "type": "integer",
+                  "description": "Quantity of the borrowed item.",
+                  "minimum": 1
+                },
+                "borrowedDate": {
+                  "type": "string",
+                  "description": "Date the item was borrowed (DD.MM.YYYY format).",
+                  "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+                },
+                "expectedReturnDate": {
+                  "type": "string",
+                  "description": "Expected return date for the item (DD.MM.YYYY format).",
+                  "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+                }
+              },
+              "required": [
+                "itemName",
+                "quantity",
+                "borrowedDate",
+                "expectedReturnDate"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "isOverdue": {
+            "type": "boolean",
+            "description": "Indicates whether the borrowed items are overdue."
+          },
+          "newReturnDate": {
+            "type": ["string", "null"],
+            "description": "New agreed return date (DD.MM.YYYY format) if applicable; otherwise null.",
+            "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+          },
+          "pendingLateFees": {
+            "type": "boolean",
+            "description": "Whether a late fee has already been imposed and remains payable. This is false when a fee is only a possible future consequence."
+          },
+          "feeAmount": {
+            "type": ["number", "null"],
+            "description": "Amount of late fee due, if applicable; otherwise null.",
+            "minimum": 0
+          },
+          "feeDueDate": {
+            "type": ["string", "null"],
+            "description": "Due date for paying the late fee (DD.MM.YYYY format) if applicable; otherwise null.",
+            "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+          }
+        },
+        "required": [
+          "sentTo",
+          "borrowedItems",
+          "isOverdue",
+          "newReturnDate",
+          "pendingLateFees",
+          "feeAmount",
+          "feeDueDate"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requests"],
+  "additionalProperties": false
+}

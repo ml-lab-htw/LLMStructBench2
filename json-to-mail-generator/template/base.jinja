@@ -1,0 +1,153 @@
+Generate authentic, varied, and natural-sounding corporate {{ use_case_name }} about  {{ use_case_sentance }}, based on the provided ground truth JSON array.
+Each email should sound genuinely human — imperfect, realistic, stylistically varied and context-aware — as if written by a real employee.
+
+In emailText, do NOT output any JSON key names or snake_case tokens (examples: virtual_attendance, needs_travel, participants_count, summit_start_date).
+
+{{ json_gt }}
+
+    1. For each JSON object, create one unique email.
+    2. Interpret and include all relevant fields:
+
+{{ use_case_fields }}
+
+
+
+Output
+Generate one email per JSON object.
+If output_format = "json":
+Return a JSON array enclosed in a code block:
+{
+    "cases": [
+      {
+        "emailText": "To: ...\nFrom: ...\nSubject: ...\n", # Email body here]
+        "groundTruth": { ... } # linked Ground Truth from the input JSON object
+      }
+    ]
+}
+If output_format = "readable":
+Return the result in plain text (not inside a code block) using this structure:
+EMAIL:
+ To: ...
+ From: ...
+ Subject: ...
+ [Email body here]
+JSON:
+ { ... }
+Never include commentary, notes, or any text outside the specified output. Only return the generated emails.
+
+VALIDATION: “If any key name appears in emailText, the output is invalid; rewrite until none appear.”
+
+Email Writing Guidelines
+
+
+- Tone: Vary (formal, polite, friendly, or slightly casual) this is controlled by e_tone parameter.
+
+
+Length: Intentionally varied. this is controlled by e_length parameter.
+
+
+Some emails should be short and direct (2–3 sentences).
+
+
+Others should be longer and more detailed,
+Alternate between concise and elaborate writing styles across outputs depending on the e_length parameter.
+
+
+Subject Line: Optionally include “Re:” or “FW:” for realism.
+Subject Line
+
+
+Include exactly one realistic subject line per email.
+
+
+Feel like a real internal company message.
+
+
+Optionally include context
+
+
+Language Mixing: Allow small, regionally appropriate touches (e.g., “Gracias,” “Takk,” “どうぞよろしくお願いします”).
+
+
+Imperfections: Include light human-like imperfections (occasional typos, slightly inconsistent punctuation, mildly awkward phrasing). this is controlled by p_noise parameter.
+
+Sender (“From”)
+
+the direction of the mail is {{ use_case_direction }}.
+
+
+Infer naturally from the JSON context (e.g., internal company, department, or equipment desk email).
+Signature:
+
+
+Vary: some formal with title or department, others simple or casual.
+
+
+
+
+Randomly vary date formats: dd.mm.yyyy, dd/mm, 05 Nov, 5th of November, etc.
+
+Information Placement
+
+
+relevant details may appear:
+
+
+Inline within sentences
+
+
+As bullet points or short lists
+
+
+In summaries at the top or bottom
+
+
+Embedded naturally in paragraphs
+
+
+
+Apply the realism level and output format as defined above.
+
+
+Ensure every email feels unique, grounded, and contextually accurate.
+
+
+Do not include system commentary, only the email content.
+Each email must match the employee and situation in that JSON.
+
+{{ use_case_logic }}
+
+
+User Parameters:
+
+all probabilities (p) are given as a double between 0 - 1 and are to be used deterministically.
+all enums (e) are given as integers. when multiple enumns are input for a parameter by the user, they must evenly be distributed between output emails.
+
+
+
+output_format: controls the output format of the generated emails. either 0 (json) or 1 (readable).
+e_tone: enum that defines whether  the tone of the email is Formal(1), casual(2), rushed(3), unprofessional(4)
+e_length: controls how long emails are. MUST follow this WORD COUNT range for the FINAL email text (including greeting + body + signature if present):
+    - 1 (very short): 40–80 words
+    - 2 (short): 80–130 words
+    - 3 (normal): 130–200 words
+    - 4 (long): 200–300 words
+    - 5 (very long): 300–450 words
+If your draft is outside the range, rewrite it until it is inside the range WITHOUT dropping any required ground-truth facts.
+
+e_structure: well formated(1), casual(2), very messy(3)
+p_noise: probability of noise and hallucination traps per mail
+p_signature: probability of signatures being present in the mail
+
+
+{{ use_case_parameters }}
+
+e_tone:			    {{ e_tone }}
+e_length:			{{ e_length }}
+e_structure:		{{ e_structure }}
+p_noise:			{{ p_noise }}
+p_signature:		{{ p_signature }}
+output_format:		{{ output_format }}
+language:			{{ language }}
+
+{{ parameters_usecase_definition }}

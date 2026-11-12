@@ -1,0 +1,1206 @@
+{
+    "scenario": "shift_swap",
+    "run_name": "D5",
+    "total_cases": 73,
+    "cases": [
+        {
+            "emailText": "To: staffing@northquayfoods.com\nFrom: aisha.khan@northquayfoods.com\nSubject: swap/cover for 09.07.2026 14:00-22:00\n\nHi Staffing team,\n\nI need to be off my shift on 09.07.2026, 14:00-22:00. I already found cover and Maya Patel said yes. Her email is maya.patel@northquayfoods.com. I first typed 12:00-20:00 by mistake, ignore that, the correct one is 14:00-22:00.\n\nthanks,\nAisha Khan\nLine Cook",
+            "groundTruth": {
+                "employeeName": "Aisha Khan",
+                "employeeEmail": "aisha.khan@northquayfoods.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@northquayfoods.com",
+                "employeeRole": "Line Cook",
+                "shiftDate": "09.07.2026",
+                "shiftStartTime": "14:00",
+                "shiftEndTime": "22:00",
+                "coverFound": true,
+                "coverPersonName": "Maya Patel",
+                "coverPersonEmail": "maya.patel@northquayfoods.com"
+            }
+        },
+        {
+            "emailText": "To: ethan.brooks@harborlinelogistics.com\nFrom: luca.moretti@harborlinelogistics.com\nSubject: 12.07.2026 shift coverage help\n\nHi Ethan,\n\nCan you help find coverage for my shift on 12.07.2026 from 08:00 to 16:30? I have a family thing and also a train at 06:40 that day, so I won't make it in. Sorry, I know this is not ideal and I havent been able to line anyone up myself.\n\nLuca Moretti\nWarehouse Associate",
+            "groundTruth": {
+                "employeeName": "Luca Moretti",
+                "employeeEmail": "luca.moretti@harborlinelogistics.com",
+                "recipientName": "Ethan Brooks",
+                "recipientEmail": "ethan.brooks@harborlinelogistics.com",
+                "employeeRole": "Warehouse Associate",
+                "shiftDate": "12.07.2026",
+                "shiftStartTime": "08:00",
+                "shiftEndTime": "16:30",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: grace.miller@auroraclinicgroup.com\nFrom: sofia.petrova@auroraclinicgroup.com\nSubject: Re: 07.07.2026 07:00-15:00 cover sorted\n\nHi Grace,\n\nJust letting you know I won't be able to do my shift on 07.07.2026, 07:00-15:00. I had mixed it up as 08:00-16:00 before, thats wrong, schedule shows 07:00-15:00. Elena Ivanova agreed to cover it for me already, so this is just for approval/update. I also have an appointment that morning.\n\nSofia Petrova\nCare Assistant",
+            "groundTruth": {
+                "employeeName": "Sofia Petrova",
+                "employeeEmail": "sofia.petrova@auroraclinicgroup.com",
+                "recipientName": "Grace Miller",
+                "recipientEmail": "grace.miller@auroraclinicgroup.com",
+                "employeeRole": "Care Assistant",
+                "shiftDate": "07.07.2026",
+                "shiftStartTime": "07:00",
+                "shiftEndTime": "15:00",
+                "coverFound": true,
+                "coverPersonName": "Elena Ivanova",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@cedarstreetmarket.com\nFrom: daniel.kim@cedarstreetmarket.com\nSubject: need coverage 18.07.2026 12:00-20:00\n\nHello management team,\n\nI need coverage for my shift on 18.07.2026 from 12:00-20:00. I have a dentist appointment at 09:30 and some personal stuff after, and I couldn't get anyone to take it yet. If someone can help arrange cover pls let me know, thanks.\n\nDaniel Kim\nCashier",
+            "groundTruth": {
+                "employeeName": "Daniel Kim",
+                "employeeEmail": "daniel.kim@cedarstreetmarket.com",
+                "recipientName": null,
+                "recipientEmail": "management@cedarstreetmarket.com",
+                "employeeRole": "Cashier",
+                "shiftDate": "18.07.2026",
+                "shiftStartTime": "12:00",
+                "shiftEndTime": "20:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: oliver.grant@silverfernsecurity.com\nFrom: thandiwe.ndlovu@silverfernsecurity.com\nSubject: cover arranged for 11.07.2026 night shift\n\nHi Oliver,\n\nFor my shift on 11.07.2026, 22:00-06:00, I have already arranged coverage. Sipho Dlamini agreed to take it, and his email is sipho.dlamini@silverfernsecurity.com. Sorry for the messy note, I have a childcare issue and pickup is at 18:15, but the cover is confirmed.\n\nThandiwe Ndlovu\nSecurity Guard",
+            "groundTruth": {
+                "employeeName": "Thandiwe Ndlovu",
+                "employeeEmail": "thandiwe.ndlovu@silverfernsecurity.com",
+                "recipientName": "Oliver Grant",
+                "recipientEmail": "oliver.grant@silverfernsecurity.com",
+                "employeeRole": "Security Guard",
+                "shiftDate": "11.07.2026",
+                "shiftStartTime": "22:00",
+                "shiftEndTime": "06:00",
+                "coverFound": true,
+                "coverPersonName": "Sipho Dlamini",
+                "coverPersonEmail": "sipho.dlamini@silverfernsecurity.com"
+            }
+        },
+        {
+            "emailText": "To: staffing@glacierbayretail.com\nFrom: mariana.lopes@glacierbayretail.com\nSubject: Shift swap request for 12.07.2026 09:00–17:00\n\nHi Staffing team,\n\nI need to be off for my shift on 12.07.2026, 09:00–17:00. I first wrote 08:00–16:00, sorry, that's wrong — the correct one is 09:00–17:00. I also have a family thing and need to leave that day. Patricia Nunes said she can cover and already agreed.\n\nThanks,\nMariana Lopes\nCashier",
+            "groundTruth": {
+                "employeeName": "Mariana Lopes",
+                "employeeEmail": "mariana.lopes@glacierbayretail.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@glacierbayretail.com",
+                "employeeRole": "Cashier",
+                "shiftDate": "12.07.2026",
+                "shiftStartTime": "09:00",
+                "shiftEndTime": "17:00",
+                "coverFound": true,
+                "coverPersonName": "Patricia Nunes",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: kevin.marshall@suncrestmaintenance.com\nFrom: dawit.tesfaye@suncrestmaintenance.com\nSubject: Need coverage for 14.07.2026 shift\n\nHi Kevin,\n\nCan you help me find coverage for my shift on 14.07.2026 from 16:00 to 22:00? I have a personal appointment at 13:30 and I may not make it back in time. I almost typed 15.07.2026, ignore that, the correct date is 14.07.2026. Sorry for the late notice.\n\nDawit Tesfaye\nCleaner",
+            "groundTruth": {
+                "employeeName": "Dawit Tesfaye",
+                "employeeEmail": "dawit.tesfaye@suncrestmaintenance.com",
+                "recipientName": "Kevin Marshall",
+                "recipientEmail": "kevin.marshall@suncrestmaintenance.com",
+                "employeeRole": "Cleaner",
+                "shiftDate": "14.07.2026",
+                "shiftStartTime": "16:00",
+                "shiftEndTime": "22:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: hr@orchardviewbakery.com\nFrom: giulia.romano@orchardviewbakery.com\nSubject: 11.07.2026 coverage confirmed\n\nHello HR,\n\nJust sending this so it's on record: for my 11.07.2026 shift, 05:00–13:00, Francesca Greco agreed to cover me. Her email is francesca.greco@orchardviewbakery.com. I have an early doctor visit at 03:45, so I needed to arrange it. I mistakenly noted 06:00–14:00 before, but that's not the shift; 05:00–13:00 is correct.\n\nGiulia Romano\nBaker",
+            "groundTruth": {
+                "employeeName": "Giulia Romano",
+                "employeeEmail": "giulia.romano@orchardviewbakery.com",
+                "recipientName": null,
+                "recipientEmail": "hr@orchardviewbakery.com",
+                "employeeRole": "Baker",
+                "shiftDate": "11.07.2026",
+                "shiftStartTime": "05:00",
+                "shiftEndTime": "13:00",
+                "coverFound": true,
+                "coverPersonName": "Francesca Greco",
+                "coverPersonEmail": "francesca.greco@orchardviewbakery.com"
+            }
+        },
+        {
+            "emailText": "To: melissa.bryant@rapidcareambulance.com\nFrom: sanjay.iyer@rapidcareambulance.com\nSubject: Coverage request for 07:00–19:00 on 24.07.2026\n\nHi Melissa,\n\nI'm requesting help finding coverage for my shift on 24.07.2026, 07:00–19:00. There's a childcare issue on my end, and I also need to be at a school meeting at 18:30. I wrote 07:00–17:00 in my notes by mistake — not correct, the scheduled hours are 07:00–19:00. Please let me know what I should do next.\n\nSanjay Iyer\nEMT",
+            "groundTruth": {
+                "employeeName": "Sanjay Iyer",
+                "employeeEmail": "sanjay.iyer@rapidcareambulance.com",
+                "recipientName": "Melissa Bryant",
+                "recipientEmail": "melissa.bryant@rapidcareambulance.com",
+                "employeeRole": "EMT",
+                "shiftDate": "24.07.2026",
+                "shiftStartTime": "07:00",
+                "shiftEndTime": "19:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@amberfieldevents.com\nFrom: helena.costa@amberfieldevents.com\nSubject: 10/07 coverage arranged\n\nHello Management team,\n\nFor my shift on 10.07.2026 from 15:00 to 23:00, I already found coverage. Ines Martins agreed to take it. I have to deal with a train issue that afternoon, the train is at 12:20, so I wanted to sort this early. I had first typed 14:00–22:00, please ignore that typo; the correct shift is 15:00–23:00.\n\nBest,\nHelena Costa\nEvent Staff",
+            "groundTruth": {
+                "employeeName": "Helena Costa",
+                "employeeEmail": "helena.costa@amberfieldevents.com",
+                "recipientName": null,
+                "recipientEmail": "management@amberfieldevents.com",
+                "employeeRole": "Event Staff",
+                "shiftDate": "10.07.2026",
+                "shiftStartTime": "15:00",
+                "shiftEndTime": "23:00",
+                "coverFound": true,
+                "coverPersonName": "Ines Martins",
+                "coverPersonEmail": "ines.martins@amberfieldevents.com"
+            }
+        },
+        {
+            "emailText": "To: stephanie.cole@ironwillgym.com\nFrom: rokas.kazlauskas@ironwillgym.com\nSubject: Need coverage for 13.07.2026 06:00-14:00\n\nHi Stephanie,\n\nI need help getting coverage for my shift on 13.07.2026, 06:00-14:00. I have a doctor appointment at 11:15 and at first I wrote 07:00-15:00 by mistake, ignore that, the schedule is 06:00-14:00. Sorry for the scramble, but can you please help find someone?\n\nThanks,\nRokas Kazlauskas\nFront Desk Associate",
+            "groundTruth": {
+                "employeeName": "Rokas Kazlauskas",
+                "employeeEmail": "rokas.kazlauskas@ironwillgym.com",
+                "recipientName": "Stephanie Cole",
+                "recipientEmail": "stephanie.cole@ironwillgym.com",
+                "employeeRole": "Front Desk Associate",
+                "shiftDate": "13.07.2026",
+                "shiftStartTime": "06:00",
+                "shiftEndTime": "14:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: ops@skylineaviationcatering.com\nFrom: noemi.vargas@skylineaviationcatering.com\nSubject: Coverage arranged for 20.07.2026\n\nHello Ops team,\n\nJust sending this through to note that my shift on 20.07.2026 from 04:00-12:00 is covered. Paula Medina agreed to take it, so that part is sorted. I also have a family errand later and need to be out by then; there is a pickup at 13:30, not shift time. I first typed 05:00-13:00, sorry, wrong one - the correct shift is 04:00-12:00.\n\nThanks,\nNoemi Vargas\nCatering Assistant",
+            "groundTruth": {
+                "employeeName": "Noemi Vargas",
+                "employeeEmail": "noemi.vargas@skylineaviationcatering.com",
+                "recipientName": null,
+                "recipientEmail": "ops@skylineaviationcatering.com",
+                "employeeRole": "Catering Assistant",
+                "shiftDate": "20.07.2026",
+                "shiftStartTime": "04:00",
+                "shiftEndTime": "12:00",
+                "coverFound": true,
+                "coverPersonName": "Paula Medina",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: jason.kelly@brookstonepharmacy.com\nFrom: farah.osman@brookstonepharmacy.com\nSubject: Re: 16.07.2026 shift coverage confirmed\n\nHi Jason,\n\nQuick note that I already arranged coverage for my 16.07.2026 shift, 12:00-20:00. Hodan Ahmed agreed to cover it, and I copied her details here: hodan.ahmed@brookstonepharmacy.com. I have a personal appointment that day at 09:40, and I almost wrote 12:30-20:30, but that was me reading the rota wrong for a sec - the correct shift is 12:00-20:00.\n\nBest,\nFarah Osman\nPharmacy Technician",
+            "groundTruth": {
+                "employeeName": "Farah Osman",
+                "employeeEmail": "farah.osman@brookstonepharmacy.com",
+                "recipientName": "Jason Kelly",
+                "recipientEmail": "jason.kelly@brookstonepharmacy.com",
+                "employeeRole": "Pharmacy Technician",
+                "shiftDate": "16.07.2026",
+                "shiftStartTime": "12:00",
+                "shiftEndTime": "20:00",
+                "coverFound": true,
+                "coverPersonName": "Hodan Ahmed",
+                "coverPersonEmail": "hodan.ahmed@brookstonepharmacy.com"
+            }
+        },
+        {
+            "emailText": "To: staffing@harborpointstorage.com\nFrom: takeshi.ito@harborpointstorage.com\nSubject: Need coverage help for 14:30-22:30 on 06.07.2026\n\nHi Staffing team,\n\nCan you help me find coverage for my shift on 06.07.2026 from 14:30-22:30? I have to deal with a personal errand and need to leave for a train at 13:05, so I won't make it in. I mistakenly had 13:30-21:30 in my notes - that's wrong, the actual shift is 14:30-22:30.\n\nThanks,\nTakeshi Ito\nWarehouse Associate",
+            "groundTruth": {
+                "employeeName": "Takeshi Ito",
+                "employeeEmail": "takeshi.ito@harborpointstorage.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@harborpointstorage.com",
+                "employeeRole": "Warehouse Associate",
+                "shiftDate": "06.07.2026",
+                "shiftStartTime": "14:30",
+                "shiftEndTime": "22:30",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: brandon.fisher@rosewoodbistro.com\nFrom: lina.markovic@rosewoodbistro.com\nSubject: 17.07.2026 evening shift covered\n\nHi Brandon,\n\nJust confirming my shift on 17.07.2026, 16:00-23:00, is covered. Jelena Savic said yes and can take it, and her email is jelena.savic@rosewoodbistro.com. I have a childcare issue that evening and a pickup at 15:20, not related to the shift hours. I first wrote 15:00-22:00, sorry, that was wrong - correct is 16:00-23:00.\n\nThanks,\nLina Markovic\nServer",
+            "groundTruth": {
+                "employeeName": "Lina Markovic",
+                "employeeEmail": "lina.markovic@rosewoodbistro.com",
+                "recipientName": "Brandon Fisher",
+                "recipientEmail": "brandon.fisher@rosewoodbistro.com",
+                "employeeRole": "Server",
+                "shiftDate": "17.07.2026",
+                "shiftStartTime": "16:00",
+                "shiftEndTime": "23:00",
+                "coverFound": true,
+                "coverPersonName": "Jelena Savic",
+                "coverPersonEmail": "jelena.savic@rosewoodbistro.com"
+            }
+        },
+        {
+            "emailText": "To: management@primeguardservices.com\nFrom: abebe.bekele@primeguardservices.com\nSubject: Need coverage for 28.07.2026 night shift\n\nHi management team,\n\nI need help getting coverage for my shift on 28.07.2026, 22:30–06:30. I have a personal issue and also need to catch a train at 21:40, not shift time. I first wrote 23:00–07:00 by mistake, please ignore that — the correct hours are 22:30–06:30. Please let me know if someone can be assigned.\n\nAbebe Bekele\nSecurity Guard",
+            "groundTruth": {
+                "employeeName": "Abebe Bekele",
+                "employeeEmail": "abebe.bekele@primeguardservices.com",
+                "recipientName": null,
+                "recipientEmail": "management@primeguardservices.com",
+                "employeeRole": "Security Guard",
+                "shiftDate": "28.07.2026",
+                "shiftStartTime": "22:30",
+                "shiftEndTime": "06:30",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: victoria.long@seasideaquatics.com\nFrom: natalia.mendez@seasideaquatics.com\nSubject: Re: 18.07.2026 coverage update\n\nHi Victoria,\n\nJust sending this over quick — Daniela Fuentes agreed to cover my shift on 18.07.2026 from 10:00–18:00. I have a family thing later and a pickup at 19:15, so I arranged it ahead. I almost typed 09:00–17:00, sorry, that's wrong; the scheduled one is 10:00–18:00. Please mark Daniela Fuentes in for me. Thanks.\n\nNatalia Mendez\nLifeguard",
+            "groundTruth": {
+                "employeeName": "Natalia Mendez",
+                "employeeEmail": "natalia.mendez@seasideaquatics.com",
+                "recipientName": "Victoria Long",
+                "recipientEmail": "victoria.long@seasideaquatics.com",
+                "employeeRole": "Lifeguard",
+                "shiftDate": "18.07.2026",
+                "shiftStartTime": "10:00",
+                "shiftEndTime": "18:00",
+                "coverFound": true,
+                "coverPersonName": "Daniela Fuentes",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: hr@alpineautocare.com\nFrom: viktor.horvat@alpineautocare.com\nSubject: 15.07.2026 shift already covered\n\nHello HR,\n\nFor my 15.07.2026 shift, 08:00–17:00, I already found coverage. Marko Kovac agreed to take it, and you can reach him at marko.kovac@alpineautocare.com if needed. I have an appointment that morning, around 07:15, not related to the shift hours. I wrote 08:30–17:00 in my notes first, but that was my error — correct shift is 08:00–17:00.\n\nViktor Horvat\nAuto Service Technician",
+            "groundTruth": {
+                "employeeName": "Viktor Horvat",
+                "employeeEmail": "viktor.horvat@alpineautocare.com",
+                "recipientName": null,
+                "recipientEmail": "hr@alpineautocare.com",
+                "employeeRole": "Auto Service Technician",
+                "shiftDate": "15.07.2026",
+                "shiftStartTime": "08:00",
+                "shiftEndTime": "17:00",
+                "coverFound": true,
+                "coverPersonName": "Marko Kovac",
+                "coverPersonEmail": "marko.kovac@alpineautocare.com"
+            }
+        },
+        {
+            "emailText": "To: thomas.greene@meadowbrookschoolmeals.com\nFrom: ifeoma.eze@meadowbrookschoolmeals.com\nSubject: Shift coverage request for 09.07.2026\n\nHi Thomas,\n\nCan you please help me find coverage for my shift on 09.07.2026, 07:00–14:00. I have a personal matter to deal with and need to be somewhere by 06:20, so I won't make it in. I first mixed the hours up as 07:30–14:00, but that's wrong — the scheduled shift is 07:00–14:00. Sorry for the short notice.\n\nIfeoma Eze\nCafeteria Worker",
+            "groundTruth": {
+                "employeeName": "Ifeoma Eze",
+                "employeeEmail": "ifeoma.eze@meadowbrookschoolmeals.com",
+                "recipientName": "Thomas Greene",
+                "recipientEmail": "thomas.greene@meadowbrookschoolmeals.com",
+                "employeeRole": "Cafeteria Worker",
+                "shiftDate": "09.07.2026",
+                "shiftStartTime": "07:00",
+                "shiftEndTime": "14:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@northgatehardware.com\nFrom: bruno.lima@northgatehardware.com\nSubject: 21.07.2026 shift covered\n\nHi management team,\n\nMy shift on 21.07.2026 from 11:00–19:00 is covered already. Felipe Rocha said he can take it, and his email is felipe.rocha@northgatehardware.com. I have to handle a personal errand and need to be at an appointment at 09:30, not part of the shift. I accidentally told someone 12:00–19:00 earlier, but ignore that, the actual shift is 11:00–19:00.\n\nBruno Lima\nStore Associate",
+            "groundTruth": {
+                "employeeName": "Bruno Lima",
+                "employeeEmail": "bruno.lima@northgatehardware.com",
+                "recipientName": null,
+                "recipientEmail": "management@northgatehardware.com",
+                "employeeRole": "Store Associate",
+                "shiftDate": "21.07.2026",
+                "shiftStartTime": "11:00",
+                "shiftEndTime": "19:00",
+                "coverFound": true,
+                "coverPersonName": "Felipe Rocha",
+                "coverPersonEmail": "felipe.rocha@northgatehardware.com"
+            }
+        },
+        {
+            "emailText": "To: rebecca.holmes@silverlinecare.com\nFrom: meryem.aydin@silverlinecare.com\nSubject: Shift swap for 22.07.2026\n\nHi Rebecca,\n\nJust sending this through — for my shift on 22.07.2026, 19:00–07:00, Selin Demir has agreed to cover me. I had a family appointment at 15:30, and I first wrote 19:30–07:00 by mistake, sorry, but the correct shift is 19:00–07:00. Selin’s email is selin.demir@silverlinecare.com.\n\nThanks,\nMeryem Aydin\nNurse",
+            "groundTruth": {
+                "employeeName": "Meryem Aydin",
+                "employeeEmail": "meryem.aydin@silverlinecare.com",
+                "recipientName": "Rebecca Holmes",
+                "recipientEmail": "rebecca.holmes@silverlinecare.com",
+                "employeeRole": "Nurse",
+                "shiftDate": "22.07.2026",
+                "shiftStartTime": "19:00",
+                "shiftEndTime": "07:00",
+                "coverFound": true,
+                "coverPersonName": "Selin Demir",
+                "coverPersonEmail": "selin.demir@silverlinecare.com"
+            }
+        },
+        {
+            "emailText": "To: staffing@trailheadoutdoors.com\nFrom: andres.paredes@trailheadoutdoors.com\nSubject: Coverage request for 07.07.2026\n\nHi Staffing team,\n\nNeed help getting coverage for my shift on 07.07.2026, 10:00–18:00. I’ve got a personal appointment at 08:15 and I accidentally wrote 09:00–17:00 in my notes earlier — ignore that, the correct shift is 10:00–18:00. Please let me know if someone can pick it up.\n\nThanks,\nAndres Paredes\nStock Associate",
+            "groundTruth": {
+                "employeeName": "Andres Paredes",
+                "employeeEmail": "andres.paredes@trailheadoutdoors.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@trailheadoutdoors.com",
+                "employeeRole": "Stock Associate",
+                "shiftDate": "07.07.2026",
+                "shiftStartTime": "10:00",
+                "shiftEndTime": "18:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: patrick.howard@opalcitydental.com\nFrom: yara.saad@opalcitydental.com\nSubject: 19.07.2026 shift coverage\n\nHi Patrick,\n\nJust to confirm, for my shift on 19.07.2026 from 08:30–16:30, Mariam Ghaly agreed to cover me. I need to deal with a childcare issue that morning, and I almost typed 18.07.2026 first — that was my mistake, please ignore it. No other action needed from my side I think.\n\nBest,\nYara Saad\nDental Assistant",
+            "groundTruth": {
+                "employeeName": "Yara Saad",
+                "employeeEmail": "yara.saad@opalcitydental.com",
+                "recipientName": "Patrick Howard",
+                "recipientEmail": "patrick.howard@opalcitydental.com",
+                "employeeRole": "Dental Assistant",
+                "shiftDate": "19.07.2026",
+                "shiftStartTime": "08:30",
+                "shiftEndTime": "16:30",
+                "coverFound": true,
+                "coverPersonName": "Mariam Ghaly",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: ops@eastbridgecouriers.com\nFrom: filip.stojanovic@eastbridgecouriers.com\nSubject: Need cover for 06:00–14:00 shift\n\nHello Ops team,\n\nCan someone please help find coverage for my 25.07.2026 shift, 06:00–14:00? I’ve got a train at 05:20 and won’t make it in. I first looked at the rota and thought it said 07:00–15:00, but that was me reading it wrong — the actual shift is 06:00–14:00.\n\nFilip Stojanovic\nDelivery Driver",
+            "groundTruth": {
+                "employeeName": "Filip Stojanovic",
+                "employeeEmail": "filip.stojanovic@eastbridgecouriers.com",
+                "recipientName": null,
+                "recipientEmail": "ops@eastbridgecouriers.com",
+                "employeeRole": "Delivery Driver",
+                "shiftDate": "25.07.2026",
+                "shiftStartTime": "06:00",
+                "shiftEndTime": "14:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: scott.diaz@clearwaterwellness.com\nFrom: nadia.rahimi@clearwaterwellness.com\nSubject: 12.07.2026 coverage confirmed\n\nHi Scott,\n\nQuick one: Shabnam Hosseini agreed to cover my shift on 12.07.2026, 13:00–21:00. I have an errand I can’t move and a pickup at 11:45, and I first wrote 12:00–20:00 in my draft by accident, sorry — correct shift is 13:00–21:00. Her email is shabnam.hosseini@clearwaterwellness.com.\n\nNadia Rahimi\nSpa Attendant",
+            "groundTruth": {
+                "employeeName": "Nadia Rahimi",
+                "employeeEmail": "nadia.rahimi@clearwaterwellness.com",
+                "recipientName": "Scott Diaz",
+                "recipientEmail": "scott.diaz@clearwaterwellness.com",
+                "employeeRole": "Spa Attendant",
+                "shiftDate": "12.07.2026",
+                "shiftStartTime": "13:00",
+                "shiftEndTime": "21:00",
+                "coverFound": true,
+                "coverPersonName": "Shabnam Hosseini",
+                "coverPersonEmail": "shabnam.hosseini@clearwaterwellness.com"
+            }
+        },
+        {
+            "emailText": "To: hr@greenforkcanteen.com\nFrom: joao.mendes@greenforkcanteen.com\nSubject: Shift cover for 08.07.2026\n\nHi HR,\njust sending this over quick — I need my shift on 08.07.2026, 11:00–19:00, covered. Pedro Alves said yes and agreed to take it. I had first written 10:00–18:00 by mistake, ignore that, the correct one is 11:00–19:00. Also sorry, I have an appointment at 09:30 that day and things are a bit messy.\n\nThanks,\nJoao Mendes\nKitchen Assistant",
+            "groundTruth": {
+                "employeeName": "Joao Mendes",
+                "employeeEmail": "joao.mendes@greenforkcanteen.com",
+                "recipientName": null,
+                "recipientEmail": "hr@greenforkcanteen.com",
+                "employeeRole": "Kitchen Assistant",
+                "shiftDate": "08.07.2026",
+                "shiftStartTime": "11:00",
+                "shiftEndTime": "19:00",
+                "coverFound": true,
+                "coverPersonName": "Pedro Alves",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: caroline.west@stonepathlabs.com\nFrom: hana.lee@stonepathlabs.com\nSubject: Coverage request for 26.07.2026\n\nHi Caroline,\nI need some help finding coverage for my shift on 26.07.2026 from 09:00–17:00. I’m sorry for the short note. I’ve got a personal appointment at 08:15 and I don’t think I’ll be able to make the day work, and I haven’t been able to sort anything out myself yet.\n\nPlease let me know if there’s anything I should do on my side too.\n\nThanks,\nHana Lee\nLab Assistant",
+            "groundTruth": {
+                "employeeName": "Hana Lee",
+                "employeeEmail": "hana.lee@stonepathlabs.com",
+                "recipientName": "Caroline West",
+                "recipientEmail": "caroline.west@stonepathlabs.com",
+                "employeeRole": "Lab Assistant",
+                "shiftDate": "26.07.2026",
+                "shiftStartTime": "09:00",
+                "shiftEndTime": "17:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@urbanbloomflorist.com\nFrom: oksana.melnyk@urbanbloomflorist.com\nSubject: 14.07.2026 shift coverage arranged\n\nHello Management team,\nfor my shift on 14.07.2026, 08:00–16:00, I already found cover. Iryna Shevchenko agreed to take it, and her email is iryna.shevchenko@urbanbloomflorist.com. I had typed 15.07.2026 first — sorry, that was wrong, please use 14.07.2026. I’m dealing with a family errand that morning, so wanted to send this before I forgot.\n\nBest,\nOksana Melnyk\nFloral Designer",
+            "groundTruth": {
+                "employeeName": "Oksana Melnyk",
+                "employeeEmail": "oksana.melnyk@urbanbloomflorist.com",
+                "recipientName": null,
+                "recipientEmail": "management@urbanbloomflorist.com",
+                "employeeRole": "Floral Designer",
+                "shiftDate": "14.07.2026",
+                "shiftStartTime": "08:00",
+                "shiftEndTime": "16:00",
+                "coverFound": true,
+                "coverPersonName": "Iryna Shevchenko",
+                "coverPersonEmail": "iryna.shevchenko@urbanbloomflorist.com"
+            }
+        },
+        {
+            "emailText": "To: monica.barnes@ridgewaytransit.com\nFrom: kofi.asante@ridgewaytransit.com\nSubject: Need cover for 14:00–22:00 shift\n\nHi Monica,\ncan you please help me get coverage for my shift on 11.07.2026 from 14:00–22:00. I thought it was 13:00–21:00 for a second, but no, schedule shows 14:00–22:00. I’ve got a childcare pickup issue around 12:45 and I haven’t found anyone yet.\n\nSorry about the mess,\nKofi Asante\nTrain Station Attendant",
+            "groundTruth": {
+                "employeeName": "Kofi Asante",
+                "employeeEmail": "kofi.asante@ridgewaytransit.com",
+                "recipientName": "Monica Barnes",
+                "recipientEmail": "monica.barnes@ridgewaytransit.com",
+                "employeeRole": "Train Station Attendant",
+                "shiftDate": "11.07.2026",
+                "shiftStartTime": "14:00",
+                "shiftEndTime": "22:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: staffing@violetlaneboutique.com\nFrom: lucie.bernard@violetlaneboutique.com\nSubject: Re: 23.07.2026 coverage\n\nHi Staffing team,\njust confirming I found coverage for my shift on 23.07.2026, 12:00–20:00. Emma Laurent agreed to cover it, and her email is emma.laurent@violetlaneboutique.com. I wrote 22.07.2026 in my notes earlier, that was my mistake — the correct date is 23.07.2026. I’ve also got a dentist appointment at 10:20 that day, so thanks for updating the roster.\n\nRegards,\nLucie Bernard\nSales Associate",
+            "groundTruth": {
+                "employeeName": "Lucie Bernard",
+                "employeeEmail": "lucie.bernard@violetlaneboutique.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@violetlaneboutique.com",
+                "employeeRole": "Sales Associate",
+                "shiftDate": "23.07.2026",
+                "shiftStartTime": "12:00",
+                "shiftEndTime": "20:00",
+                "coverFound": true,
+                "coverPersonName": "Emma Laurent",
+                "coverPersonEmail": "emma.laurent@violetlaneboutique.com"
+            }
+        },
+        {
+            "emailText": "To: peter.lawson@harborviewitineraries.com\nFrom: rohan.kapoor@harborviewitineraries.com\nSubject: Shift cover for 17.07.2026\n\nHi Peter,\n\nNeed this putting through pls. For my shift on 17.07.2026, 09:00–17:00, Karan Malhotra said he can cover it and he agreed already. I had first written 08:00–16:00 by mistake—ignore that, the correct shift is 09:00–17:00. I also have an appointment at 18:30 so wanted to send this now before I forget.\n\nThanks,\nRohan Kapoor\nTravel Support Agent",
+            "groundTruth": {
+                "employeeName": "Rohan Kapoor",
+                "employeeEmail": "rohan.kapoor@harborviewitineraries.com",
+                "recipientName": "Peter Lawson",
+                "recipientEmail": "peter.lawson@harborviewitineraries.com",
+                "employeeRole": "Travel Support Agent",
+                "shiftDate": "17.07.2026",
+                "shiftStartTime": "09:00",
+                "shiftEndTime": "17:00",
+                "coverFound": true,
+                "coverPersonName": "Karan Malhotra",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: hr@goldenfieldlaundry.com\nFrom: marta.zielinska@goldenfieldlaundry.com\nSubject: 10.07.2026 shift coverage help\n\nHello HR,\n\nI need help getting coverage for my shift on 10.07.2026, 07:30–15:30. I can't make it in because of a personal appointment, and that appointment is at 09:15, so I won't be able to sort this myself before start time. I almost typed 07:00–15:00, sorry, that's wrong—the actual shift is 07:30–15:30.\n\nPlease let me know if someone can be assigned.\n\nMarta Zielinska\nLaundry Attendant",
+            "groundTruth": {
+                "employeeName": "Marta Zielinska",
+                "employeeEmail": "marta.zielinska@goldenfieldlaundry.com",
+                "recipientName": null,
+                "recipientEmail": "hr@goldenfieldlaundry.com",
+                "employeeRole": "Laundry Attendant",
+                "shiftDate": "10.07.2026",
+                "shiftStartTime": "07:30",
+                "shiftEndTime": "15:30",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: nicole.hart@crestlineelectronics.com\nFrom: omar.haddad@crestlineelectronics.com\nSubject: Re: 18.07.2026 06:00–14:00 coverage\n\nHi Nicole,\n\nJust sending this over so it's on record: Karim Nasser agreed to cover my shift on 18.07.2026 from 06:00–14:00. His email is karim.nasser@crestlineelectronics.com. I have a family errand that morning and a train at 05:10, so I needed to lock it in. I first noted 06:30–14:30 in my notes, but that was me mixing things up—the correct shift is 06:00–14:00.\n\nthx,\nOmar Haddad\nAssembly Technician",
+            "groundTruth": {
+                "employeeName": "Omar Haddad",
+                "employeeEmail": "omar.haddad@crestlineelectronics.com",
+                "recipientName": "Nicole Hart",
+                "recipientEmail": "nicole.hart@crestlineelectronics.com",
+                "employeeRole": "Assembly Technician",
+                "shiftDate": "18.07.2026",
+                "shiftStartTime": "06:00",
+                "shiftEndTime": "14:00",
+                "coverFound": true,
+                "coverPersonName": "Karim Nasser",
+                "coverPersonEmail": "karim.nasser@crestlineelectronics.com"
+            }
+        },
+        {
+            "emailText": "To: hr@suntrailpharmacy.com\nFrom: mateo.alvarez@suntrailpharmacy.com\nSubject: swap/coverage for 06.07.2026 09:00–17:00\n\nHi HR,\n\nNeed this put through for my shift on 06.07.2026, 09:00–17:00. I already found coverage — Lucia Romero agreed to take it. Her email is lucia.romero@suntrailpharmacy.com. Reason on my side is just a personal appointment at 11:30, so I won't make the day.\n\nPlease update it when you can.\n\nMateo Alvarez\nPharmacy Technician",
+            "groundTruth": {
+                "employeeName": "Mateo Alvarez",
+                "employeeEmail": "mateo.alvarez@suntrailpharmacy.com",
+                "recipientName": null,
+                "recipientEmail": "hr@suntrailpharmacy.com",
+                "employeeRole": "Pharmacy Technician",
+                "shiftDate": "06.07.2026",
+                "shiftStartTime": "09:00",
+                "shiftEndTime": "17:00",
+                "coverFound": true,
+                "coverPersonName": "Lucia Romero",
+                "coverPersonEmail": "lucia.romero@suntrailpharmacy.com"
+            }
+        },
+        {
+            "emailText": "To: noah.bennett@clearwavecontact.com\nFrom: priya.raman@clearwavecontact.com\nSubject: 20.07.2026 shift coverage help\n\nHi Noah,\n\nCan you help me get coverage for my shift on 20.07.2026 from 10:00–18:00? I haven't found anyone yet. I first wrote down 09:00–17:00, ignore that, I checked again and it's definitely 10:00–18:00.\n\nIt's for a personal reason and I also have a dentist appointment at 08:45 that day, so I'm trying to sort this out early. sorry for the messy note.\n\nPriya Raman\nCall Center Agent",
+            "groundTruth": {
+                "employeeName": "Priya Raman",
+                "employeeEmail": "priya.raman@clearwavecontact.com",
+                "recipientName": "Noah Bennett",
+                "recipientEmail": "noah.bennett@clearwavecontact.com",
+                "employeeRole": "Call Center Agent",
+                "shiftDate": "20.07.2026",
+                "shiftStartTime": "10:00",
+                "shiftEndTime": "18:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@redmaplehotel.com\nFrom: hiro.tanaka@redmaplehotel.com\nSubject: Re: 08.07.2026 reception shift\n\nHello Management team,\n\nJust sending this so it's on record: for 08.07.2026, 15:00–23:00, Kenji Sato has agreed to cover my shift. I had a family errand come up and also need to catch a train at 13:20, so I arranged it ahead.\n\nPlease mark the schedule accordingly. Thank you, どうぞよろしくお願いします.\n\nHiro Tanaka\nReceptionist",
+            "groundTruth": {
+                "employeeName": "Hiro Tanaka",
+                "employeeEmail": "hiro.tanaka@redmaplehotel.com",
+                "recipientName": null,
+                "recipientEmail": "management@redmaplehotel.com",
+                "employeeRole": "Receptionist",
+                "shiftDate": "08.07.2026",
+                "shiftStartTime": "15:00",
+                "shiftEndTime": "23:00",
+                "coverFound": true,
+                "coverPersonName": "Kenji Sato",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: jacob.reed@greenforgemanufacturing.com\nFrom: camila.ferreira@greenforgemanufacturing.com\nSubject: need coverage 16.07.2026\n\nHi Jacob,\n\nI need help finding coverage for my shift on 16.07.2026, 06:00–14:00. I haven't been able to line anyone up myself. Reason is personal stuff at home, and I wrote the time down wrong at first — not 07:00–15:00, that was my mistake, the actual shift is 06:00–14:00.\n\nIf you can help sort it, I'd appreciate it a lot.\n\nCamila Ferreira\nProduction Operator",
+            "groundTruth": {
+                "employeeName": "Camila Ferreira",
+                "employeeEmail": "camila.ferreira@greenforgemanufacturing.com",
+                "recipientName": "Jacob Reed",
+                "recipientEmail": "jacob.reed@greenforgemanufacturing.com",
+                "employeeRole": "Production Operator",
+                "shiftDate": "16.07.2026",
+                "shiftStartTime": "06:00",
+                "shiftEndTime": "14:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: staffing@willowbrookcare.com\nFrom: nikolai.petrov@willowbrookcare.com\nSubject: coverage arranged for 14.07.2026 night shift\n\nHi Staffing team,\n\nFor my shift on 14.07.2026 from 19:00–03:00, coverage is already arranged. Irina Volkova agreed to take it, and her email is irina.volkova@willowbrookcare.com. I need the change because of a migraine situation and an appointment at 16:10, so I handled it in advance.\n\nPlease update the roster when possible.\n\nNikolai Petrov\nNurse",
+            "groundTruth": {
+                "employeeName": "Nikolai Petrov",
+                "employeeEmail": "nikolai.petrov@willowbrookcare.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@willowbrookcare.com",
+                "employeeRole": "Nurse",
+                "shiftDate": "14.07.2026",
+                "shiftStartTime": "19:00",
+                "shiftEndTime": "03:00",
+                "coverFound": true,
+                "coverPersonName": "Irina Volkova",
+                "coverPersonEmail": "irina.volkova@willowbrookcare.com"
+            }
+        },
+        {
+            "emailText": "To: megan.scott@brightbasketretail.com\nFrom: fatima.zahra@brightbasketretail.com\nSubject: 10.07.2026 shift swap / coverage\n\nHi Megan,\n\nNeed to be off for my 10.07.2026 shift, 10:00-18:00 — sorry, thats wrong, schedule shows 11:00-19:00. I already asked Yasmin El Amrani and she said yes, she can cover it. Her email is yasmin.elamrani@brightbasketretail.com. I have a family appointment at 09:15 so I wanted to send this now.\n\nThanks,\nFatima Zahra\nStore Associate",
+            "groundTruth": {
+                "employeeName": "Fatima Zahra",
+                "employeeEmail": "fatima.zahra@brightbasketretail.com",
+                "recipientName": "Megan Scott",
+                "recipientEmail": "megan.scott@brightbasketretail.com",
+                "employeeRole": "Store Associate",
+                "shiftDate": "10.07.2026",
+                "shiftStartTime": "11:00",
+                "shiftEndTime": "19:00",
+                "coverFound": true,
+                "coverPersonName": "Yasmin El Amrani",
+                "coverPersonEmail": "yasmin.elamrani@brightbasketretail.com"
+            }
+        },
+        {
+            "emailText": "To: ops@ironridgefreight.com\nFrom: jonas.muller@ironridgefreight.com\nSubject: Coverage request for 22.07.2026\n\nHello Ops team,\n\nI need coverage for my shift on 22.07.2026 from 13:00-21:00. I havent been able to find anyone yet, so can you please help cover it or let me know who might be available? I have a dentist thing that day and the appointment is at 11:40, so I likely won't make it in properly.\n\nJonas Muller\nForklift Operator",
+            "groundTruth": {
+                "employeeName": "Jonas Muller",
+                "employeeEmail": "jonas.muller@ironridgefreight.com",
+                "recipientName": null,
+                "recipientEmail": "ops@ironridgefreight.com",
+                "employeeRole": "Forklift Operator",
+                "shiftDate": "22.07.2026",
+                "shiftStartTime": "13:00",
+                "shiftEndTime": "21:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: chloe.adams@seabreezehospitality.com\nFrom: leila.haddad@seabreezehospitality.com\nSubject: 16:00-23:00 on 13.07.2026\n\nHi Chloe,\n\nJust sending this quick before I forget. For my shift on 13.07.2026, 16:00-23:00, Nadia Mansour agreed to cover me already. I had first written 15:00-23:00 in my notes, ignore that, the roster is definitely 16:00-23:00. I also need to sort a pickup at 14:20 that afternoon, so thanks for updating it when you can.\n\nLeila Haddad\nServer",
+            "groundTruth": {
+                "employeeName": "Leila Haddad",
+                "employeeEmail": "leila.haddad@seabreezehospitality.com",
+                "recipientName": "Chloe Adams",
+                "recipientEmail": "chloe.adams@seabreezehospitality.com",
+                "employeeRole": "Server",
+                "shiftDate": "13.07.2026",
+                "shiftStartTime": "16:00",
+                "shiftEndTime": "23:00",
+                "coverFound": true,
+                "coverPersonName": "Nadia Mansour",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: hr@oaklinefacilities.com\nFrom: samuel.okoro@oaklinefacilities.com\nSubject: Shift coverage needed 17.07.2026\n\nHi HR,\n\nCan someone please help me get coverage for my shift on 17.07.2026 from 07:30-15:30? I havent found cover yet. I thought it started 08:00 before, my mistake, it is 07:30-15:30 on the rota. I have to deal with a personal errand early that morning and a bus issue around 06:10 too, so I'm asking now.\n\nRegards,\nSamuel Okoro\nCleaner",
+            "groundTruth": {
+                "employeeName": "Samuel Okoro",
+                "employeeEmail": "samuel.okoro@oaklinefacilities.com",
+                "recipientName": null,
+                "recipientEmail": "hr@oaklinefacilities.com",
+                "employeeRole": "Cleaner",
+                "shiftDate": "17.07.2026",
+                "shiftStartTime": "07:30",
+                "shiftEndTime": "15:30",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: ryan.cooper@swiftdropcouriers.com\nFrom: ana.silva@swiftdropcouriers.com\nSubject: 19.07.2026 coverage confirmed\n\nHi Ryan,\n\nFor my shift on 19.07.2026, 08:30-17:00, I already found cover. Beatriz Costa agreed to take it, and her email is beatriz.costa@swiftdropcouriers.com. I wrote 09:00-17:00 in a rush earlier, ignore that, the correct one is 08:30-17:00. I also have an appointment at 07:45 that morning.\n\nThanks,\nAna Silva\nDelivery Driver",
+            "groundTruth": {
+                "employeeName": "Ana Silva",
+                "employeeEmail": "ana.silva@swiftdropcouriers.com",
+                "recipientName": "Ryan Cooper",
+                "recipientEmail": "ryan.cooper@swiftdropcouriers.com",
+                "employeeRole": "Delivery Driver",
+                "shiftDate": "19.07.2026",
+                "shiftStartTime": "08:30",
+                "shiftEndTime": "17:00",
+                "coverFound": true,
+                "coverPersonName": "Beatriz Costa",
+                "coverPersonEmail": "beatriz.costa@swiftdropcouriers.com"
+            }
+        },
+        {
+            "emailText": "To: staffing@lakesidelabs.com\nFrom: mina.park@lakesidelabs.com\nSubject: swap/coverage for 15.07.2026\n\nHi Staffing team,\n\nI need to be off my 15.07.2026 shift, 09:00-17:30. I first wrote 08:00-16:30 by mistake, ignore that. Jisoo Choi already said yes and agreed to cover it for me. Sorry, I also have an appointment at 18:10 that day so I wanted to lock this in early.\n\nThanks,\nMina Park\nLab Assistant",
+            "groundTruth": {
+                "employeeName": "Mina Park",
+                "employeeEmail": "mina.park@lakesidelabs.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@lakesidelabs.com",
+                "employeeRole": "Lab Assistant",
+                "shiftDate": "15.07.2026",
+                "shiftStartTime": "09:00",
+                "shiftEndTime": "17:30",
+                "coverFound": true,
+                "coverPersonName": "Jisoo Choi",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: emily.turner@meadowgrainbakery.com\nFrom: tomas.novak@meadowgrainbakery.com\nSubject: 06.07.2026 morning shift coverage\n\nHi Emily,\n\nCan you pls help me get coverage for my shift on 06.07.2026 from 06:30 to 14:30? I have a family errand that morning and a train at 05:50, so I won't make it in. I almost typed 06:00-14:00, but that's wrong, the schedule shows 06:30-14:30.\n\nSorry for the hassle,\nTomas Novak\nBarista",
+            "groundTruth": {
+                "employeeName": "Tomas Novak",
+                "employeeEmail": "tomas.novak@meadowgrainbakery.com",
+                "recipientName": "Emily Turner",
+                "recipientEmail": "emily.turner@meadowgrainbakery.com",
+                "employeeRole": "Barista",
+                "shiftDate": "06.07.2026",
+                "shiftStartTime": "06:30",
+                "shiftEndTime": "14:30",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@copperleafdining.com\nFrom: rania.khalil@copperleafdining.com\nSubject: Coverage arranged for 24.07.2026\n\nHello management team,\n\nJust sending this over so it's on record: for my 24.07.2026 shift, 17:00-23:00, Salma Nasser agreed to cover me. Her email is salma.nasser@copperleafdining.com. I have a dentist thing at 14:20 that day and thought my shift was 16:00-22:00 for a second, but no, the correct one is 17:00-23:00.\n\nRania Khalil\nHost",
+            "groundTruth": {
+                "employeeName": "Rania Khalil",
+                "employeeEmail": "rania.khalil@copperleafdining.com",
+                "recipientName": null,
+                "recipientEmail": "management@copperleafdining.com",
+                "employeeRole": "Host",
+                "shiftDate": "24.07.2026",
+                "shiftStartTime": "17:00",
+                "shiftEndTime": "23:00",
+                "coverFound": true,
+                "coverPersonName": "Salma Nasser",
+                "coverPersonEmail": "salma.nasser@copperleafdining.com"
+            }
+        },
+        {
+            "emailText": "To: hannah.price@pinecrestgrocers.com\nFrom: diego.morales@pinecrestgrocers.com\nSubject: help covering 21.07.2026 05:00-13:00\n\nHi Hannah,\n\nI need help finding coverage for my 21.07.2026 shift, 05:00-13:00. I've got a personal thing and a pickup at 03:45, so that early start is not happening for me. I wrote 05:30-13:30 in my notes, which was wrong, sorry, the actual shift is 05:00-13:00.\n\nThanks,\nDiego Morales\nStock Clerk",
+            "groundTruth": {
+                "employeeName": "Diego Morales",
+                "employeeEmail": "diego.morales@pinecrestgrocers.com",
+                "recipientName": "Hannah Price",
+                "recipientEmail": "hannah.price@pinecrestgrocers.com",
+                "employeeRole": "Stock Clerk",
+                "shiftDate": "21.07.2026",
+                "shiftStartTime": "05:00",
+                "shiftEndTime": "13:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: ops@northstarairservices.com\nFrom: yuki.nakamura@northstarairservices.com\nSubject: 09.07.2026 coverage sorted\n\nHello Ops team,\n\nFor my 09.07.2026 shift from 04:30 to 12:30, coverage is already arranged. Haruto Watanabe agreed to take it, and his email is haruto.watanabe@northstarairservices.com. I have an early doctor appointment at 02:50, and I first mixed the shift up with 05:00-13:00, but that was my mistake.\n\nThanks,\nYuki Nakamura\nGround Crew Agent",
+            "groundTruth": {
+                "employeeName": "Yuki Nakamura",
+                "employeeEmail": "yuki.nakamura@northstarairservices.com",
+                "recipientName": null,
+                "recipientEmail": "ops@northstarairservices.com",
+                "employeeRole": "Ground Crew Agent",
+                "shiftDate": "09.07.2026",
+                "shiftStartTime": "04:30",
+                "shiftEndTime": "12:30",
+                "coverFound": true,
+                "coverPersonName": "Haruto Watanabe",
+                "coverPersonEmail": "haruto.watanabe@northstarairservices.com"
+            }
+        },
+        {
+            "emailText": "To: liam.foster@riverstoneclinic.com\nFrom: amara.mensah@riverstoneclinic.com\nSubject: Need coverage for 23.07.2026 shift\n\nHi Liam,\n\nI need help getting coverage for my shift on 23.07.2026, 08:00–16:00. I’ve got a personal appointment at 10:30 and can’t make it in. I first typed 09:00–17:00 by mistake, ignore that — the correct shift is 08:00–16:00. Can you please see if someone can cover me?\n\nThanks,\nAmara Mensah\nMedical Receptionist",
+            "groundTruth": {
+                "employeeName": "Amara Mensah",
+                "employeeEmail": "amara.mensah@riverstoneclinic.com",
+                "recipientName": "Liam Foster",
+                "recipientEmail": "liam.foster@riverstoneclinic.com",
+                "employeeRole": "Medical Receptionist",
+                "shiftDate": "23.07.2026",
+                "shiftStartTime": "08:00",
+                "shiftEndTime": "16:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: hr@everfieldfarms.com\nFrom: gabriel.sousa@everfieldfarms.com\nSubject: Coverage arranged for 07.07.2026\n\nHello HR,\n\nJust sending this over because I won’t be able to work my shift on 07.07.2026 from 07:00–15:00. I have a family errand and need to leave early in the day, plus a bus at 06:20, so I already checked around. Tiago Pereira agreed to cover the shift for me, so that part is sorted.\n\nRegards,\nGabriel Sousa\nPacking Associate",
+            "groundTruth": {
+                "employeeName": "Gabriel Sousa",
+                "employeeEmail": "gabriel.sousa@everfieldfarms.com",
+                "recipientName": null,
+                "recipientEmail": "hr@everfieldfarms.com",
+                "employeeRole": "Packing Associate",
+                "shiftDate": "07.07.2026",
+                "shiftStartTime": "07:00",
+                "shiftEndTime": "15:00",
+                "coverFound": true,
+                "coverPersonName": "Tiago Pereira",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: sophie.ward@blueharborresort.com\nFrom: elena.popescu@blueharborresort.com\nSubject: Re: 18.07.2026 coverage\n\nHi Sophie,\n\nFor my shift on 18.07.2026, 09:00–17:00, I already found coverage. I had mixed it up with 10:00–18:00 for a second, sorry, that was wrong. Ioana Ionescu has agreed to take it, and you can reach her at ioana.ionescu@blueharborresort.com if you need to confirm anything.\n\nThanks,\nElena Popescu\nHousekeeper",
+            "groundTruth": {
+                "employeeName": "Elena Popescu",
+                "employeeEmail": "elena.popescu@blueharborresort.com",
+                "recipientName": "Sophie Ward",
+                "recipientEmail": "sophie.ward@blueharborresort.com",
+                "employeeRole": "Housekeeper",
+                "shiftDate": "18.07.2026",
+                "shiftStartTime": "09:00",
+                "shiftEndTime": "17:00",
+                "coverFound": true,
+                "coverPersonName": "Ioana Ionescu",
+                "coverPersonEmail": "ioana.ionescu@blueharborresort.com"
+            }
+        },
+        {
+            "emailText": "To: management@granitepeakstorage.com\nFrom: kwame.boateng@granitepeakstorage.com\nSubject: 25.07.2026 shift coverage request\n\nHi Management team,\n\nNeed some help here — I can’t cover my shift on 25.07.2026 from 14:00–22:00. I’ve got a childcare issue and a pickup at 13:15, so I won’t be able to make it. Please let me know if someone else can be assigned, because I haven’t been able to sort it out myself.\n\nKwame Boateng\nWarehouse Associate",
+            "groundTruth": {
+                "employeeName": "Kwame Boateng",
+                "employeeEmail": "kwame.boateng@granitepeakstorage.com",
+                "recipientName": null,
+                "recipientEmail": "management@granitepeakstorage.com",
+                "employeeRole": "Warehouse Associate",
+                "shiftDate": "25.07.2026",
+                "shiftStartTime": "14:00",
+                "shiftEndTime": "22:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: nathan.bell@sunmeadowcafe.com\nFrom: isabella.rossi@sunmeadowcafe.com\nSubject: Shift on 11.07.2026 covered\n\nHi Nathan,\n\nI’m writing about my shift on 11.07.2026, 07:00–15:00. I’ve got an early doctor visit at 06:15, but it’s okay because Giulia Bianchi agreed to cover for me. Her email is giulia.bianchi@sunmeadowcafe.com if you want to note it down or confirm with her directly.\n\nThanks,\nIsabella Rossi\nBarista",
+            "groundTruth": {
+                "employeeName": "Isabella Rossi",
+                "employeeEmail": "isabella.rossi@sunmeadowcafe.com",
+                "recipientName": "Nathan Bell",
+                "recipientEmail": "nathan.bell@sunmeadowcafe.com",
+                "employeeRole": "Barista",
+                "shiftDate": "11.07.2026",
+                "shiftStartTime": "07:00",
+                "shiftEndTime": "15:00",
+                "coverFound": true,
+                "coverPersonName": "Giulia Bianchi",
+                "coverPersonEmail": "giulia.bianchi@sunmeadowcafe.com"
+            }
+        },
+        {
+            "emailText": "To: staffing@metrocleanservices.com\nFrom: chen.wei@metrocleanservices.com\nSubject: Need coverage for 12.07.2026 evening shift\n\nHi Staffing team,\n\nI need help getting my shift covered on 12.07.2026, 18:00-23:00. I have a personal appointment at 16:45 and I won't make it in. I first wrote 17:00-22:00, sorry, that's wrong — the actual shift is 18:00-23:00. Please let me know if someone can take it.\n\nChen Wei\nCleaner",
+            "groundTruth": {
+                "employeeName": "Chen Wei",
+                "employeeEmail": "chen.wei@metrocleanservices.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@metrocleanservices.com",
+                "employeeRole": "Cleaner",
+                "shiftDate": "12.07.2026",
+                "shiftStartTime": "18:00",
+                "shiftEndTime": "23:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: owen.murphy@starlitecinemas.com\nFrom: valentina.cruz@starlitecinemas.com\nSubject: Re: 08.07.2026 shift coverage sorted\n\nHi Owen,\n\nJust letting you know my shift on 08.07.2026 from 16:30 to 23:30 is covered. Daniela Rojas agreed to take it for me, so that part is sorted already. I need to be at a family pickup at 15:50, and at first I mixed the shift up with 15:30-22:30, ignore that, the correct one is 16:30-23:30.\n\nThanks,\nValentina Cruz\nUsher",
+            "groundTruth": {
+                "employeeName": "Valentina Cruz",
+                "employeeEmail": "valentina.cruz@starlitecinemas.com",
+                "recipientName": "Owen Murphy",
+                "recipientEmail": "owen.murphy@starlitecinemas.com",
+                "employeeRole": "Usher",
+                "shiftDate": "08.07.2026",
+                "shiftStartTime": "16:30",
+                "shiftEndTime": "23:30",
+                "coverFound": true,
+                "coverPersonName": "Daniela Rojas",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: hr@foxglovepharma.com\nFrom: arjun.mehta@foxglovepharma.com\nSubject: Coverage arranged for 26.07.2026\n\nHello HR,\n\nFor my shift on 26.07.2026, 10:00-18:00, coverage has already been arranged. Neha Kapoor agreed to cover it, and her email is neha.kapoor@foxglovepharma.com. I have a clinic appointment at 08:20 that day and it may run long. I accidentally noted 09:00-17:00 earlier, but that's wrong — the scheduled shift is 10:00-18:00.\n\nArjun Mehta\nLab Assistant",
+            "groundTruth": {
+                "employeeName": "Arjun Mehta",
+                "employeeEmail": "arjun.mehta@foxglovepharma.com",
+                "recipientName": null,
+                "recipientEmail": "hr@foxglovepharma.com",
+                "employeeRole": "Lab Assistant",
+                "shiftDate": "26.07.2026",
+                "shiftStartTime": "10:00",
+                "shiftEndTime": "18:00",
+                "coverFound": true,
+                "coverPersonName": "Neha Kapoor",
+                "coverPersonEmail": "neha.kapoor@foxglovepharma.com"
+            }
+        },
+        {
+            "emailText": "To: benjamin.hayes@urbanforkkitchen.com\nFrom: milica.jovanovic@urbanforkkitchen.com\nSubject: 14.07.2026 shift - need someone to cover\n\nHi Benjamin,\n\nCan you please help me find coverage for my shift on 14.07.2026, 15:00-23:00. I've got a personal errand I can't move, plus I need to leave for a bus at 13:40. I had typed 14:00-22:00 in my notes, my mistake, the actual shift is 15:00-23:00. Sorry for the mess, just need help getting it covered.\n\nMilica Jovanovic\nLine Cook",
+            "groundTruth": {
+                "employeeName": "Milica Jovanovic",
+                "employeeEmail": "milica.jovanovic@urbanforkkitchen.com",
+                "recipientName": "Benjamin Hayes",
+                "recipientEmail": "benjamin.hayes@urbanforkkitchen.com",
+                "employeeRole": "Line Cook",
+                "shiftDate": "14.07.2026",
+                "shiftStartTime": "15:00",
+                "shiftEndTime": "23:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: ops@highlandtransit.com\nFrom: ahmed.elsayed@highlandtransit.com\nSubject: FW: 10.07.2026 coverage confirmed\n\nHello Ops team,\n\nFor my 10.07.2026 shift, 05:30-13:30, I already found coverage. Omar Farouk agreed to take it, and his email is omar.farouk@highlandtransit.com. I have to deal with a home issue that morning and a plumber is due at 04:50. I wrote 06:00-14:00 on a scrap note before, but that's wrong — the proper shift is 05:30-13:30.\n\nAhmed El Sayed\nBus Driver",
+            "groundTruth": {
+                "employeeName": "Ahmed El Sayed",
+                "employeeEmail": "ahmed.elsayed@highlandtransit.com",
+                "recipientName": null,
+                "recipientEmail": "ops@highlandtransit.com",
+                "employeeRole": "Bus Driver",
+                "shiftDate": "10.07.2026",
+                "shiftStartTime": "05:30",
+                "shiftEndTime": "13:30",
+                "coverFound": true,
+                "coverPersonName": "Omar Farouk",
+                "coverPersonEmail": "omar.farouk@highlandtransit.com"
+            }
+        },
+        {
+            "emailText": "To: rachel.evans@mapleleafschools.com\nFrom: luciana.gomez@mapleleafschools.com\nSubject: Need coverage for 20.07.2026 shift\n\nHi Rachel,\n\nI need help getting coverage for my shift on 20.07.2026, 08:00–15:00. I have a family appointment that morning at 07:30, and I first wrote down 08:30–15:00 by mistake — sorry, the roster shows 08:00–15:00. I haven't found anyone yet, so could you please help arrange cover?\n\nThanks,\nLuciana Gomez\nTeaching Assistant",
+            "groundTruth": {
+                "employeeName": "Luciana Gomez",
+                "employeeEmail": "luciana.gomez@mapleleafschools.com",
+                "recipientName": "Rachel Evans",
+                "recipientEmail": "rachel.evans@mapleleafschools.com",
+                "employeeRole": "Teaching Assistant",
+                "shiftDate": "20.07.2026",
+                "shiftStartTime": "08:00",
+                "shiftEndTime": "15:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@nightwatchpatrol.com\nFrom: bongani.maseko@nightwatchpatrol.com\nSubject: Coverage confirmed for 16.07.2026\n\nHello Management team,\n\nJust sending this through to confirm that my shift for 16.07.2026 from 23:00–07:00 is covered. Themba Nkosi agreed to take it for me. I have a train to catch at 21:10, so I sorted it out early. I had the date as 15.07.2026 in my notes for a second, ignore that — it is 16.07.2026.\n\nRegards,\nBongani Maseko\nSecurity Guard",
+            "groundTruth": {
+                "employeeName": "Bongani Maseko",
+                "employeeEmail": "bongani.maseko@nightwatchpatrol.com",
+                "recipientName": null,
+                "recipientEmail": "management@nightwatchpatrol.com",
+                "employeeRole": "Security Guard",
+                "shiftDate": "16.07.2026",
+                "shiftStartTime": "23:00",
+                "shiftEndTime": "07:00",
+                "coverFound": true,
+                "coverPersonName": "Themba Nkosi",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: claire.morgan@harvestmoonmarket.com\nFrom: emi.kobayashi@harvestmoonmarket.com\nSubject: 13.07.2026 shift covered\n\nHi Claire,\n\nFor my 13.07.2026 shift, 13:00–21:00, I already arranged coverage. Aiko Yamamoto agreed to take it, and you can reach her at aiko.yamamoto@harvestmoonmarket.com if needed. I have a dentist appointment at 10:45 that day, and I almost typed 12:00–20:00 here, but that's wrong — the actual shift is 13:00–21:00.\n\nThanks,\nEmi Kobayashi\nCashier",
+            "groundTruth": {
+                "employeeName": "Emi Kobayashi",
+                "employeeEmail": "emi.kobayashi@harvestmoonmarket.com",
+                "recipientName": "Claire Morgan",
+                "recipientEmail": "claire.morgan@harvestmoonmarket.com",
+                "employeeRole": "Cashier",
+                "shiftDate": "13.07.2026",
+                "shiftStartTime": "13:00",
+                "shiftEndTime": "21:00",
+                "coverFound": true,
+                "coverPersonName": "Aiko Yamamoto",
+                "coverPersonEmail": "aiko.yamamoto@harvestmoonmarket.com"
+            }
+        },
+        {
+            "emailText": "To: staffing@stonebridgemedical.com\nFrom: petar.dimitrov@stonebridgemedical.com\nSubject: Coverage request for 17.07.2026\n\nHi Staffing team,\n\nCan you please help me find coverage for my shift on 17.07.2026, 11:00–19:00. I have to deal with a personal errand that came up, plus a pickup at 09:20, so I won't make it in. I wrote 10:00–18:00 in my notebook earlier, that was me mixing days up — the correct one is 11:00–19:00.\n\nPetar Dimitrov\nOrderly",
+            "groundTruth": {
+                "employeeName": "Petar Dimitrov",
+                "employeeEmail": "petar.dimitrov@stonebridgemedical.com",
+                "recipientName": null,
+                "recipientEmail": "staffing@stonebridgemedical.com",
+                "employeeRole": "Orderly",
+                "shiftDate": "17.07.2026",
+                "shiftStartTime": "11:00",
+                "shiftEndTime": "19:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: adam.richardson@cypresslanehotel.com\nFrom: noura.benali@cypresslanehotel.com\nSubject: Shift cover arranged for 06.07.2026\n\nHi Adam,\n\nJust to let you know, my shift on 06.07.2026 from 14:00–22:00 is covered. Lina Cherif agreed to work it for me, and her email is lina.cherif@cypresslanehotel.com. I have a migraine and an appointment at 11:15, so I wanted to send this now. I nearly put 15:00–22:00, sorry, but the correct shift is 14:00–22:00.\n\nBest,\nNoura Benali\nReceptionist",
+            "groundTruth": {
+                "employeeName": "Noura Benali",
+                "employeeEmail": "noura.benali@cypresslanehotel.com",
+                "recipientName": "Adam Richardson",
+                "recipientEmail": "adam.richardson@cypresslanehotel.com",
+                "employeeRole": "Receptionist",
+                "shiftDate": "06.07.2026",
+                "shiftStartTime": "14:00",
+                "shiftEndTime": "22:00",
+                "coverFound": true,
+                "coverPersonName": "Lina Cherif",
+                "coverPersonEmail": "lina.cherif@cypresslanehotel.com"
+            }
+        },
+        {
+            "emailText": "To: hr@westharborfoods.com\nFrom: rafael.duarte@westharborfoods.com\nSubject: Coverage request for 19.07.2026 08:00-16:00\n\nHello HR,\n\nI need help getting coverage for my shift on 19.07.2026, 08:00-16:00. I first wrote 09:00-17:00 by mistake—ignore that, the schedule is 08:00-16:00. I’ve got a family appointment at 10:30 and can’t make it, so please let me know if someone can be assigned.\n\nThanks,\nRafael Duarte\nPrep Cook",
+            "groundTruth": {
+                "employeeName": "Rafael Duarte",
+                "employeeEmail": "rafael.duarte@westharborfoods.com",
+                "recipientName": null,
+                "recipientEmail": "hr@westharborfoods.com",
+                "employeeRole": "Prep Cook",
+                "shiftDate": "19.07.2026",
+                "shiftStartTime": "08:00",
+                "shiftEndTime": "16:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: julia.simmons@peaklineoutfitters.com\nFrom: anika.desai@peaklineoutfitters.com\nSubject: 15/07 shift coverage\n\nHi Julia,\n\nFor my 15/07/2026 shift from 10:00-18:00, I already arranged coverage with Riya Shah and she agreed to take it. I had a quick dentist appointment at 08:15 that day and thought my shift was 09:00-17:00 for a sec, but no, it’s the 10:00-18:00 one. Just sending this through so it’s noted.\n\nBest,\nAnika Desai\nStore Associate",
+            "groundTruth": {
+                "employeeName": "Anika Desai",
+                "employeeEmail": "anika.desai@peaklineoutfitters.com",
+                "recipientName": "Julia Simmons",
+                "recipientEmail": "julia.simmons@peaklineoutfitters.com",
+                "employeeRole": "Store Associate",
+                "shiftDate": "15.07.2026",
+                "shiftStartTime": "10:00",
+                "shiftEndTime": "18:00",
+                "coverFound": true,
+                "coverPersonName": "Riya Shah",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: ops@freshpathdistribution.com\nFrom: mateusz.kowalski@freshpathdistribution.com\nSubject: Re: 21.07.2026 night shift covered\n\nHi Operations team,\n\nJust confirming my shift on 21.07.2026 from 21:00-05:00 is covered. Piotr Nowak agreed to take it, and I’ve copied his address here for reference: piotr.nowak@freshpathdistribution.com. I also have a train at 19:40, so that helps a lot. I accidentally checked the board like it was 20:00-04:00, but that was my mistake.\n\nThanks,\nMateusz Kowalski\nForklift Operator",
+            "groundTruth": {
+                "employeeName": "Mateusz Kowalski",
+                "employeeEmail": "mateusz.kowalski@freshpathdistribution.com",
+                "recipientName": null,
+                "recipientEmail": "ops@freshpathdistribution.com",
+                "employeeRole": "Forklift Operator",
+                "shiftDate": "21.07.2026",
+                "shiftStartTime": "21:00",
+                "shiftEndTime": "05:00",
+                "coverFound": true,
+                "coverPersonName": "Piotr Nowak",
+                "coverPersonEmail": "piotr.nowak@freshpathdistribution.com"
+            }
+        },
+        {
+            "emailText": "To: michael.ross@northwindeldercare.com\nFrom: sara.johansson@northwindeldercare.com\nSubject: Need cover for 09.07.2026\n\nHi Michael,\n\nCould you please help find coverage for my shift on 09.07.2026, 07:00-15:00. I put 06:00-14:00 in my notes earlier, sorry, that was wrong—the roster shows 07:00-15:00. I’ve got a personal appointment at 16:20 and some things around it got messy, so I won’t be able to work it.\n\nTakk,\nSara Johansson\nCare Assistant",
+            "groundTruth": {
+                "employeeName": "Sara Johansson",
+                "employeeEmail": "sara.johansson@northwindeldercare.com",
+                "recipientName": "Michael Ross",
+                "recipientEmail": "michael.ross@northwindeldercare.com",
+                "employeeRole": "Care Assistant",
+                "shiftDate": "09.07.2026",
+                "shiftStartTime": "07:00",
+                "shiftEndTime": "15:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: management@brighttrailcouriers.com\nFrom: luis.herrera@brighttrailcouriers.com\nSubject: 27.07.2026 coverage arranged\n\nHello Management,\n\nMy shift on 27.07.2026 from 09:00-17:30 is covered. Carlos Mendez agreed to take it, and his email is carlos.mendez@brighttrailcouriers.com. I’ve got a pickup to handle at 18:10, and I first typed 08:00-16:30 here—sorry, wrong shift, please disregard that part. Just updating the mailbox. Gracias,\n\nLuis Herrera\nDelivery Driver",
+            "groundTruth": {
+                "employeeName": "Luis Herrera",
+                "employeeEmail": "luis.herrera@brighttrailcouriers.com",
+                "recipientName": null,
+                "recipientEmail": "management@brighttrailcouriers.com",
+                "employeeRole": "Delivery Driver",
+                "shiftDate": "27.07.2026",
+                "shiftStartTime": "09:00",
+                "shiftEndTime": "17:30",
+                "coverFound": true,
+                "coverPersonName": "Carlos Mendez",
+                "coverPersonEmail": "carlos.mendez@brighttrailcouriers.com"
+            }
+        },
+        {
+            "emailText": "To: lauren.perry@crestviewdiagnostics.com\nFrom: zainab.yusuf@crestviewdiagnostics.com\nSubject: shift swap for 08.07.2026\n\nHi Lauren,\n\nNeed this logged please. For my 08.07.2026 shift, 06:00–14:00, Halima Bello already agreed to cover it. I have a clinic appointment at 15:30 after, and I first wrote down 07:00–15:00 by mistake—ignore that, the correct one is 06:00–14:00.\n\nThanks,\nZainab Yusuf\nPhlebotomist",
+            "groundTruth": {
+                "employeeName": "Zainab Yusuf",
+                "employeeEmail": "zainab.yusuf@crestviewdiagnostics.com",
+                "recipientName": "Lauren Perry",
+                "recipientEmail": "lauren.perry@crestviewdiagnostics.com",
+                "employeeRole": "Phlebotomist",
+                "shiftDate": "08.07.2026",
+                "shiftStartTime": "06:00",
+                "shiftEndTime": "14:00",
+                "coverFound": true,
+                "coverPersonName": "Halima Bello",
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: hr@riverbendbrew.com\nFrom: javier.ortega@riverbendbrew.com\nSubject: Coverage request for 18.07.2026\n\nHello HR,\n\nI need help finding coverage for my shift on 18.07.2026, 17:00–01:00. Sorry, bit of a mess on my end, I have a family thing and also a train at 16:10, so I won’t make it. I almost typed 16:00–00:00 there, but that was me reading the rota wrong, please use 17:00–01:00.\n\nGracias,\nJavier Ortega\nBartender",
+            "groundTruth": {
+                "employeeName": "Javier Ortega",
+                "employeeEmail": "javier.ortega@riverbendbrew.com",
+                "recipientName": null,
+                "recipientEmail": "hr@riverbendbrew.com",
+                "employeeRole": "Bartender",
+                "shiftDate": "18.07.2026",
+                "shiftStartTime": "17:00",
+                "shiftEndTime": "01:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: dylan.hughes@greenhollowfloral.com\nFrom: ayumi.sato@greenhollowfloral.com\nSubject: 22.07.2026 coverage confirmed\n\nHi Dylan,\n\nJust sending this over so it’s on record. For 22.07.2026, my shift is 09:30–17:30 and Mai Suzuki has agreed to cover it. Her email is mai.suzuki@greenhollowfloral.com. I need to be away for a personal errand, and I also have an appointment at 18:15, so I wanted to sort it early.\n\nThank you,\nAyumi Sato\nFlorist Assistant",
+            "groundTruth": {
+                "employeeName": "Ayumi Sato",
+                "employeeEmail": "ayumi.sato@greenhollowfloral.com",
+                "recipientName": "Dylan Hughes",
+                "recipientEmail": "dylan.hughes@greenhollowfloral.com",
+                "employeeRole": "Florist Assistant",
+                "shiftDate": "22.07.2026",
+                "shiftStartTime": "09:30",
+                "shiftEndTime": "17:30",
+                "coverFound": true,
+                "coverPersonName": "Mai Suzuki",
+                "coverPersonEmail": "mai.suzuki@greenhollowfloral.com"
+            }
+        },
+        {
+            "emailText": "To: management@silveroakprint.com\nFrom: katarzyna.nowak@silveroakprint.com\nSubject: Request for cover 07.07.2026\n\nHi Management team,\n\nCan someone please help arrange coverage for my 07.07.2026 shift, 12:00–20:00. I have a dentist appointment and honestly I’m still trying to sort the day out; the appointment itself is at 10:45. I first noted the shift as 13:00–21:00, that was wrong from my side, correct time is 12:00–20:00.\n\nRegards,\nKatarzyna Nowak\nProduction Operator",
+            "groundTruth": {
+                "employeeName": "Katarzyna Nowak",
+                "employeeEmail": "katarzyna.nowak@silveroakprint.com",
+                "recipientName": null,
+                "recipientEmail": "management@silveroakprint.com",
+                "employeeRole": "Production Operator",
+                "shiftDate": "07.07.2026",
+                "shiftStartTime": "12:00",
+                "shiftEndTime": "20:00",
+                "coverFound": false,
+                "coverPersonName": null,
+                "coverPersonEmail": null
+            }
+        },
+        {
+            "emailText": "To: erin.wallace@lighthousecall.com\nFrom: tariq.rahman@lighthousecall.com\nSubject: Re: 23.07.2026 shift covered\n\nHi Erin,\n\nQuick one — my shift on 23.07.2026 is 11:00–19:00, and Imran Ali agreed to cover it. His email is imran.ali@lighthousecall.com. I’ve got a childcare issue that afternoon, plus a pickup at 20:00, so I wanted to confirm this now. I nearly wrote 10:00–18:00 from memory, but that was wrong, schedule shows 11:00–19:00.\n\nBest,\nTariq Rahman\nCall Center Agent",
+            "groundTruth": {
+                "employeeName": "Tariq Rahman",
+                "employeeEmail": "tariq.rahman@lighthousecall.com",
+                "recipientName": "Erin Wallace",
+                "recipientEmail": "erin.wallace@lighthousecall.com",
+                "employeeRole": "Call Center Agent",
+                "shiftDate": "23.07.2026",
+                "shiftStartTime": "11:00",
+                "shiftEndTime": "19:00",
+                "coverFound": true,
+                "coverPersonName": "Imran Ali",
+                "coverPersonEmail": "imran.ali@lighthousecall.com"
+            }
+        }
+    ],
+    "configs": {
+        "gt": {
+            "tier_id": "config_short_messy",
+            "tier_name": "Short Messy Configuration",
+            "general": {
+                "base_date": "05.07.2026",
+                "name_diversity": 1,
+                "p_recipient_name_null": 0.5,
+                "p_sender_name_null": 0,
+                "number_of_jsons": 70,
+                "output_format": 0
+            },
+            "scenario": {
+                "pCoverFound": 0.55,
+                "pCoverEmailProvided": 0.65,
+                "pOvernightShift": 0.08
+            }
+        },
+        "json_message": {
+            "general": {
+                "e_tone": 4,
+                "e_length": 1,
+                "e_structure": 3,
+                "p_noise": 1,
+                "p_signature": 1,
+                "output_format": "json",
+                "language": "English"
+            },
+            "scenario": {}
+        }
+    }
+}

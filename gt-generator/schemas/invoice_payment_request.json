@@ -1,0 +1,193 @@
+{
+  "title": "invoice_payment_request_batch",
+  "description": "Schema defining a batch of invoice/payment request scenarios (vendor to customer) with explicit invoice details, VAT treatment, totals, overdue status, optional late fees, and explicit payment instructions.",
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "description": "List of invoice/payment request objects.",
+      "items": {
+        "title": "invoice_payment_request",
+        "description": "Schema defining a vendor-to-customer invoice/payment email scenario, including one or multiple invoices and explicit payment details.",
+        "type": "object",
+        "properties": {
+          "vendor": {
+            "type": "object",
+            "description": "Vendor/supplier sending the invoice email.",
+            "properties": {
+              "vendorName": {
+                "type": "string",
+                "description": "Vendor company name."
+              },
+              "vendorEmail": {
+                "type": "string",
+                "description": "Vendor sender email address.",
+                "format": "email"
+              }
+            },
+            "required": ["vendorName", "vendorEmail"],
+            "additionalProperties": false
+          },
+          "customer": {
+            "type": "object",
+            "description": "Customer/recipient information.",
+            "properties": {
+              "customerCompany": {
+                "type": "string",
+                "description": "Customer company name (must be used verbatim in email)."
+              },
+              "recipientName": {
+                "type": ["string", "null"],
+                "description": "Recipient contact name, or null if addressed to a department mailbox."
+              },
+              "recipientEmail": {
+                "type": "string",
+                "description": "Recipient email address.",
+                "format": "email"
+              }
+            },
+            "required": ["customerCompany", "recipientName", "recipientEmail"],
+            "additionalProperties": false
+          },
+          "paymentDetails": {
+            "type": "object",
+            "description": "Payment instructions included in the email (bank transfer, portal, or both).",
+            "properties": {
+              "paymentMethod": {
+                "type": "string",
+                "description": "Which payment channel(s) are provided.",
+                "enum": ["bank_transfer", "payment_portal", "both"]
+              },
+              "bankDetails": {
+                "type": ["object", "null"],
+                "description": "Bank details if provided; otherwise null.",
+                "properties": {
+                  "accountHolder": {
+                    "type": "string",
+                    "description": "Account holder name."
+                  },
+                  "bankName": {
+                    "type": "string",
+                    "description": "Bank name."
+                  },
+                  "iban": {
+                    "type": "string",
+                    "description": "IBAN."
+                  },
+                  "bic": {
+                    "type": "string",
+                    "description": "BIC/SWIFT."
+                  }
+                },
+                "required": ["accountHolder", "bankName", "iban", "bic"],
+                "additionalProperties": false
+              },
+              "paymentPortalUrl": {
+                "type": ["string", "null"],
+                "description": "Payment portal URL if provided; otherwise null."
+              }
+            },
+            "required": ["paymentMethod", "bankDetails", "paymentPortalUrl"],
+            "additionalProperties": false
+          },
+          "invoices": {
+            "type": "array",
+            "description": "One or multiple invoices referenced by the email.",
+            "items": {
+              "type": "object",
+              "description": "A single invoice including dates, line items, VAT treatment, totals, overdue status, and optional late fee.",
+              "properties": {
+                "invoiceNumber": {
+                  "type": "string",
+                  "description": "Invoice identifier."
+                },
+                "poNumber": {
+                  "type": ["string", "null"],
+                  "description": "Purchase Order number if present; otherwise null."
+                },
+                "invoiceDate": {
+                  "type": "string",
+                  "description": "Invoice issue date (DD.MM.YYYY).",
+                  "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+                },
+                "dueDate": {
+                  "type": "string",
+                  "description": "Invoice due date (DD.MM.YYYY).",
+                  "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+                },
+                "currency": {
+                  "type": "string",
+                  "description": "Currency code (EUR, USD, GBP, ...)."
+                },
+                "lineItems": {
+                  "type": "array",
+                  "description": "Invoice line items (net).",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": { "type": "string", "description": "Line item description." },
+                      "quantity": { "type": "integer", "description": "Quantity.", "minimum": 1 },
+                      "unitPrice": { "type": "number", "description": "Unit price (net).", "minimum": 0 },
+                      "lineTotal": { "type": "number", "description": "Line total (quantity * unitPrice), net.", "minimum": 0 }
+                    },
+                    "required": ["description", "quantity", "unitPrice", "lineTotal"],
+                    "additionalProperties": false
+                  },
+                  "minItems": 1
+                },
+                "netAmount": { "type": "number", "description": "Net amount before VAT/tax.", "minimum": 0 },
+                "vatTreatment": {
+                  "type": "string",
+                  "description": "VAT treatment for this invoice.",
+                  "enum": ["standard", "zero_rated", "not_applicable"]
+                },
+                "vatRate": { "type": "number", "description": "VAT rate percentage (e.g., 19).", "minimum": 0 },
+                "vatAmount": { "type": "number", "description": "VAT amount.", "minimum": 0 },
+                "grossAmount": { "type": "number", "description": "Gross amount (net + VAT).", "minimum": 0 },
+                "paymentStatus": {
+                  "type": "string",
+                  "description": "Payment status for this invoice.",
+                  "enum": ["unpaid", "partially_paid", "paid"]
+                },
+                "amountOutstanding": { "type": "number", "description": "Outstanding amount (gross terms).", "minimum": 0 },
+                "isOverdue": { "type": "boolean", "description": "Whether the invoice is overdue relative to base_date." },
+                "lateFeeApplies": { "type": "boolean", "description": "Whether a late fee applies." },
+                "lateFeeAmount": { "type": ["number", "null"], "description": "Late fee amount if applicable; otherwise null.", "minimum": 0 },
+                "lateFeeDueDate": {
+                  "type": ["string", "null"],
+                  "description": "Late fee due date (DD.MM.YYYY) if applicable; otherwise null.",
+                  "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+                }
+              },
+              "required": [
+                "invoiceNumber",
+                "poNumber",
+                "invoiceDate",
+                "dueDate",
+                "currency",
+                "lineItems",
+                "netAmount",
+                "vatTreatment",
+                "vatRate",
+                "vatAmount",
+                "grossAmount",
+                "paymentStatus",
+                "amountOutstanding",
+                "isOverdue",
+                "lateFeeApplies",
+                "lateFeeAmount",
+                "lateFeeDueDate"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          }
+        },
+        "required": ["vendor", "customer", "paymentDetails", "invoices"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requests"],
+  "additionalProperties": false
+}

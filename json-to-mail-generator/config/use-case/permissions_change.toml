@@ -1,0 +1,111 @@
+use_case_name = "Permissions Change (Request + Decision)"
+use_case_sentance = "emails requesting or responding to access level changes for internal systems"
+use_case_direction = "employee to named access contact or named access contact to employee"
+
+use_case_fields = """
+Headers:
+- To: recipientEmail
+- From: senderEmail
+
+People:
+- requesterName must appear explicitly somewhere (body or signature).
+- requesterEmail must appear explicitly at least once EITHER in the body OR in the signature (not required to repeat).
+- targetName and targetEmail must appear explicitly in the body at least once (do not rely on implication).
+- Do not force "Requester:"/"Target:" labels; embed values naturally in sentences, bullets, or a compact block.
+
+
+Email intent:
+- emailType=request: asking for access modification
+- emailType=decision: confirming granted or denied
+
+Reason:
+- reasonCode must be expressed in natural language (no enum tokens).
+
+Duration:
+- temporary: include startDate and endDate
+- permanent: include startDate and state permanent; do not mention endDate
+
+Systems:
+- For each system include:
+  - systemName
+  - currentAccessLevel
+  - requestedAccessLevel
+
+Decision:
+- If decision email:
+  - decisionStatus must be stated clearly.
+- If request email:
+  - must not imply approval or denial.
+"""
+
+use_case_logic = """
+Extractive fidelity (with flexible placement):
+- Must be explicitly recoverable:
+  - To:/From: headers: recipientEmail, senderEmail
+  - requesterName (body or signature)
+  - requesterEmail (body or signature; not required to repeat)
+  - targetName + targetEmail (in the body)
+  - reasonCode expressed naturally (no enum tokens)
+  - durationType + dates (temporary: startDate+endDate; permanent: startDate only + "permanent")
+  - systems: systemName + currentAccessLevel + requestedAccessLevel for each system
+  - decisionStatus if emailType=decision
+- Null fields must not appear as concrete values.
+
+
+
+Email address placement:
+- Prefer To:/From: headers for senderEmail and recipientEmail (do not repeat them in the body).
+- requesterEmail and targetEmail must each appear explicitly at least once in the emailText, but aim to include each at most once in the body.
+- senderEmail may appear in the signature with probability p_signature; otherwise omit it from signature.
+
+Sender name handling:
+- senderName should be a concrete person name in this use case.
+- You may include senderName in the signature, especially for request emails.
+- Do not present the sender as a generic department, team, or mailbox identity.
+
+Formatting variety (important):
+- Do NOT always present details as explicit label lines like "Requester: ...", "Target: ...".
+- Across emails, vary how information is embedded while keeping it 100% extractable.
+
+- For each email, choose ONE of these layout styles and stick to it:
+  1) Narrative paragraph + compact bullet list:
+     - Introduce requester/target in sentences, then list systems in bullets.
+  2) Compact block (semi-structured):
+     - Use a short 4–7 line block for the essentials (names/emails/dates), but not repeated "Requester/Target" labels.
+  3) Mostly inline:
+     - Mention requester/email in the signature area, and mention target in a sentence ("Please update David Lee (david.lee@...)").
+  4) Helpdesk reply style (for decision emails):
+     - Short confirmation/denial, then a small “details” section (could be bullets or short lines).
+
+- Deterministic distribution rule: for the Nth JSON object in the input array (1-indexed), use layout style ((N-1) mod 4)+1.
+
+- Allowed: bullets, short tables, inline sentences, mixed punctuation.
+- Avoid repeating the same info multiple times (“Requester details again…”) unless e_length is extremely long.
+
+
+Naturalness (avoid over-clarity):
+- Avoid repeating the same facts multiple times (“for clarity… again…”).
+- Prefer one clean mention of each GT value over redundant restatements.
+- Allow small imperfections (minor typos, mild awkwardness) controlled by p_noise.
+
+
+Greeting:
+- recipientName is always a concrete person in this use case.
+- Use a person greeting, preferably first name only.
+- Do not use team greetings such as "Hello team", "Hi IAM", or similar department-style greetings.
+
+Decision wording:
+- granted → confirm access will be updated / has been approved.
+- denied → clearly state the request was denied.
+- Do NOT invent reasons for denial.
+
+Benign extras allowed (make parsing harder, but keep GT recoverable):
+- It is OK to include extra realistic context that is NOT in the JSON (e.g., internal team names, a short polite note, a vague reference to policy, a generic “please follow standard process”, or “let me know if you need anything else”).
+- You MAY mention a ticket reference or internal reference *only if it is clearly optional and not required to interpret the request* (e.g., "If needed, feel free to open a ticket on your side.").
+- You MUST NOT introduce extra concrete facts that could be mistaken for ground-truth fields:
+  - no extra dates/time windows beyond startDate/endDate
+  - no extra systems or extra access level changes beyond the systems[] list
+  - no additional people emails/names that look like target/requester identities (unless you keep them clearly unrelated, e.g., “cc’ing my lead” without giving an email)
+- Never mention JSON key names or snake_case tokens.
+
+"""

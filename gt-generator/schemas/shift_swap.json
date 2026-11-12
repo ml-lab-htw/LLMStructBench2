@@ -1,0 +1,84 @@
+{
+  "title": "shift_swap_request_batch",
+  "description": "Schema defining a batch of shift coverage requests from an employee to a manager/department.",
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "description": "List of shift coverage requests.",
+      "items": {
+        "title": "shift_swap_request",
+        "description": "Employee requests coverage for a shift; optionally already has a coworker who agreed to cover.",
+        "type": "object",
+        "properties": {
+          "employeeName": {
+            "type": "string",
+            "description": "Full name of the employee sending the request (never null)."
+          },
+          "employeeEmail": {
+            "type": "string",
+            "description": "Employee's email address.",
+            "format": "email"
+          },
+          "recipientName": {
+            "type": ["string", "null"],
+            "description": "Name of the manager, or null if sent to a department mailbox (e.g., HR/Staffing)."
+          },
+          "recipientEmail": {
+            "type": "string",
+            "description": "Recipient email address (manager or department mailbox).",
+            "format": "email"
+          },
+          "employeeRole": {
+            "type": "string",
+            "description": "Role/position of the employee (e.g., Cashier, Nurse, Warehouse Associate)."
+          },
+          "shiftDate": {
+            "type": "string",
+            "description": "Date of the shift (DD.MM.YYYY).",
+            "pattern": "^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}$"
+          },
+          "shiftStartTime": {
+            "type": "string",
+            "description": "Shift start time (HH:MM, 24h).",
+            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "shiftEndTime": {
+            "type": "string",
+            "description": "Shift end time (HH:MM, 24h).",
+            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "coverFound": {
+            "type": "boolean",
+            "description": "Whether a covering person has already been found and agreed."
+          },
+          "coverPersonName": {
+            "type": ["string", "null"],
+            "description": "Name of the covering person (required if coverFound=true)."
+          },
+          "coverPersonEmail": {
+            "type": ["string", "null"],
+            "description": "Email of the covering person. May be null even if coverFound=true.",
+            "format": "email"
+          }
+        },
+        "required": [
+          "employeeName",
+          "employeeEmail",
+          "recipientName",
+          "recipientEmail",
+          "employeeRole",
+          "shiftDate",
+          "shiftStartTime",
+          "shiftEndTime",
+          "coverFound",
+          "coverPersonName",
+          "coverPersonEmail"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requests"],
+  "additionalProperties": false
+}

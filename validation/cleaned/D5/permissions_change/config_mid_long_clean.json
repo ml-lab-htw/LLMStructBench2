@@ -1,0 +1,2248 @@
+{
+  "scenario": "permissions_change",
+  "run_name": "D5",
+  "total_cases": 77,
+  "cases": [
+    {
+      "emailText": "To: sophie.martin@northquaylabs.com\nFrom: amina.elidrissi@northquaylabs.com\nSubject: Temporary access increase needed for July project work\n\nHi Sophie,\n\nCould you please help with a temporary access update for me? I’m Amina El Idrissi, and the requester is also Amina El Idrissi (amina.elidrissi@northquaylabs.com). The access is for Amina El Idrissi at amina.elidrissi@northquaylabs.com.\n\nI need the change for project work running from 07.07.2026 through 22.07.2026 only, so this is not a permanent adjustment.\n\nThe updates needed are:\n- GitLab: currently User, requested Maintainer\n- Jira: currently Viewer, requested User\n\nThe extra GitLab permissions are needed so I can manage branches, merges, and repo settings during this phase, and the Jira update would let me work directly in the board instead of staying read-only.\n\nIf you need anything else from me before processing, just let me know.\n\nBest,\nAmina El Idrissi\namina.elidrissi@northquaylabs.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Amina El Idrissi",
+        "senderEmail": "amina.elidrissi@northquaylabs.com",
+        "recipientName": "Sophie Martin",
+        "recipientEmail": "sophie.martin@northquaylabs.com",
+        "requesterName": "Amina El Idrissi",
+        "requesterEmail": "amina.elidrissi@northquaylabs.com",
+        "targetName": "Amina El Idrissi",
+        "targetEmail": "amina.elidrissi@northquaylabs.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "07.07.2026",
+        "endDate": "22.07.2026",
+        "systems": [
+          {
+            "systemName": "GitLab",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Maintainer"
+          },
+          {
+            "systemName": "Jira",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: priya.raman@cedarbridgeenergy.com\nFrom: mateo.alvarez@cedarbridgeenergy.com\nSubject: ServiceNow access change request\n\nHi Priya,\n\nPlease can you review the below for a permanent access update starting 10/07/2026.\n\nMateo Alvarez will be covering a broader support queue on an ongoing basis, so he needs more than read-only access. For reference, the requester is Mateo Alvarez, reachable at mateo.alvarez@cedarbridgeenergy.com, and the change is also for Mateo Alvarez (mateo.alvarez@cedarbridgeenergy.com).\n\nCurrent setup / requested change:\n- ServiceNow: Viewer to User\n\nThis is intended as a permanent change rather than a temporary one, since the coverage need is becoming part of my regular workload.\n\nThanks for taking a look.\n\nRegards,\nMateo Alvarez\nmateo.alvarez@cedarbridgeenergy.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Mateo Alvarez",
+        "senderEmail": "mateo.alvarez@cedarbridgeenergy.com",
+        "recipientName": "Priya Raman",
+        "recipientEmail": "priya.raman@cedarbridgeenergy.com",
+        "requesterName": "Mateo Alvarez",
+        "requesterEmail": "mateo.alvarez@cedarbridgeenergy.com",
+        "targetName": "Mateo Alvarez",
+        "targetEmail": "mateo.alvarez@cedarbridgeenergy.com",
+        "reasonCode": "coverage_support",
+        "durationType": "permanent",
+        "startDate": "10.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "ServiceNow",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: lucia.bianchi@auroraforge.io\nFrom: kenji.sato@auroraforge.io\nSubject: Access request approved for Salesforce and Workday\n\nHi Lucia,\n\nYour access change has been approved.\n\nFollowing the role change effective 12 July 2026, we’re granting the requested permanent updates for Lucia Bianchi (lucia.bianchi@auroraforge.io). The original requester on this was Lucia Bianchi, and I’m confirming completion back to you here.\n\nApproved changes:\n- Salesforce: User to Admin\n- Workday: Viewer to User\n\nThese are being applied as permanent access updates, with no end date attached. If anything looks off once the changes have propagated, send me a note and we can check it.\n\nBest regards,\nKenji Sato\nkenji.sato@auroraforge.io",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Kenji Sato",
+        "senderEmail": "kenji.sato@auroraforge.io",
+        "recipientName": "Lucia Bianchi",
+        "recipientEmail": "lucia.bianchi@auroraforge.io",
+        "requesterName": "Lucia Bianchi",
+        "requesterEmail": "lucia.bianchi@auroraforge.io",
+        "targetName": "Lucia Bianchi",
+        "targetEmail": "lucia.bianchi@auroraforge.io",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "12.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Salesforce",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          },
+          {
+            "systemName": "Workday",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: oliver.grant@silvermeadowhealth.com\nFrom: nandi.okafor@silvermeadowhealth.com\nSubject: SAP access for temporary assignment - Thabo Mbeki\n\nHi Oliver,\n\nI’m sending a request for temporary SAP access for Thabo Mbeki (thabo.mbeki@silvermeadowhealth.com), who is covering a short assignment with the operations team.\n\nA few details below:\n\nNandi Okafor is the requester, and you can reach me at nandi.okafor@silvermeadowhealth.com if anything needs clarifying. The access is needed from 08.07.2026 until 04.08.2026 only.\n\nSystem change requested:\n- SAP: current access None, requested access User\n\nThabo Mbeki will need basic working access during the assignment period, but only for that timeframe, so please keep it temporary rather than ongoing.\n\nThanks very much,\nNandi Okafor\nnandi.okafor@silvermeadowhealth.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Nandi Okafor",
+        "senderEmail": "nandi.okafor@silvermeadowhealth.com",
+        "recipientName": "Oliver Grant",
+        "recipientEmail": "oliver.grant@silvermeadowhealth.com",
+        "requesterName": "Nandi Okafor",
+        "requesterEmail": "nandi.okafor@silvermeadowhealth.com",
+        "targetName": "Thabo Mbeki",
+        "targetEmail": "thabo.mbeki@silvermeadowhealth.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "08.07.2026",
+        "endDate": "04.08.2026",
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: noah.wilson@glacierpathlogistics.com\nFrom: isabella.rossi@glacierpathlogistics.com\nSubject: Re: ServiceNow admin access approval\n\nHi Noah,\n\nThis is confirmed as approved.\n\nFor the audit work you flagged, the temporary elevation for Noah Wilson (noah.wilson@glacierpathlogistics.com) has been granted from 15/07/2026 to 30/07/2026. The request came from Noah Wilson as well, so I’m closing the loop directly with you.\n\nDetails:\n- ServiceNow: current access User\n- new access: Admin\n\nThe change is temporary only and should cover the audit window you requested. If you still cannot see the additional admin functions after the update lands, let me know and I’ll recheck it on our side.\n\nRegards,\nIsabella Rossi\nisabella.rossi@glacierpathlogistics.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Isabella Rossi",
+        "senderEmail": "isabella.rossi@glacierpathlogistics.com",
+        "recipientName": "Noah Wilson",
+        "recipientEmail": "noah.wilson@glacierpathlogistics.com",
+        "requesterName": "Noah Wilson",
+        "requesterEmail": "noah.wilson@glacierpathlogistics.com",
+        "targetName": "Noah Wilson",
+        "targetEmail": "noah.wilson@glacierpathlogistics.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "15.07.2026",
+        "endDate": "30.07.2026",
+        "systems": [
+          {
+            "systemName": "ServiceNow",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: dylan.ross@bluestonetel.com\nFrom: mariam.said@bluestonetel.com\nSubject: Access update approved for Jira and Bitbucket\n\nHi Dylan,\n\nYour access change request has been approved.\n\nFor Dylan Ross (dylan.ross@bluestonetel.com), we’ll apply the temporary elevation needed for the project work from 20.08.2026 through 22.09.2026.\n\nDetails below:\n- Jira: current access is User, approved change to Project Admin\n- Bitbucket: current access is Read, approved change to Write\n\nThis is granted only for the period above and should be removed again after 22.09.2026 unless there’s a follow-up request.\n\nIf anything looks off once the updates finish on the admin side, reply here and I’ll check it. Thanks, Dylan.\n\nBest,\nMariam Said\nAccess Governance\nmariam.said@bluestonetel.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Mariam Said",
+        "senderEmail": "mariam.said@bluestonetel.com",
+        "recipientName": "Dylan Ross",
+        "recipientEmail": "dylan.ross@bluestonetel.com",
+        "requesterName": "Dylan Ross",
+        "requesterEmail": "dylan.ross@bluestonetel.com",
+        "targetName": "Dylan Ross",
+        "targetEmail": "dylan.ross@bluestonetel.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "20.08.2026",
+        "endDate": "22.09.2026",
+        "systems": [
+          {
+            "systemName": "Jira",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Project Admin"
+          },
+          {
+            "systemName": "Bitbucket",
+            "currentAccessLevel": "Read",
+            "requestedAccessLevel": "Write"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: kevin.long@redmaplecare.com\nFrom: luciana.pereira@redmaplecare.com\nSubject: New starter access request\n\nHi Kevin,\n\nCould you please set up the following access for me as part of my onboarding?\n\nLuciana Pereira\nluciana.pereira@redmaplecare.com\nPlease provision the same account for Luciana Pereira (luciana.pereira@redmaplecare.com)\nEffective from 21/08/2026\nThis will be permanent access\n\nNeeded changes:\n- Workday: I currently have no access and need User access\n- ServiceNow: I currently have Viewer access and need Requester access\n\nI’m trying to get the basics in place before my first full week so I can handle day-to-day HR and support tasks without needing someone else to submit things for me.\n\nAppreciate your help.\n\nBest regards,\nLuciana Pereira\nluciana.pereira@redmaplecare.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Luciana Pereira",
+        "senderEmail": "luciana.pereira@redmaplecare.com",
+        "recipientName": "Kevin Long",
+        "recipientEmail": "kevin.long@redmaplecare.com",
+        "requesterName": "Luciana Pereira",
+        "requesterEmail": "luciana.pereira@redmaplecare.com",
+        "targetName": "Luciana Pereira",
+        "targetEmail": "luciana.pereira@redmaplecare.com",
+        "reasonCode": "onboarding",
+        "durationType": "permanent",
+        "startDate": "21.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Workday",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "ServiceNow",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Requester"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: brooke.sanders@winterbaymarine.com\nFrom: tendai.moyo@winterbaymarine.com\nSubject: Temporary SharePoint owner access needed for audit work\n\nHi Brooke,\n\nI need a temporary access change for an audit review we’re supporting next week.\n\nPlease update Tendai Moyo (tendai.moyo@winterbaymarine.com) from Member to Site Owner in SharePoint for the period 22.08.2026 to 01.09.2026. The extra rights are only needed so I can manage the document structure, permissions checks, and version history items the auditors usually ask for.\n\nAt the moment my SharePoint access is just Member, which isn’t enough to handle the required ownership tasks during the review window. Once the audit wrap-up is done, the elevated access can be removed again.\n\nIf you need anything else from me before processing it, let me know.\n\nThanks,\nTendai Moyo\nOperations Compliance\ntrendai.moyo@winterbaymarine.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Tendai Moyo",
+        "senderEmail": "tendai.moyo@winterbaymarine.com",
+        "recipientName": "Brooke Sanders",
+        "recipientEmail": "brooke.sanders@winterbaymarine.com",
+        "requesterName": "Tendai Moyo",
+        "requesterEmail": "tendai.moyo@winterbaymarine.com",
+        "targetName": "Tendai Moyo",
+        "targetEmail": "tendai.moyo@winterbaymarine.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "22.08.2026",
+        "endDate": "01.09.2026",
+        "systems": [
+          {
+            "systemName": "SharePoint",
+            "currentAccessLevel": "Member",
+            "requestedAccessLevel": "Site Owner"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: wyatt.foster@primecircuit.com\nFrom: sakura.ito@primecircuit.com\nSubject: Re: Temporary elevated access approved\n\nHi Wyatt,\n\nApproved — the temporary access you requested for incident handling has been granted.\n\nDetails:\n- For Wyatt Foster (wyatt.foster@primecircuit.com)\n- Active from 23.08.2026 to 25.08.2026\n- AWS Console: ReadOnly to SecurityAudit\n- PagerDuty: User to Admin\n\nThese changes are being applied specifically to support the incident response window and will expire after 25.08.2026 unless a new request is submitted.\n\nPlease check both platforms once the updates propagate. If something does not reflect correctly, send me a note and I’ll review it from my side.\n\nRegards,\nSakura Ito\nSecurity Access\nsakura.ito@primecircuit.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Sakura Ito",
+        "senderEmail": "sakura.ito@primecircuit.com",
+        "recipientName": "Wyatt Foster",
+        "recipientEmail": "wyatt.foster@primecircuit.com",
+        "requesterName": "Wyatt Foster",
+        "requesterEmail": "wyatt.foster@primecircuit.com",
+        "targetName": "Wyatt Foster",
+        "targetEmail": "wyatt.foster@primecircuit.com",
+        "reasonCode": "incident_response",
+        "durationType": "temporary",
+        "startDate": "23.08.2026",
+        "endDate": "25.08.2026",
+        "systems": [
+          {
+            "systemName": "AWS Console",
+            "currentAccessLevel": "ReadOnly",
+            "requestedAccessLevel": "SecurityAudit"
+          },
+          {
+            "systemName": "PagerDuty",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: lily.morgan@goldenheath.com\nFrom: karim.benyoussef@goldenheath.com\nSubject: Temporary Xero access uplift request\n\nHi Lily,\n\nI’m covering part of the finance workload for a colleague who is out, so I need a short-term access change in Xero.\n\nPlease arrange this for Karim Ben Youssef (karim.benyoussef@goldenheath.com). The access would be temporary, starting 24.08.2026 and ending 09.09.2026.\n\nCurrent setup / requested change:\n- Xero: Standard to Advisor\n\nThe temporary Advisor level is needed so I can step in for coverage and handle the items that can’t be completed with Standard permissions alone. As far as I know everything else on my profile can stay exactly as it is.\n\nIf there’s a form or manager confirmation you want attached, I can send it over, but I wanted to get this to you now so there’s enough time before the handover.\n\nMany thanks,\nKarim Ben Youssef\nkarim.benyoussef@goldenheath.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Karim Ben Youssef",
+        "senderEmail": "karim.benyoussef@goldenheath.com",
+        "recipientName": "Lily Morgan",
+        "recipientEmail": "lily.morgan@goldenheath.com",
+        "requesterName": "Karim Ben Youssef",
+        "requesterEmail": "karim.benyoussef@goldenheath.com",
+        "targetName": "Karim Ben Youssef",
+        "targetEmail": "karim.benyoussef@goldenheath.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "24.08.2026",
+        "endDate": "09.09.2026",
+        "systems": [
+          {
+            "systemName": "Xero",
+            "currentAccessLevel": "Standard",
+            "requestedAccessLevel": "Advisor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: jordan.perry@echofieldsecurity.com\nFrom: natalia.volkova@echofieldsecurity.com\nSubject: Re: Access change approved for Splunk and ServiceNow\n\nHi Jordan,\n\nYour access change request has been approved.\n\nFor Jordan Perry (jordan.perry@echofieldsecurity.com), the temporary changes for Jordan Perry, jordan.perry@echofieldsecurity.com, will be in place from 25.08.2026 through 14.09.2026 to support the current project work.\n\nApproved updates:\n- Splunk: change from User to Admin\n- ServiceNow: change from Viewer to User\n\nPlease check both systems once the changes are applied and let me know if anything looks off. After 14.09.2026, the elevated access will be removed and your profile will revert under the normal process.\n\nBest,\nNatalia Volkova\nnatalia.volkova@echofieldsecurity.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Natalia Volkova",
+        "senderEmail": "natalia.volkova@echofieldsecurity.com",
+        "recipientName": "Jordan Perry",
+        "recipientEmail": "jordan.perry@echofieldsecurity.com",
+        "requesterName": "Jordan Perry",
+        "requesterEmail": "jordan.perry@echofieldsecurity.com",
+        "targetName": "Jordan Perry",
+        "targetEmail": "jordan.perry@echofieldsecurity.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "25.08.2026",
+        "endDate": "14.09.2026",
+        "systems": [
+          {
+            "systemName": "Splunk",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          },
+          {
+            "systemName": "ServiceNow",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: sean.bailey@hollowcreekstudio.com\nFrom: mina.park@hollowcreekstudio.com\nSubject: Access update request for Jae Park\n\nHi Sean,\n\nCould you please review an access change for Jae Park?\n\nJae Park <jae.park@hollowcreekstudio.com>\nRequested by Mina Park <mina.park@hollowcreekstudio.com>\nReason: Jae is covering a temporary assignment\nAccess window: 26.08.2026 to 10.09.2026\n\nNeeded changes:\n- Figma: from Viewer to Editor\n- Adobe Experience Manager: from Author to Admin\n\nThis is only for the assignment period noted above, not a permanent change. Jae will be stepping in on active delivery work and needs editing rights in Figma, plus higher control in Adobe Experience Manager to keep publishing moving while coverage is in place.\n\nIf you need anything else from me before you process it, just let me know.\n\nThanks,\nMina Park\nmina.park@hollowcreekstudio.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Mina Park",
+        "senderEmail": "mina.park@hollowcreekstudio.com",
+        "recipientName": "Sean Bailey",
+        "recipientEmail": "sean.bailey@hollowcreekstudio.com",
+        "requesterName": "Mina Park",
+        "requesterEmail": "mina.park@hollowcreekstudio.com",
+        "targetName": "Jae Park",
+        "targetEmail": "jae.park@hollowcreekstudio.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "26.08.2026",
+        "endDate": "10.09.2026",
+        "systems": [
+          {
+            "systemName": "Figma",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Editor"
+          },
+          {
+            "systemName": "Adobe Experience Manager",
+            "currentAccessLevel": "Author",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: victoria.cox@brookvaleinfra.com\nFrom: aleksandar.petrov@brookvaleinfra.com\nSubject: Permanent access change request for AutoCAD Vault\n\nHi Victoria,\n\nI’m writing to request a permanent access update for myself following my role change.\n\nPlease update Aleksandar Petrov (aleksandar.petrov@brookvaleinfra.com) effective 27.08.2026. In AutoCAD Vault I currently have Editor access, and I need that raised to Manager on a permanent basis. The change is tied to my new responsibilities, which now include oversight of model control and approvals rather than only document editing.\n\nIf there’s a form or approval trail you want attached afterward, happy to send it over, but I wanted to get this in front of you so the change can be lined up with the start date.\n\nThanks,\nAleksandar Petrov\naleksandar.petrov@brookvaleinfra.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Aleksandar Petrov",
+        "senderEmail": "aleksandar.petrov@brookvaleinfra.com",
+        "recipientName": "Victoria Cox",
+        "recipientEmail": "victoria.cox@brookvaleinfra.com",
+        "requesterName": "Aleksandar Petrov",
+        "requesterEmail": "aleksandar.petrov@brookvaleinfra.com",
+        "targetName": "Aleksandar Petrov",
+        "targetEmail": "aleksandar.petrov@brookvaleinfra.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "27.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "AutoCAD Vault",
+            "currentAccessLevel": "Editor",
+            "requestedAccessLevel": "Manager"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: tyler.bennett@silverquarrymining.com\nFrom: nneka.obi@silverquarrymining.com\nSubject: Re: SAP access request\n\nHi Tyler,\n\nI’ve reviewed your request and it has been denied.\n\nDetails below:\n- Employee: Tyler Bennett (tyler.bennett@silverquarrymining.com)\n- Request submitted by: Tyler Bennett, tyler.bennett@silverquarrymining.com\n- System: SAP\n- Change requested: User to Audit Display\n- Period requested: 28.08.2026 to 30.08.2026\n- Purpose stated: support for an audit requirement\n\nNo change will be made to your current SAP access based on this request, so you will remain at User level.\n\nIf you still need access reviewed, please send a revised request through the usual route.\n\nRegards,\nNneka Obi\nnneka.obi@silverquarrymining.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Nneka Obi",
+        "senderEmail": "nneka.obi@silverquarrymining.com",
+        "recipientName": "Tyler Bennett",
+        "recipientEmail": "tyler.bennett@silverquarrymining.com",
+        "requesterName": "Tyler Bennett",
+        "requesterEmail": "tyler.bennett@silverquarrymining.com",
+        "targetName": "Tyler Bennett",
+        "targetEmail": "tyler.bennett@silverquarrymining.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "28.08.2026",
+        "endDate": "30.08.2026",
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Audit Display"
+          }
+        ],
+        "decisionStatus": "denied"
+      }
+    },
+    {
+      "emailText": "To: evan.richardson@pinecrestliving.com\nFrom: valentina.cruz@pinecrestliving.com\nSubject: Request for permanent access increase in HubSpot and Google Analytics\n\nHi Evan,\n\nI’d like to request a permanent access adjustment starting 29.08.2026 for project-related work that has now become part of my ongoing scope.\n\nFor Valentina Cruz (valentina.cruz@pinecrestliving.com), please update Valentina Cruz at valentina.cruz@pinecrestliving.com with the following changes:\n- HubSpot: move from Viewer to Super Admin\n- Google Analytics: move from Analyst to Editor\n\nThe HubSpot change is needed because I’m now handling more of the campaign setup, account governance, and cross-team troubleshooting directly. On the analytics side, Editor access in Google Analytics would let me maintain configurations and make the changes we’ve been routing through others.\n\nThis request is intended to be permanent from 29.08.2026 onward, not time-limited. If you want manager confirmation attached, I can send that separately, but I wanted to get the request in queue today.\n\nThanks very much,\nValentina Cruz\nvalentina.cruz@pinecrestliving.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Valentina Cruz",
+        "senderEmail": "valentina.cruz@pinecrestliving.com",
+        "recipientName": "Evan Richardson",
+        "recipientEmail": "evan.richardson@pinecrestliving.com",
+        "requesterName": "Valentina Cruz",
+        "requesterEmail": "valentina.cruz@pinecrestliving.com",
+        "targetName": "Valentina Cruz",
+        "targetEmail": "valentina.cruz@pinecrestliving.com",
+        "reasonCode": "project_need",
+        "durationType": "permanent",
+        "startDate": "29.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "HubSpot",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Super Admin"
+          },
+          {
+            "systemName": "Google Analytics",
+            "currentAccessLevel": "Analyst",
+            "requestedAccessLevel": "Editor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: megan.foster@ashgroveholdings.com\nFrom: omar.khalil@ashgroveholdings.com\nSubject: Temporary Oracle ERP access adjustment\n\nHi Megan,\n\nCould you please review a temporary access change for me? I, Omar Khalil, need elevated rights to cover approvals and admin tasks while the team is stretched over the next two weeks.\n\nThe change is for Omar Khalil (omar.khalil@ashgroveholdings.com), and the account to be updated is also Omar Khalil at omar.khalil@ashgroveholdings.com.\n\nRequested period:\n- 30.08.2026 through 11.09.2026\n- Temporary coverage only\n\nSystem change needed:\n- Oracle ERP: current level is Approver, requested level is Admin\n\nThis is specifically to provide backup support during a coverage gap, not as a permanent role change. If you need anything else from me before processing, just let me know.\n\nBest,\nOmar Khalil\nomar.khalil@ashgroveholdings.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Omar Khalil",
+        "senderEmail": "omar.khalil@ashgroveholdings.com",
+        "recipientName": "Megan Foster",
+        "recipientEmail": "megan.foster@ashgroveholdings.com",
+        "requesterName": "Omar Khalil",
+        "requesterEmail": "omar.khalil@ashgroveholdings.com",
+        "targetName": "Omar Khalil",
+        "targetEmail": "omar.khalil@ashgroveholdings.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "30.08.2026",
+        "endDate": "11.09.2026",
+        "systems": [
+          {
+            "systemName": "Oracle ERP",
+            "currentAccessLevel": "Approver",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: caleb.murphy@brightforgeauto.com\nFrom: yvonne.schmidt@brightforgeauto.com\nSubject: Re: Access update approved\n\nHi Caleb,\n\nYour access change has been approved and will be updated as requested.\n\nFor the record, this request was submitted by Caleb Murphy, and it applies to Caleb Murphy (caleb.murphy@brightforgeauto.com). The role update is effective 31/08/2026 and is permanent, reflecting your move into the new responsibilities.\n\nDetails approved:\n- SAP: from User to Plant Supervisor\n- Power BI: from Viewer to Admin\n\nSo, in short, Caleb Murphy (caleb.murphy@brightforgeauto.com) will receive the above access on a permanent basis starting 31/08/2026.\n\nIf anything looks off once the changes land, reply here and we can check it.\n\nRegards,\nYvonne Schmidt\nyvonne.schmidt@brightforgeauto.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Yvonne Schmidt",
+        "senderEmail": "yvonne.schmidt@brightforgeauto.com",
+        "recipientName": "Caleb Murphy",
+        "recipientEmail": "caleb.murphy@brightforgeauto.com",
+        "requesterName": "Caleb Murphy",
+        "requesterEmail": "caleb.murphy@brightforgeauto.com",
+        "targetName": "Caleb Murphy",
+        "targetEmail": "caleb.murphy@brightforgeauto.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "31.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Plant Supervisor"
+          },
+          {
+            "systemName": "Power BI",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: brandon.hayes@tidewaterbooks.com\nFrom: priyanka.bose@tidewaterbooks.com\nSubject: Access request for new starter setup\n\nHi Brandon,\n\nI’m writing to get my system access aligned with my onboarding. I’m Priyanka Bose, and I need the standard permissions in place from 01.09.2026 on a permanent basis.\n\nCould you update Priyanka Bose (priyanka.bose@tidewaterbooks.com)? The target user is Priyanka Bose at priyanka.bose@tidewaterbooks.com.\n\nAt the moment, my access is a bit limited, so I’m hoping to get the following adjusted:\n- In Shopify Admin, I currently have Viewer access and need Staff.\n- In Zendesk, I currently have no access at all and need Agent.\n\nThis is part of my initial setup as I come fully into the role, rather than a temporary workaround. Please let me know if there’s any formality I still need to complete on my side.\n\nThank you,\nPriyanka Bose\npriyanka.bose@tidewaterbooks.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Priyanka Bose",
+        "senderEmail": "priyanka.bose@tidewaterbooks.com",
+        "recipientName": "Brandon Hayes",
+        "recipientEmail": "brandon.hayes@tidewaterbooks.com",
+        "requesterName": "Priyanka Bose",
+        "requesterEmail": "priyanka.bose@tidewaterbooks.com",
+        "targetName": "Priyanka Bose",
+        "targetEmail": "priyanka.bose@tidewaterbooks.com",
+        "reasonCode": "onboarding",
+        "durationType": "permanent",
+        "startDate": "01.09.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Shopify Admin",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Staff"
+          },
+          {
+            "systemName": "Zendesk",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "Agent"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: isaac.ward@cinderpath.ai\nFrom: renata.lima@cinderpath.ai\nSubject: Re: Databricks access for Sophia Reed\n\nHi Isaac,\n\nApproved.\n\nThe temporary access request you submitted has been granted for Sophia Reed (sophia.reed@cinderpath.ai). I’m confirming this back to you as the requester, Isaac Ward, and your submitted contact was isaac.ward@cinderpath.ai.\n\nDetails:\n- Period: 02.09.2026 to 22.09.2026\n- Reason: support for a temporary assignment\n- Databricks: current access Viewer, approved change to Workspace Admin\n\nThis approval is only for the stated window above and is not a permanent elevation. Sophia Reed (sophia.reed@cinderpath.ai) should see the updated access during that assignment period.\n\nIf you need a follow-up once the assignment ends, send me a note.\n\nBest regards,\nRenata Lima\nrenata.lima@cinderpath.ai",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Renata Lima",
+        "senderEmail": "renata.lima@cinderpath.ai",
+        "recipientName": "Isaac Ward",
+        "recipientEmail": "isaac.ward@cinderpath.ai",
+        "requesterName": "Isaac Ward",
+        "requesterEmail": "isaac.ward@cinderpath.ai",
+        "targetName": "Sophia Reed",
+        "targetEmail": "sophia.reed@cinderpath.ai",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "02.09.2026",
+        "endDate": "22.09.2026",
+        "systems": [
+          {
+            "systemName": "Databricks",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Workspace Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: erin.sullivan@northharborclinic.com\nFrom: jamal.abdi@northharborclinic.com\nSubject: Urgent temporary access needed for incident work\n\nHi Erin,\n\nI need to request a short-term access increase so I can help with active incident response work this week.\n\nThe request is from me, Jamal Abdi, and my contact is jamal.abdi@northharborclinic.com. Please apply the changes to Jamal Abdi (jamal.abdi@northharborclinic.com).\n\nRequested time window:\n- Start: 03.09.2026\n- End: 05.09.2026\n- Temporary access only\n\nAccess changes needed:\n- Epic: current access is Viewer, requested access is Clinical User\n- Okta: current access is User, requested access is Admin\n\nThis is strictly for handling the incident and covering the response effort during that period. Once the work is over, the elevated access can be removed per normal process.\n\nThanks for taking a look,\nJamal Abdi\njamal.abdi@northharborclinic.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Jamal Abdi",
+        "senderEmail": "jamal.abdi@northharborclinic.com",
+        "recipientName": "Erin Sullivan",
+        "recipientEmail": "erin.sullivan@northharborclinic.com",
+        "requesterName": "Jamal Abdi",
+        "requesterEmail": "jamal.abdi@northharborclinic.com",
+        "targetName": "Jamal Abdi",
+        "targetEmail": "jamal.abdi@northharborclinic.com",
+        "reasonCode": "incident_response",
+        "durationType": "temporary",
+        "startDate": "03.09.2026",
+        "endDate": "05.09.2026",
+        "systems": [
+          {
+            "systemName": "Epic",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Clinical User"
+          },
+          {
+            "systemName": "Okta",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: trevor.brooks@meadowcresttravel.com\nFrom: lucie.bernard@meadowcresttravel.com\nSubject: Temporary access increase for September project work\n\nHi Trevor,\n\nI’m writing to request a temporary access update for me, Lucie Bernard, as I’ll be covering a larger share of the September rollout work with the supplier integrations team. Please apply the change for Lucie Bernard (lucie.bernard@meadowcresttravel.com) from 04.09.2026 through 24.09.2026 only.\n\nThe updates needed are:\n- Amadeus: change from User to Supervisor\n- Salesforce: change from Viewer to User\n\nThis is needed strictly for project work during that period, mainly so I can handle escalations and complete the booking and CRM tasks without routing everything through someone else. After 24.09.2026, the access can revert to my current levels.\n\nIf you need anything else from me before processing it, just let me know.\n\nBest regards,\nLucie Bernard\nlucie.bernard@meadowcresttravel.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Lucie Bernard",
+        "senderEmail": "lucie.bernard@meadowcresttravel.com",
+        "recipientName": "Trevor Brooks",
+        "recipientEmail": "trevor.brooks@meadowcresttravel.com",
+        "requesterName": "Lucie Bernard",
+        "requesterEmail": "lucie.bernard@meadowcresttravel.com",
+        "targetName": "Lucie Bernard",
+        "targetEmail": "lucie.bernard@meadowcresttravel.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "04.09.2026",
+        "endDate": "24.09.2026",
+        "systems": [
+          {
+            "systemName": "Amadeus",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Supervisor"
+          },
+          {
+            "systemName": "Salesforce",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: hailey.scott@redwillowmedia.com\nFrom: takeshi.mori@redwillowmedia.com\nSubject: Access request approved for Google Ads\n\nHi Hailey,\n\nYour temporary access change has been approved.\n\nFor the coverage period, the update for Hailey Scott (hailey.scott@redwillowmedia.com) will run from 05.09.2026 to 10.09.2026. The approved change is in Google Ads, moving your access from Standard to Admin so you can cover campaign management while the rest of the team is out.\n\nSummary below:\nHailey Scott\nhailey.scott@redwillowmedia.com\nGoogle Ads: Standard to Admin\nTemporary access window: 05.09.2026 - 10.09.2026\nStatus: granted\n\nThe team handling the permission change has been cleared to proceed, and the elevated rights should only remain in place for that support window.\n\nRegards,\nTakeshi Mori\ntakeshi.mori@redwillowmedia.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Takeshi Mori",
+        "senderEmail": "takeshi.mori@redwillowmedia.com",
+        "recipientName": "Hailey Scott",
+        "recipientEmail": "hailey.scott@redwillowmedia.com",
+        "requesterName": "Hailey Scott",
+        "requesterEmail": "hailey.scott@redwillowmedia.com",
+        "targetName": "Hailey Scott",
+        "targetEmail": "hailey.scott@redwillowmedia.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "05.09.2026",
+        "endDate": "10.09.2026",
+        "systems": [
+          {
+            "systemName": "Google Ads",
+            "currentAccessLevel": "Standard",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: colin.price@ivorypeakdesign.com\nFrom: sadia.noor@ivorypeakdesign.com\nSubject: Request for temporary Dropbox Business admin access\n\nHi Colin,\n\nCould you please review a temporary permissions change for me? I’m Sadia Noor, and the request is for Sadia Noor (sadia.noor@ivorypeakdesign.com). We have an audit coming up, and I need a higher level of control in Dropbox Business to pull logs, verify settings, and respond to any questions without delays.\n\nThe access period I’m asking for is 06.09.2026 through 16.09.2026.\n\nRequested change:\n- Dropbox Business: Editor to Team Admin\n\nThis is only for the audit window, not an ongoing change. Once the review work is complete, I’m fine reverting to the usual access level.\n\nIf there’s a form or ticket you want attached, I can send that over too.\n\nThanks,\nSadia Noor\nsadia.noor@ivorypeakdesign.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Sadia Noor",
+        "senderEmail": "sadia.noor@ivorypeakdesign.com",
+        "recipientName": "Colin Price",
+        "recipientEmail": "colin.price@ivorypeakdesign.com",
+        "requesterName": "Sadia Noor",
+        "requesterEmail": "sadia.noor@ivorypeakdesign.com",
+        "targetName": "Sadia Noor",
+        "targetEmail": "sadia.noor@ivorypeakdesign.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "06.09.2026",
+        "endDate": "16.09.2026",
+        "systems": [
+          {
+            "systemName": "Dropbox Business",
+            "currentAccessLevel": "Editor",
+            "requestedAccessLevel": "Team Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: ruby.bennett@seastonebio.com\nFrom: mateusz.nowak@seastonebio.com\nSubject: Re: approval of permanent access update\n\nHi Ruby,\n\nConfirmed — your access change has been granted.\n\nFollowing your role transition, we’ve approved a permanent update effective 07.09.2026 for Ruby Bennett (ruby.bennett@seastonebio.com). This is tied to your move into broader operational responsibility, so the revised permissions will remain in place going forward rather than for a limited window.\n\nDetails:\n- LIMS: Analyst to Lab Manager\n- Veeva: User to Admin\n\nStatus: granted.\n\nPlease allow the normal processing time for the updates to finish propagating across both platforms. If anything still looks unchanged after that, send me a note and we’ll check it. Otherwise, you should begin using the new access from the effective date onward.\n\nBest,\nMateusz Nowak\nmateusz.nowak@seastonebio.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Mateusz Nowak",
+        "senderEmail": "mateusz.nowak@seastonebio.com",
+        "recipientName": "Ruby Bennett",
+        "recipientEmail": "ruby.bennett@seastonebio.com",
+        "requesterName": "Ruby Bennett",
+        "requesterEmail": "ruby.bennett@seastonebio.com",
+        "targetName": "Ruby Bennett",
+        "targetEmail": "ruby.bennett@seastonebio.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "07.09.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "LIMS",
+            "currentAccessLevel": "Analyst",
+            "requestedAccessLevel": "Lab Manager"
+          },
+          {
+            "systemName": "Veeva",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: ian.turner@crestpointadvisors.com\nFrom: marisol.vega@crestpointadvisors.com\nSubject: Permanent access change request for client platform work\n\nHi Ian,\n\nI’d like to request a permanent permissions update for my account as my current client delivery work now includes more ownership of approvals and pipeline administration. The request is for Marisol Vega (marisol.vega@crestpointadvisors.com), and the change should take effect from 08.09.2026 on a permanent basis.\n\nThe specific updates I need are:\n- Salesforce: User to Manager\n- DocuSign: Sender to Admin\n\nThis is being driven by project needs rather than short-term cover. I’m now handling a broader portion of the workflow directly, and the existing levels are starting to create bottlenecks, especially where document setup and team-level oversight are concerned.\n\nIf you want me to attach manager confirmation, I can do that, but I wanted to get the request in front of you first.\n\nThanks very much,\nMarisol Vega\nmarisol.vega@crestpointadvisors.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Marisol Vega",
+        "senderEmail": "marisol.vega@crestpointadvisors.com",
+        "recipientName": "Ian Turner",
+        "recipientEmail": "ian.turner@crestpointadvisors.com",
+        "requesterName": "Marisol Vega",
+        "requesterEmail": "marisol.vega@crestpointadvisors.com",
+        "targetName": "Marisol Vega",
+        "targetEmail": "marisol.vega@crestpointadvisors.com",
+        "reasonCode": "project_need",
+        "durationType": "permanent",
+        "startDate": "08.09.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Salesforce",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Manager"
+          },
+          {
+            "systemName": "DocuSign",
+            "currentAccessLevel": "Sender",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: paige.morris@stonebridgecargo.com\nFrom: amir.hosseini@stonebridgecargo.com\nSubject: Temporary SAP access for Laleh Hosseini\n\nHi Paige,\n\nCould you please arrange a temporary SAP access change for Laleh Hosseini (laleh.hosseini@stonebridgecargo.com)? She is covering a short-term assignment in the shipping area, so she will need a higher level than her usual setup for that period.\n\nThe request is for 09.09.2026 through 29.09.2026 only.\n\nIn SAP, her current access is Display, and the requested access is Shipping Coordinator.\n\nI am submitting this on behalf of the assignment need. If anything else is required from me before you can process it, let me know. For your reference, this request is coming from Amir Hosseini, and you can reach me at amir.hosseini@stonebridgecargo.com.\n\nThanks,\nAmir Hosseini",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Amir Hosseini",
+        "senderEmail": "amir.hosseini@stonebridgecargo.com",
+        "recipientName": "Paige Morris",
+        "recipientEmail": "paige.morris@stonebridgecargo.com",
+        "requesterName": "Amir Hosseini",
+        "requesterEmail": "amir.hosseini@stonebridgecargo.com",
+        "targetName": "Laleh Hosseini",
+        "targetEmail": "laleh.hosseini@stonebridgecargo.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "09.09.2026",
+        "endDate": "29.09.2026",
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "Display",
+            "requestedAccessLevel": "Shipping Coordinator"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: gavin.hughes@aurorapointenergy.com\nFrom: thandiwe.ncube@aurorapointenergy.com\nSubject: Re: SCADA Portal access request\n\nHi Gavin,\n\nYour request has been granted.\n\nFor the incident response window, your access in SCADA Portal will be raised from Viewer to Operator on a temporary basis from 10.09.2026 to 12.09.2026.\n\nJust to confirm the record, this is for Gavin Hughes (gavin.hughes@aurorapointenergy.com), and the account being updated is also Gavin Hughes (gavin.hughes@aurorapointenergy.com).\n\nIf you still see Viewer after the change window starts, send me a note and I’ll check it.\n\nRegards,\nThandiwe Ncube",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Thandiwe Ncube",
+        "senderEmail": "thandiwe.ncube@aurorapointenergy.com",
+        "recipientName": "Gavin Hughes",
+        "recipientEmail": "gavin.hughes@aurorapointenergy.com",
+        "requesterName": "Gavin Hughes",
+        "requesterEmail": "gavin.hughes@aurorapointenergy.com",
+        "targetName": "Gavin Hughes",
+        "targetEmail": "gavin.hughes@aurorapointenergy.com",
+        "reasonCode": "incident_response",
+        "durationType": "temporary",
+        "startDate": "10.09.2026",
+        "endDate": "12.09.2026",
+        "systems": [
+          {
+            "systemName": "SCADA Portal",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Operator"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: justin.perry@harborlinen.com\nFrom: elif.demir@harborlinen.com\nSubject: NetSuite admin access needed for coverage period\n\nHi Justin,\n\nI need to request a temporary access increase for myself while I cover the finance operations queue during a colleague’s absence.\n\nPlease set up Elif Demir (elif.demir@harborlinen.com) for NetSuite from 11.09.2026 to 26.09.2026. My current level there is User, and the level needed for the coverage period is Administrator.\n\nThis is just for the support window above, not an ongoing change. I’m sending the request directly as the requester, Elif Demir, since I’ll be handling the approvals and daily admin tasks during that time.\n\nIf there’s a form you still want attached, I can send it over.\n\nBest,\nElif Demir\nelif.demir@harborlinen.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Elif Demir",
+        "senderEmail": "elif.demir@harborlinen.com",
+        "recipientName": "Justin Perry",
+        "recipientEmail": "justin.perry@harborlinen.com",
+        "requesterName": "Elif Demir",
+        "requesterEmail": "elif.demir@harborlinen.com",
+        "targetName": "Elif Demir",
+        "targetEmail": "elif.demir@harborlinen.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "11.09.2026",
+        "endDate": "26.09.2026",
+        "systems": [
+          {
+            "systemName": "NetSuite",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Administrator"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: micah.coleman@clearforgelegal.com\nFrom: beatriz.moreno@clearforgelegal.com\nSubject: Access decision - iManage\n\nHi Micah,\n\nApproved.\n\nDetails below for the temporary change tied to the audit work:\n- User: Micah Coleman (micah.coleman@clearforgelegal.com)\n- Request submitted by: Micah Coleman, micah.coleman@clearforgelegal.com\n- Platform: iManage\n- Current level: User\n- Approved level: Records Manager\n- Dates: 12.09.2026 to 18.09.2026\n\nSo to be clear, the temporary elevation has been granted for the audit requirement period only. Once that window ends, access will revert through the normal process.\n\nPlease reach out if you have trouble seeing the updated permissions after provisioning is completed.\n\nKind regards,\nBeatriz Moreno",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Beatriz Moreno",
+        "senderEmail": "beatriz.moreno@clearforgelegal.com",
+        "recipientName": "Micah Coleman",
+        "recipientEmail": "micah.coleman@clearforgelegal.com",
+        "requesterName": "Micah Coleman",
+        "requesterEmail": "micah.coleman@clearforgelegal.com",
+        "targetName": "Micah Coleman",
+        "targetEmail": "micah.coleman@clearforgelegal.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "12.09.2026",
+        "endDate": "18.09.2026",
+        "systems": [
+          {
+            "systemName": "iManage",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Records Manager"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: zoe.richardson@pinegroveworks.com\nFrom: ibrahim.diallo@pinegroveworks.com\nSubject: Access updates needed following role change\n\nHi Zoe,\n\nI’m writing to request permanent access updates related to my move into a new role starting 13.09.2026.\n\nThe account to be updated is Ibrahim Diallo (ibrahim.diallo@pinegroveworks.com). Since the role change is permanent, these changes should remain in place from that date onward rather than being set with an expiry.\n\nThe updates needed are:\n- SAP: change from User to Team Lead\n- SharePoint: change from Member to Owner\n\nThis request is being submitted by me directly, Ibrahim Diallo, and my contact is ibrahim.diallo@pinegroveworks.com. The new responsibilities include team oversight and ownership of shared working areas, which is why both the SAP and SharePoint adjustments are needed together.\n\nPlease let me know if you need manager confirmation attached before processing, and I can send it across.\n\nMany thanks,\nIbrahim Diallo",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Ibrahim Diallo",
+        "senderEmail": "ibrahim.diallo@pinegroveworks.com",
+        "recipientName": "Zoe Richardson",
+        "recipientEmail": "zoe.richardson@pinegroveworks.com",
+        "requesterName": "Ibrahim Diallo",
+        "requesterEmail": "ibrahim.diallo@pinegroveworks.com",
+        "targetName": "Ibrahim Diallo",
+        "targetEmail": "ibrahim.diallo@pinegroveworks.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "13.09.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Team Lead"
+          },
+          {
+            "systemName": "SharePoint",
+            "currentAccessLevel": "Member",
+            "requestedAccessLevel": "Owner"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: patrick.ross@cedarwavefoods.com\nFrom: hana.kim@cedarwavefoods.com\nSubject: Access setup request for my start date\n\nHi Patrick,\n\nI’m reaching out to get my system access updated as part of onboarding. I’m Hana Kim, and the account to be updated is Hana Kim (hana.kim@cedarwavefoods.com). My own contact is also hana.kim@cedarwavefoods.com.\n\nI start on 14.09.2026, and these access changes should be set up as permanent rather than for a limited period.\n\nCould you please arrange the following:\n- Workday: currently None, requested User\n- SAP: currently Display, requested User\n\nIf there’s anything else you need from me before processing this, just let me know. I’d appreciate having this in place close to my start date so I can get through the initial HR and finance tasks without delay.\n\nThanks very much,\nHana Kim\nhana.kim@cedarwavefoods.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Hana Kim",
+        "senderEmail": "hana.kim@cedarwavefoods.com",
+        "recipientName": "Patrick Ross",
+        "recipientEmail": "patrick.ross@cedarwavefoods.com",
+        "requesterName": "Hana Kim",
+        "requesterEmail": "hana.kim@cedarwavefoods.com",
+        "targetName": "Hana Kim",
+        "targetEmail": "hana.kim@cedarwavefoods.com",
+        "reasonCode": "onboarding",
+        "durationType": "permanent",
+        "startDate": "14.09.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Workday",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "Display",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: blake.turner@ironwillowmanufacturing.com\nFrom: rocio.fernandez@ironwillowmanufacturing.com\nSubject: Re: Access update approved for project support\n\nHi Blake,\n\nYour access request has been granted.\n\nA quick summary below for your records:\n\nBlake Turner will be updated under blake.turner@ironwillowmanufacturing.com.\nRequested by Blake Turner, contact on file: blake.turner@ironwillowmanufacturing.com.\nReason for the change: project work requiring elevated access for a limited window.\nActive dates: 15.09.2026 through 05.10.2026.\n\nApproved changes:\n- MES Portal: User to Supervisor\n- Power BI: Viewer to Contributor\n\nThe adjustments are being applied as temporary access only, and the elevated permissions should expire after 05.10.2026 unless a new request is submitted. If you notice anything missing once the updates finish propagating, send me a note and I’ll check it.\n\nBest,\nRocio Fernandez\nrocio.fernandez@ironwillowmanufacturing.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Rocio Fernandez",
+        "senderEmail": "rocio.fernandez@ironwillowmanufacturing.com",
+        "recipientName": "Blake Turner",
+        "recipientEmail": "blake.turner@ironwillowmanufacturing.com",
+        "requesterName": "Blake Turner",
+        "requesterEmail": "blake.turner@ironwillowmanufacturing.com",
+        "targetName": "Blake Turner",
+        "targetEmail": "blake.turner@ironwillowmanufacturing.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "15.09.2026",
+        "endDate": "05.10.2026",
+        "systems": [
+          {
+            "systemName": "MES Portal",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Supervisor"
+          },
+          {
+            "systemName": "Power BI",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Contributor"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: faith.collins@suncrestventures.com\nFrom: nikolai.ivanov@suncrestventures.com\nSubject: Tableau creator access needed for upcoming project\n\nHi Faith,\n\nCould you help with a temporary access change for me? I’m Nikolai Ivanov, and the account that needs to be updated is Nikolai Ivanov at nikolai.ivanov@suncrestventures.com. My contact email is nikolai.ivanov@suncrestventures.com.\n\nI need the change for a project assignment running from 16.09.2026 to 06.10.2026. At the moment I have Viewer access in Tableau, but I need Creator during that period so I can build and adjust the reporting directly instead of handing edits off to someone else.\n\nSo the request is simply:\n- Tableau: Viewer to Creator\n\nPlease set this up as temporary access for those dates only. If there’s a form or approval trail I should attach first, happy to do that.\n\nThanks,\nNikolai Ivanov\nnikolai.ivanov@suncrestventures.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Nikolai Ivanov",
+        "senderEmail": "nikolai.ivanov@suncrestventures.com",
+        "recipientName": "Faith Collins",
+        "recipientEmail": "faith.collins@suncrestventures.com",
+        "requesterName": "Nikolai Ivanov",
+        "requesterEmail": "nikolai.ivanov@suncrestventures.com",
+        "targetName": "Nikolai Ivanov",
+        "targetEmail": "nikolai.ivanov@suncrestventures.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "16.09.2026",
+        "endDate": "06.10.2026",
+        "systems": [
+          {
+            "systemName": "Tableau",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Creator"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: tristan.gray@mistyshorelabs.com\nFrom: aurelie.moreau@mistyshorelabs.com\nSubject: Access approval confirmed for Celeste Gray\n\nHi Tristan,\n\nThis is confirmed: the request has been granted.\n\nDetails:\nCeleste Gray (celeste.gray@mistyshorelabs.com) will receive the approved temporary update because of the short-term assignment you submitted for. The requester on the record is Tristan Gray, and I have your contact as tristan.gray@mistyshorelabs.com.\n\nApproved window:\n- 17.09.2026 to 07.10.2026\n\nApproved change:\n- Jira: current access User, updated to Admin\n\nThe elevated Jira access for Celeste Gray will apply only for that temporary period, then roll back in line with standard practice. If you need me to verify once it’s live, feel free to reply here and I can take a quick look.\n\nRegards,\nAurelie Moreau\nrocio.fernandez@ironwillowmanufacturing.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Aurelie Moreau",
+        "senderEmail": "aurelie.moreau@mistyshorelabs.com",
+        "recipientName": "Tristan Gray",
+        "recipientEmail": "tristan.gray@mistyshorelabs.com",
+        "requesterName": "Tristan Gray",
+        "requesterEmail": "tristan.gray@mistyshorelabs.com",
+        "targetName": "Celeste Gray",
+        "targetEmail": "celeste.gray@mistyshorelabs.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "17.09.2026",
+        "endDate": "07.10.2026",
+        "systems": [
+          {
+            "systemName": "Jira",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: madison.ward@everfieldhomes.com\nFrom: aarav.kapoor@everfieldhomes.com\nSubject: Temporary access request for coverage period\n\nHi Madison,\n\nI need to request a temporary access increase while I’m covering some responsibilities at the end of the month. I’m Aarav Kapoor, and the account to update is Aarav Kapoor (aarav.kapoor@everfieldhomes.com). You can reach me back at aarav.kapoor@everfieldhomes.com.\n\nThe coverage period runs from 18.09.2026 through 30.09.2026, so I only need the elevated permissions for that window.\n\nRequested changes:\n- Procore: current access is Viewer, requested access is Project Manager\n- DocuSign: current access is Sender, requested access is Admin\n\nThis is strictly for coverage support while I handle work that normally sits with the regular project lead. Once the period ends, the temporary access can be removed.\n\nPlease let me know if you want manager confirmation attached before you process it.\n\nThanks,\nAarav Kapoor\naarav.kapoor@everfieldhomes.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Aarav Kapoor",
+        "senderEmail": "aarav.kapoor@everfieldhomes.com",
+        "recipientName": "Madison Ward",
+        "recipientEmail": "madison.ward@everfieldhomes.com",
+        "requesterName": "Aarav Kapoor",
+        "requesterEmail": "aarav.kapoor@everfieldhomes.com",
+        "targetName": "Aarav Kapoor",
+        "targetEmail": "aarav.kapoor@everfieldhomes.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "18.09.2026",
+        "endDate": "30.09.2026",
+        "systems": [
+          {
+            "systemName": "Procore",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Project Manager"
+          },
+          {
+            "systemName": "DocuSign",
+            "currentAccessLevel": "Sender",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: derek.hayes@northbrookcharity.com\nFrom: lina.farouk@northbrookcharity.com\nSubject: Temporary Blackbaud access increase for audit week\n\nHi Derek,\n\nI need to request a temporary access change for Lina Farouk, lina.farouk@northbrookcharity.com. I’m the requester as well, so this is coming directly from me because I’ll be covering the audit preparation and evidence pull on short notice.\n\nCould you please review an update in Blackbaud for the period 19.09.2026 through 23.09.2026 only? Right now Lina Farouk (lina.farouk@northbrookcharity.com) has User access, and I need Manager access during that window so I can complete the checks, run the required reports, and validate records for the audit team.\n\nDetails below for convenience:\n- System: Blackbaud\n- Current level: User\n- Requested level: Manager\n- Duration: temporary, from 19.09.2026 to 23.09.2026\n\nIf anything else is needed before you can process it, let me know and I’ll send it over.\n\nBest regards,\nLina Farouk\nDevelopment Operations\nlina.farouk@northbrookcharity.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Lina Farouk",
+        "senderEmail": "lina.farouk@northbrookcharity.com",
+        "recipientName": "Derek Hayes",
+        "recipientEmail": "derek.hayes@northbrookcharity.com",
+        "requesterName": "Lina Farouk",
+        "requesterEmail": "lina.farouk@northbrookcharity.com",
+        "targetName": "Lina Farouk",
+        "targetEmail": "lina.farouk@northbrookcharity.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "19.09.2026",
+        "endDate": "23.09.2026",
+        "systems": [
+          {
+            "systemName": "Blackbaud",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Manager"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: sadie.brooks@clearwaterrail.com\nFrom: diego.mendez@clearwaterrail.com\nSubject: SAP access approved\n\nHi Sadie,\n\nYour access change has been approved.\n\nFor the record, this applies to Sadie Brooks, sadie.brooks@clearwaterrail.com, following your move into the new position. Effective 20.09.2026, the SAP profile will be updated on a permanent basis from User to Operations Manager.\n\nQuick summary:\nSadie Brooks\nsadie.brooks@clearwaterrail.com\nSAP\ncurrent level: User\nnew level: Operations Manager\nstart date: 20.09.2026\npermanent change\n\nIf you still see the old permissions after the update cycle, send me a note and I’ll check it.\n\nRegards,\nDiego Mendez\nAccess Administration\nclearwaterrail.com\n\ndiego.mendez@clearwaterrail.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Diego Mendez",
+        "senderEmail": "diego.mendez@clearwaterrail.com",
+        "recipientName": "Sadie Brooks",
+        "recipientEmail": "sadie.brooks@clearwaterrail.com",
+        "requesterName": "Sadie Brooks",
+        "requesterEmail": "sadie.brooks@clearwaterrail.com",
+        "targetName": "Sadie Brooks",
+        "targetEmail": "sadie.brooks@clearwaterrail.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "20.09.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Operations Manager"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: emma.clarke@verdantpixel.com\nFrom: hiro.tanaka@verdantpixel.com\nSubject: Access update request for Jira and Confluence\n\nHi Emma,\n\nCould you please review an access change for Hiro Tanaka (hiro.tanaka@verdantpixel.com)? I’m putting this through for myself because I’ve taken on additional project coordination responsibilities and need broader permissions to manage workflow settings and team spaces going forward.\n\nFor Hiro Tanaka at hiro.tanaka@verdantpixel.com, I need the following from 06.07.2026 on a permanent basis:\n\n- Jira: change from User to Admin\n- Confluence: change from Viewer to User\n\nThis is tied to current project needs rather than a short-term handover, so permanent access from the start date would be best.\n\nIf there’s any formality I’ve missed, let me know and I’ll sort it out.\n\nBest,\nHiro Tanaka\nhiro.tanaka@verdantpixel.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Hiro Tanaka",
+        "senderEmail": "hiro.tanaka@verdantpixel.com",
+        "recipientName": "Emma Clarke",
+        "recipientEmail": "emma.clarke@verdantpixel.com",
+        "requesterName": "Hiro Tanaka",
+        "requesterEmail": "hiro.tanaka@verdantpixel.com",
+        "targetName": "Hiro Tanaka",
+        "targetEmail": "hiro.tanaka@verdantpixel.com",
+        "reasonCode": "project_need",
+        "durationType": "permanent",
+        "startDate": "06.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Jira",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          },
+          {
+            "systemName": "Confluence",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: daniel.murphy@harborcrestmedia.com\nFrom: camila.souza@harborcrestmedia.com\nSubject: Temporary access adjustment while I cover new responsibilities\n\nHi Daniel,\n\nCould you help with a temporary permissions update for Camila Souza, camila.souza@harborcrestmedia.com? I’ve recently stepped into some expanded duties as part of a role transition, and I need a bit more room in the tools for the next couple of weeks.\n\nPlease set this up for Camila Souza (camila.souza@harborcrestmedia.com) from 11/07/2026 through 25/07/2026:\n\nName: Camila Souza\nPeriod: temporary, 11/07/2026 to 25/07/2026\n\nSalesforce — move from Viewer to User\nSlack — move from User to Admin\n\nOnce the temporary assignment wraps up on 25/07/2026, the elevated access can be removed.\n\nThanks for taking a look.\n\nKind regards,\nCamila Souza\ncamila.souza@harborcrestmedia.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Camila Souza",
+        "senderEmail": "camila.souza@harborcrestmedia.com",
+        "recipientName": "Daniel Murphy",
+        "recipientEmail": "daniel.murphy@harborcrestmedia.com",
+        "requesterName": "Camila Souza",
+        "requesterEmail": "camila.souza@harborcrestmedia.com",
+        "targetName": "Camila Souza",
+        "targetEmail": "camila.souza@harborcrestmedia.com",
+        "reasonCode": "role_change",
+        "durationType": "temporary",
+        "startDate": "11.07.2026",
+        "endDate": "25.07.2026",
+        "systems": [
+          {
+            "systemName": "Salesforce",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "Slack",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: jonas.weber@ivorystreamfinance.com\nFrom: aisha.khan@ivorystreamfinance.com\nSubject: Re: Access request approved for SAP and Workday\n\nHi Jonas,\n\nYour access request has been granted.\n\nAs requested for Jonas Weber (jonas.weber@ivorystreamfinance.com), the temporary changes will be applied for the coverage period from 09.07.2026 to 19.07.2026.\n\nDetails:\n- SAP: approved from Viewer to User\n- Workday: approved from None to Viewer\n\nThis approval is specifically to support coverage while the team is short-handed, and the access is limited to the dates above. After 19.07.2026, it will roll back in line with the temporary arrangement.\n\nIf anything looks off once it is active, just reply to this email and I’ll check it.\n\nBest regards,\nAisha Khan\naisha.khan@ivorystreamfinance.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Aisha Khan",
+        "senderEmail": "aisha.khan@ivorystreamfinance.com",
+        "recipientName": "Jonas Weber",
+        "recipientEmail": "jonas.weber@ivorystreamfinance.com",
+        "requesterName": "Jonas Weber",
+        "requesterEmail": "jonas.weber@ivorystreamfinance.com",
+        "targetName": "Jonas Weber",
+        "targetEmail": "jonas.weber@ivorystreamfinance.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "09.07.2026",
+        "endDate": "19.07.2026",
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "Workday",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "Viewer"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: maya.patel@bluehorizonretail.com\nFrom: liam.oconnor@bluehorizonretail.com\nSubject: Urgent temporary AWS Console access request\n\nHi Maya,\n\nI need a quick permissions change for Liam O'Connor at liam.oconnor@bluehorizonretail.com because I’m helping with an active incident and need broader console access to support the response safely and directly.\n\nPlease arrange the following for Liam O'Connor (liam.oconnor@bluehorizonretail.com) on a temporary basis from 05.07.2026 to 08.07.2026:\n\n- AWS Console: ReadOnly to PowerUser\n\nThis is only for the incident window, not a permanent change. I’d appreciate it if you could review it as soon as possible given the operational impact, but of course I’m just submitting the request here rather than assuming anything.\n\nThanks,\nLiam O'Connor\nliam.oconnor@bluehorizonretail.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Liam O'Connor",
+        "senderEmail": "liam.oconnor@bluehorizonretail.com",
+        "recipientName": "Maya Patel",
+        "recipientEmail": "maya.patel@bluehorizonretail.com",
+        "requesterName": "Liam O'Connor",
+        "requesterEmail": "liam.oconnor@bluehorizonretail.com",
+        "targetName": "Liam O'Connor",
+        "targetEmail": "liam.oconnor@bluehorizonretail.com",
+        "reasonCode": "incident_response",
+        "durationType": "temporary",
+        "startDate": "05.07.2026",
+        "endDate": "08.07.2026",
+        "systems": [
+          {
+            "systemName": "AWS Console",
+            "currentAccessLevel": "ReadOnly",
+            "requestedAccessLevel": "PowerUser"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: henry.adams@stoneharborfoods.com\nFrom: yuki.nakamura@stoneharborfoods.com\nSubject: New starter access request for Workday and Jira\n\nHi Henry,\n\nI’m writing to request a permanent access adjustment for Yuki Nakamura (yuki.nakamura@stoneharborfoods.com) as part of my onboarding. I’m still getting set up across the core internal tools, and I need the standard working access in place so I can begin handling day-to-day tasks without delays.\n\nFor Yuki Nakamura at yuki.nakamura@stoneharborfoods.com, please apply the following starting 13.07.2026, permanently:\n\n- Workday: change from Viewer to User\n- Jira: change from None to User\n\nThis is a regular onboarding request rather than a temporary assignment, so the access should remain in place after the start date.\n\nPlease let me know if you need anything else from me to process it.\n\nBest regards,\nYuki Nakamura\nyuki.nakamura@stoneharborfoods.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Yuki Nakamura",
+        "senderEmail": "yuki.nakamura@stoneharborfoods.com",
+        "recipientName": "Henry Adams",
+        "recipientEmail": "henry.adams@stoneharborfoods.com",
+        "requesterName": "Yuki Nakamura",
+        "requesterEmail": "yuki.nakamura@stoneharborfoods.com",
+        "targetName": "Yuki Nakamura",
+        "targetEmail": "yuki.nakamura@stoneharborfoods.com",
+        "reasonCode": "onboarding",
+        "durationType": "permanent",
+        "startDate": "13.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Workday",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "Jira",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: grace.lee@mapleforgeindustries.com\nFrom: rafael.costa@mapleforgeindustries.com\nSubject: Re: Access update approved for Ethan Brooks\n\nHi Grace,\n\nI’ve reviewed your access change request and it is approved.\n\nFor coverage while the team is rotating support, we will apply the temporary updates for Ethan Brooks (ethan.brooks@mapleforgeindustries.com) from 14.07.2026 through 28.07.2026.\n\nThe approved changes are:\n- ServiceNow: Viewer to User\n- Okta: User to Admin\n\nThis was submitted by Grace Lee, and I’m noting your contact here as grace.lee@mapleforgeindustries.com for the request trail. The changes are authorized only for the period above and should be reverted after 28.07.2026 unless a follow-up request is submitted.\n\nIf anything needs adjusting before the start date, let me know.\n\nBest regards,\nRafael Costa\nAccess Governance\nrafael.costa@mapleforgeindustries.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Rafael Costa",
+        "senderEmail": "rafael.costa@mapleforgeindustries.com",
+        "recipientName": "Grace Lee",
+        "recipientEmail": "grace.lee@mapleforgeindustries.com",
+        "requesterName": "Grace Lee",
+        "requesterEmail": "grace.lee@mapleforgeindustries.com",
+        "targetName": "Ethan Brooks",
+        "targetEmail": "ethan.brooks@mapleforgeindustries.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "14.07.2026",
+        "endDate": "28.07.2026",
+        "systems": [
+          {
+            "systemName": "ServiceNow",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "Okta",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: marcus.hill@sunspireanalytics.com\nFrom: elena.petrova@sunspireanalytics.com\nSubject: Temporary Power BI access request for audit work\n\nHi Marcus,\n\nCould you please help with a short-term access change for me?\n\nElena Petrova (elena.petrova@sunspireanalytics.com)\nAccess needed for internal audit review\nApplies to: Elena Petrova at elena.petrova@sunspireanalytics.com\nWindow: 16/07/2026 to 20/07/2026\nChange requested: Power BI from Viewer to Contributor\nThis is temporary only\n\nI need the elevated Power BI access so I can prepare and adjust the supporting audit material directly during the review period, rather than routing every change through someone else. Once the audit closes on 20/07/2026, the extra rights can be removed.\n\nPlease let me know if you need anything else from my side.\n\nRegards,\nElena Petrova\nFinance Analytics\nelena.petrova@sunspireanalytics.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Elena Petrova",
+        "senderEmail": "elena.petrova@sunspireanalytics.com",
+        "recipientName": "Marcus Hill",
+        "recipientEmail": "marcus.hill@sunspireanalytics.com",
+        "requesterName": "Elena Petrova",
+        "requesterEmail": "elena.petrova@sunspireanalytics.com",
+        "targetName": "Elena Petrova",
+        "targetEmail": "elena.petrova@sunspireanalytics.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "16.07.2026",
+        "endDate": "20.07.2026",
+        "systems": [
+          {
+            "systemName": "Power BI",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Contributor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: lucas.bennett@redcanyonmobility.com\nFrom: fatima.zahra@redcanyonmobility.com\nSubject: Access request for GitHub and Jenkins\n\nHi Lucas,\n\nI’m writing to request a permanent access adjustment effective 18.07.2026 for my current project work.\n\nI’m Fatima Zahra, and my email is fatima.zahra@redcanyonmobility.com. The update is for Fatima Zahra (fatima.zahra@redcanyonmobility.com), since I’ve taken on build and repo tasks that need a bit more than my current permissions.\n\nSpecifically, could you review these changes:\n- GitHub: Read to Write\n- Jenkins: Viewer to User\n\nThis is tied to ongoing delivery work, so I’m asking for the change to remain in place permanently rather than for a limited window. At the moment I can review artifacts and code, but I can’t push the updates or work through the pipeline steps directly, which is slowing things down for the team.\n\nIf there’s a form or approval trail you want attached, I can send it over.\n\nThanks,\nFatima Zahra\nPlatform Engineering\nfatima.zahra@redcanyonmobility.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Fatima Zahra",
+        "senderEmail": "fatima.zahra@redcanyonmobility.com",
+        "recipientName": "Lucas Bennett",
+        "recipientEmail": "lucas.bennett@redcanyonmobility.com",
+        "requesterName": "Fatima Zahra",
+        "requesterEmail": "fatima.zahra@redcanyonmobility.com",
+        "targetName": "Fatima Zahra",
+        "targetEmail": "fatima.zahra@redcanyonmobility.com",
+        "reasonCode": "project_need",
+        "durationType": "permanent",
+        "startDate": "18.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "GitHub",
+            "currentAccessLevel": "Read",
+            "requestedAccessLevel": "Write"
+          },
+          {
+            "systemName": "Jenkins",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: sara.ahmed@everdawnbiotech.com\nFrom: mikkel.hansen@everdawnbiotech.com\nSubject: LIMS access approved\n\nHi Sara,\n\nYour request has been granted.\n\nDetails below:\n- Request submitted by Sara Ahmed, noted under sara.ahmed@everdawnbiotech.com\n- Access applies to Sara Ahmed (sara.ahmed@everdawnbiotech.com)\n- Effective date: 20.07.2026\n- Duration: permanent\n- System: LIMS\n- Change: User to Supervisor\n\nThis approval aligns with your role change, so the LIMS supervisor rights will be updated on a permanent basis starting 20.07.2026. If you don’t see the new level after provisioning is completed, send me a note and I’ll check with the admin side.\n\nBest,\nMikkel Hansen\nIT Operations\nmikkel.hansen@everdawnbiotech.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Mikkel Hansen",
+        "senderEmail": "mikkel.hansen@everdawnbiotech.com",
+        "recipientName": "Sara Ahmed",
+        "recipientEmail": "sara.ahmed@everdawnbiotech.com",
+        "requesterName": "Sara Ahmed",
+        "requesterEmail": "sara.ahmed@everdawnbiotech.com",
+        "targetName": "Sara Ahmed",
+        "targetEmail": "sara.ahmed@everdawnbiotech.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "20.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "LIMS",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Supervisor"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: natalie.cooper@clearwaveinsurance.com\nFrom: andrei.popescu@clearwaveinsurance.com\nSubject: Temporary Salesforce access for Ioana Marin\n\nHi Natalie,\n\nPlease could you arrange a temporary Salesforce access change for Ioana Marin (ioana.marin@clearwaveinsurance.com)? I’m submitting this as the requester, Andrei Popescu, and my contact is andrei.popescu@clearwaveinsurance.com.\n\nThis is needed because Ioana is covering a temporary assignment and will need standard working access during that period, rather than view-only access.\n\nRequested change:\n- Salesforce: Viewer to User\n\nTiming:\n- Start: 21.07.2026\n- End: 10.08.2026\n\nThe change should only remain active for that window, from 21.07.2026 until 10.08.2026. After the assignment wraps up, her access can revert to the previous level.\n\nIf you need manager confirmation or want this sent through a different queue, I can do that.\n\nKind regards,\nAndrei Popescu\nCommercial Operations\nandrei.popescu@clearwaveinsurance.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Andrei Popescu",
+        "senderEmail": "andrei.popescu@clearwaveinsurance.com",
+        "recipientName": "Natalie Cooper",
+        "recipientEmail": "natalie.cooper@clearwaveinsurance.com",
+        "requesterName": "Andrei Popescu",
+        "requesterEmail": "andrei.popescu@clearwaveinsurance.com",
+        "targetName": "Ioana Marin",
+        "targetEmail": "ioana.marin@clearwaveinsurance.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "21.07.2026",
+        "endDate": "10.08.2026",
+        "systems": [
+          {
+            "systemName": "Salesforce",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: arjun.mehta@opalridgeventures.com\nFrom: chloe.martin@opalridgeventures.com\nSubject: Temporary access increase needed for July coverage\n\nHi Arjun,\n\nI need to request a temporary access change for me, Chloe Martin, while I cover finance ops and internal comms during the team handover period. Please apply this to Chloe Martin (chloe.martin@opalridgeventures.com) from 07.07.2026 through 17.07.2026 only.\n\nThe changes I need are:\n- NetSuite: currently User, requested Admin\n- Slack: currently Member, requested Workspace Admin\n\nThis is just for coverage support while a few routine admin tasks are being redistributed, so I only need the elevated rights for that window and not beyond it. If anything needs to be documented differently on your side, let me know and I can send it over.\n\nThanks for taking a look.\n\nBest,\nChloe Martin\nchloe.martin@opalridgeventures.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Chloe Martin",
+        "senderEmail": "chloe.martin@opalridgeventures.com",
+        "recipientName": "Arjun Mehta",
+        "recipientEmail": "arjun.mehta@opalridgeventures.com",
+        "requesterName": "Chloe Martin",
+        "requesterEmail": "chloe.martin@opalridgeventures.com",
+        "targetName": "Chloe Martin",
+        "targetEmail": "chloe.martin@opalridgeventures.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "07.07.2026",
+        "endDate": "17.07.2026",
+        "systems": [
+          {
+            "systemName": "NetSuite",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          },
+          {
+            "systemName": "Slack",
+            "currentAccessLevel": "Member",
+            "requestedAccessLevel": "Workspace Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: jack.turner@wildpinehospitality.com\nFrom: priya.nair@wildpinehospitality.com\nSubject: Re: Tableau access request\n\nHi Jack,\n\nI reviewed the temporary access request you submitted for Jack Turner, and I’m writing back regarding Jack Turner (jack.turner@wildpinehospitality.com).\n\nFor the period 22.07.2026 to 31.07.2026, the request to move Tableau from Viewer to Creator has been denied.\n\nSummary below:\nJack Turner\njack.turner@wildpinehospitality.com\nTableau: Viewer -> Creator\nRequested for a short-term project need\nWindow requested: 22.07.2026 to 31.07.2026\nDecision: denied\n\nNo changes will be made to your current Tableau access at this time. If your project requirements change, please send through a revised request using the usual process.\n\nRegards,\nPriya Nair\npriya.nair@wildpinehospitality.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Priya Nair",
+        "senderEmail": "priya.nair@wildpinehospitality.com",
+        "recipientName": "Jack Turner",
+        "recipientEmail": "jack.turner@wildpinehospitality.com",
+        "requesterName": "Jack Turner",
+        "requesterEmail": "jack.turner@wildpinehospitality.com",
+        "targetName": "Jack Turner",
+        "targetEmail": "jack.turner@wildpinehospitality.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "22.07.2026",
+        "endDate": "31.07.2026",
+        "systems": [
+          {
+            "systemName": "Tableau",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Creator"
+          }
+        ],
+        "decisionStatus": "denied"
+      }
+    },
+    {
+      "emailText": "To: emily.scott@frostlineaero.com\nFrom: diego.herrera@frostlineaero.com\nSubject: Urgent temporary access request for incident work\n\nHi Emily,\n\nCould you please help with a temporary uplift for me? I’m Diego Herrera, and I need broader access so I can support the current incident response work without waiting on someone else to run every check.\n\nPlease update Diego Herrera (diego.herrera@frostlineaero.com) for the period 06.07.2026 to 12.07.2026.\n\nAt the moment I have Reader in Azure Portal and need Contributor there. In Splunk, my current level is User and I need Power User for the same temporary window. This is only tied to the incident response effort and should end on 12.07.2026.\n\nI’d appreciate it if you could process the request when you have a moment. If you need me to put anything into a ticket as well, happy to do that.\n\nThanks,\nDiego Herrera\nDiego Herrera\nDiego Herrera\ndiego.herrera@frostlineaero.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Diego Herrera",
+        "senderEmail": "diego.herrera@frostlineaero.com",
+        "recipientName": "Emily Scott",
+        "recipientEmail": "emily.scott@frostlineaero.com",
+        "requesterName": "Diego Herrera",
+        "requesterEmail": "diego.herrera@frostlineaero.com",
+        "targetName": "Diego Herrera",
+        "targetEmail": "diego.herrera@frostlineaero.com",
+        "reasonCode": "incident_response",
+        "durationType": "temporary",
+        "startDate": "06.07.2026",
+        "endDate": "12.07.2026",
+        "systems": [
+          {
+            "systemName": "Azure Portal",
+            "currentAccessLevel": "Reader",
+            "requestedAccessLevel": "Contributor"
+          },
+          {
+            "systemName": "Splunk",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Power User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: benjamin.reed@larkspurdesign.com\nFrom: zanele.dlamini@larkspurdesign.com\nSubject: Access removal for Musa Khumalo\n\nHi Benjamin,\n\nPlease process a temporary access change related to an offboarding action for Musa Khumalo (musa.khumalo@larkspurdesign.com). I’m submitting this as Zanele Dlamini, and my email is zanele.dlamini@larkspurdesign.com.\n\nThe requested window is 23.07.2026 to 24.07.2026, just to ensure the account state is updated during the exit steps and checked off properly.\n\nDetails:\n- Google Workspace Admin: current access is Admin, change requested is Suspended\n- Dropbox Business: current access is User, change requested is Removed\n\nThis is only for the offboarding process for Musa Khumalo, so the changes above are the full scope of what I’m asking for. Please let me know if you want this mirrored in any other internal queue, but for now I wanted to send it directly so it doesn’t get missed.\n\nThank you,\nZanele Dlamini\nzanele.dlamini@larkspurdesign.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Zanele Dlamini",
+        "senderEmail": "zanele.dlamini@larkspurdesign.com",
+        "recipientName": "Benjamin Reed",
+        "recipientEmail": "benjamin.reed@larkspurdesign.com",
+        "requesterName": "Zanele Dlamini",
+        "requesterEmail": "zanele.dlamini@larkspurdesign.com",
+        "targetName": "Musa Khumalo",
+        "targetEmail": "musa.khumalo@larkspurdesign.com",
+        "reasonCode": "offboarding",
+        "durationType": "temporary",
+        "startDate": "23.07.2026",
+        "endDate": "24.07.2026",
+        "systems": [
+          {
+            "systemName": "Google Workspace Admin",
+            "currentAccessLevel": "Admin",
+            "requestedAccessLevel": "Suspended"
+          },
+          {
+            "systemName": "Dropbox Business",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Removed"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: owen.price@driftstonecapital.com\nFrom: helena.novak@driftstonecapital.com\nSubject: Approval confirmed for temporary SAP and SharePoint update\n\nHi Owen,\n\nYour request has been approved.\n\nI reviewed the temporary access change submitted for Owen Price, and this confirmation applies to Owen Price (owen.price@driftstonecapital.com). The access update is granted for the audit work period from 24.07.2026 through 05.08.2026.\n\nDetails:\n- SAP: current access User, approved change to Display All\n- SharePoint: current access Member, approved change to Owner\n\nThis was requested to meet an audit requirement, and the elevated access is approved only for the dates above. After 05.08.2026, the temporary rights should be removed in line with the normal expiry process.\n\nIf you notice anything missing once the changes land, reply to this email and I’ll recheck the setup.\n\nRegards,\nHelena Novak\nhelena.novak@driftstonecapital.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Helena Novak",
+        "senderEmail": "helena.novak@driftstonecapital.com",
+        "recipientName": "Owen Price",
+        "recipientEmail": "owen.price@driftstonecapital.com",
+        "requesterName": "Owen Price",
+        "requesterEmail": "owen.price@driftstonecapital.com",
+        "targetName": "Owen Price",
+        "targetEmail": "owen.price@driftstonecapital.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "24.07.2026",
+        "endDate": "05.08.2026",
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Display All"
+          },
+          {
+            "systemName": "SharePoint",
+            "currentAccessLevel": "Member",
+            "requestedAccessLevel": "Owner"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: thomas.walker@copperleafsystems.com\nFrom: leila.haddad@copperleafsystems.com\nSubject: HubSpot access update request\n\nHi Thomas,\n\nI’m writing to request an access change for me, Leila Haddad. As part of my role change, I now need editing capability in HubSpot rather than read-only access so I can maintain campaign records directly instead of routing updates through the team.\n\nCould you please update Leila Haddad (leila.haddad@copperleafsystems.com) as follows, effective 26.07.2026 on a permanent basis:\n\n- HubSpot: change from Viewer to Editor\n\nIf you need anything else from my side before processing it, let me know. Thanks for taking a look.\n\nBest regards,\nLeila Haddad\nleila.haddad@copperleafsystems.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Leila Haddad",
+        "senderEmail": "leila.haddad@copperleafsystems.com",
+        "recipientName": "Thomas Walker",
+        "recipientEmail": "thomas.walker@copperleafsystems.com",
+        "requesterName": "Leila Haddad",
+        "requesterEmail": "leila.haddad@copperleafsystems.com",
+        "targetName": "Leila Haddad",
+        "targetEmail": "leila.haddad@copperleafsystems.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "26.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "HubSpot",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Editor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: hannah.moore@oakriverpharma.com\nFrom: wei.chen@oakriverpharma.com\nSubject: Access approved for Luca in Veeva\n\nHi Hannah,\n\nThis is confirmed. The request you submitted for Luca Romano has been granted.\n\nFor reference:\nLuca Romano (luca.romano@oakriverpharma.com)\nRequested by Hannah Moore\nContact on the request: hannah.moore@oakriverpharma.com\nCoverage period: 27/07/2026 through 18/08/2026\nReason: temporary support assignment\n\nAccess to be applied:\n- Veeva: Viewer to User\n\nThe temporary change is approved for the dates above and should be available from 27/07/2026. If anything looks off once Luca logs in, send me a note and we’ll check it.\n\nRegards,\nWei Chen\nwei.chen@oakriverpharma.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Wei Chen",
+        "senderEmail": "wei.chen@oakriverpharma.com",
+        "recipientName": "Hannah Moore",
+        "recipientEmail": "hannah.moore@oakriverpharma.com",
+        "requesterName": "Hannah Moore",
+        "requesterEmail": "hannah.moore@oakriverpharma.com",
+        "targetName": "Luca Romano",
+        "targetEmail": "luca.romano@oakriverpharma.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "27.07.2026",
+        "endDate": "18.08.2026",
+        "systems": [
+          {
+            "systemName": "Veeva",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: ethan.carter@brightmosaictech.com\nFrom: sofia.papadopoulos@brightmosaictech.com\nSubject: Temporary access request for current project work\n\nHi Ethan,\n\nCould you help with a temporary access update for me? I’m Sofia Papadopoulos, and I need the additional permissions for an active project that runs across app delivery and environment checks.\n\nPlease update Sofia Papadopoulos (sofia.papadopoulos@brightmosaictech.com) for the period 28.07.2026 to 15.08.2026.\n\nThe changes I need are:\n- In GitLab, move my access from Reporter to Developer\n- In Kubernetes Dashboard, I currently have no access and need Viewer\n\nThis is just for the project window above, not a permanent change. The extra GitLab rights will let me handle merge-related tasks directly, and the dashboard visibility is needed so I can verify deployments without pulling someone else in every time.\n\nAppreciate your help when you have a moment.\n\nThanks,\nSofia Papadopoulos\nsofia.papadopoulos@brightmosaictech.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Sofia Papadopoulos",
+        "senderEmail": "sofia.papadopoulos@brightmosaictech.com",
+        "recipientName": "Ethan Carter",
+        "recipientEmail": "ethan.carter@brightmosaictech.com",
+        "requesterName": "Sofia Papadopoulos",
+        "requesterEmail": "sofia.papadopoulos@brightmosaictech.com",
+        "targetName": "Sofia Papadopoulos",
+        "targetEmail": "sofia.papadopoulos@brightmosaictech.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "28.07.2026",
+        "endDate": "15.08.2026",
+        "systems": [
+          {
+            "systemName": "GitLab",
+            "currentAccessLevel": "Reporter",
+            "requestedAccessLevel": "Developer"
+          },
+          {
+            "systemName": "Kubernetes Dashboard",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "Viewer"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: rachel.green@mistvalecomms.com\nFrom: samuel.mensah@mistvalecomms.com\nSubject: Access change request for support coverage\n\nHi Rachel,\n\nPlease can you arrange a permanent update to my system access from 29.07.2026 onward? I’m taking on broader coverage support responsibilities, so I need a higher level in the tools I’m now expected to manage day to day.\n\nDetails below:\n- Samuel Mensah will be the person using the access, and the account is samuel.mensah@mistvalecomms.com.\n- In Zendesk, my current level is Agent and I need Admin.\n- In Salesforce, I’m currently set up as User and need Power User.\n\nThis request is for Samuel Mensah (samuel.mensah@mistvalecomms.com) and is intended to be permanent rather than time-limited. The expanded access will help me cover escalations and routine admin tasks without having to keep handing things off.\n\nLet me know if you want manager confirmation added on the thread, but otherwise that should be everything needed.\n\nBest,\nSamuel Mensah\nsamuel.mensah@mistvalecomms.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Samuel Mensah",
+        "senderEmail": "samuel.mensah@mistvalecomms.com",
+        "recipientName": "Rachel Green",
+        "recipientEmail": "rachel.green@mistvalecomms.com",
+        "requesterName": "Samuel Mensah",
+        "requesterEmail": "samuel.mensah@mistvalecomms.com",
+        "targetName": "Samuel Mensah",
+        "targetEmail": "samuel.mensah@mistvalecomms.com",
+        "reasonCode": "coverage_support",
+        "durationType": "permanent",
+        "startDate": "29.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Zendesk",
+            "currentAccessLevel": "Agent",
+            "requestedAccessLevel": "Admin"
+          },
+          {
+            "systemName": "Salesforce",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Power User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: peter.evans@rivershadebank.com\nFrom: anya.kowalski@rivershadebank.com\nSubject: Re: CyberArk request approved\n\nHi Peter,\n\nYour access request has been approved.\n\nThe temporary incident-response access for Peter Evans (peter.evans@rivershadebank.com) is granted from 30.07.2026 through 02.08.2026. This was submitted by Peter Evans, and I’m confirming back on the same request thread for peter.evans@rivershadebank.com.\n\nApproved change:\n- CyberArk: None to Privileged User\n\nPlease use the elevated access only within that response window. After 02.08.2026, the temporary permission will expire in line with the request. If you run into any issue activating it, let me know and I’ll check with the access team.\n\nRegards,\nAnya Kowalski\nanya.kowalski@rivershadebank.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Anya Kowalski",
+        "senderEmail": "anya.kowalski@rivershadebank.com",
+        "recipientName": "Peter Evans",
+        "recipientEmail": "peter.evans@rivershadebank.com",
+        "requesterName": "Peter Evans",
+        "requesterEmail": "peter.evans@rivershadebank.com",
+        "targetName": "Peter Evans",
+        "targetEmail": "peter.evans@rivershadebank.com",
+        "reasonCode": "incident_response",
+        "durationType": "temporary",
+        "startDate": "30.07.2026",
+        "endDate": "02.08.2026",
+        "systems": [
+          {
+            "systemName": "CyberArk",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "Privileged User"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: david.foster@pineharborlegal.com\nFrom: mariana.silva@pineharborlegal.com\nSubject: Access request for onboarding\n\nHi David,\n\nAs part of my onboarding, could you please arrange the following permanent access changes effective 31.07.2026 for Mariana Silva (mariana.silva@pineharborlegal.com)? I’m the requester as well, so this is for my own account: Mariana Silva, mariana.silva@pineharborlegal.com.\n\nThe access needed is:\n- iManage: currently None, requested User\n- DocuSign: currently Viewer, requested Sender\n\nThese should be set up as permanent access from the start date above; there is no temporary end date for this one.\n\nIf anything else is needed from me before it can be processed, please let me know and I’ll send it over.\n\nBest regards,\nMariana Silva\nmariana.silva@pineharborlegal.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Mariana Silva",
+        "senderEmail": "mariana.silva@pineharborlegal.com",
+        "recipientName": "David Foster",
+        "recipientEmail": "david.foster@pineharborlegal.com",
+        "requesterName": "Mariana Silva",
+        "requesterEmail": "mariana.silva@pineharborlegal.com",
+        "targetName": "Mariana Silva",
+        "targetEmail": "mariana.silva@pineharborlegal.com",
+        "reasonCode": "onboarding",
+        "durationType": "permanent",
+        "startDate": "31.07.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "iManage",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "DocuSign",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Sender"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: laura.jenkins@granitemeridian.com\nFrom: tariq.hussain@granitemeridian.com\nSubject: Temporary Asana access for Nina Flores\n\nHi Laura,\n\nCould you please help with a temporary access change tied to a project need?\n\nTariq Hussain (tariq.hussain@granitemeridian.com) is submitting this request for Nina Flores, nina.flores@granitemeridian.com.\n\nRequested coverage:\nNina Flores / nina.flores@granitemeridian.com\n01.08.2026 through 21.08.2026\nTemporary access only\n\nSystem change needed:\nAsana — current level: Viewer; requested level: Editor\n\nNina needs the higher level during that project window so she can actively update tasks rather than just review them. Once 21.08.2026 has passed, the temporary access can end.\n\nThanks for taking a look.\n\nBest,\nTariq Hussain\ntariq.hussain@granitemeridian.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Tariq Hussain",
+        "senderEmail": "tariq.hussain@granitemeridian.com",
+        "recipientName": "Laura Jenkins",
+        "recipientEmail": "laura.jenkins@granitemeridian.com",
+        "requesterName": "Tariq Hussain",
+        "requesterEmail": "tariq.hussain@granitemeridian.com",
+        "targetName": "Nina Flores",
+        "targetEmail": "nina.flores@granitemeridian.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "01.08.2026",
+        "endDate": "21.08.2026",
+        "systems": [
+          {
+            "systemName": "Asana",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Editor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: mason.bell@solsticegrid.com\nFrom: claire.dubois@solsticegrid.com\nSubject: Re: Access update approved\n\nHi Mason,\n\nYour access change has been approved and will be applied permanently effective 02.08.2026.\n\nThis approval is for Mason Bell, mason.bell@solsticegrid.com. As requested by Mason Bell (mason.bell@solsticegrid.com), the change reflects your role change.\n\nThe updates granted are:\n- Oracle ERP: User to Approver\n- Power BI: Viewer to Member\n\nThere is no end date associated with this update, as it is a permanent change linked to your new responsibilities.\n\nIf you don’t see the new permissions after processing, just reply here and we can check it.\n\nRegards,\nClaire Dubois\nclaire.dubois@solsticegrid.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Claire Dubois",
+        "senderEmail": "claire.dubois@solsticegrid.com",
+        "recipientName": "Mason Bell",
+        "recipientEmail": "mason.bell@solsticegrid.com",
+        "requesterName": "Mason Bell",
+        "requesterEmail": "mason.bell@solsticegrid.com",
+        "targetName": "Mason Bell",
+        "targetEmail": "mason.bell@solsticegrid.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "02.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Oracle ERP",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Approver"
+          },
+          {
+            "systemName": "Power BI",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Member"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: julian.brooks@quartzharbor.com\nFrom: noor.alfarsi@quartzharbor.com\nSubject: Temporary access needed for audit work\n\nHi Julian,\n\nI need a temporary permissions update to support an audit review I’m handling in August. This request is for me, Noor Al Farsi (noor.alfarsi@quartzharbor.com), and the account to be updated is also Noor Al Farsi, noor.alfarsi@quartzharbor.com.\n\nPlease set the access from 03.08.2026 through 17.08.2026 only.\n\nRequested changes:\n- SharePoint: current access is Visitor, requested access is Member\n- Box: current access is Viewer, requested access is Editor\n\nThe higher access is just for the audit period so I can review and work with the relevant files directly. After 17.08.2026, the temporary access can be removed.\n\nMany thanks,\nNoor Al Farsi\nnoor.alfarsi@quartzharbor.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Noor Al Farsi",
+        "senderEmail": "noor.alfarsi@quartzharbor.com",
+        "recipientName": "Julian Brooks",
+        "recipientEmail": "julian.brooks@quartzharbor.com",
+        "requesterName": "Noor Al Farsi",
+        "requesterEmail": "noor.alfarsi@quartzharbor.com",
+        "targetName": "Noor Al Farsi",
+        "targetEmail": "noor.alfarsi@quartzharbor.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "03.08.2026",
+        "endDate": "17.08.2026",
+        "systems": [
+          {
+            "systemName": "SharePoint",
+            "currentAccessLevel": "Visitor",
+            "requestedAccessLevel": "Member"
+          },
+          {
+            "systemName": "Box",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Editor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: alice.johnson@embercoastshipping.com\nFrom: miguel.santos@embercoastshipping.com\nSubject: SAP access approved for coverage period\n\nHi Alice,\n\nConfirmed — your request has been granted.\n\nFor coverage support, Alice Johnson (alice.johnson@embercoastshipping.com) has been approved for a temporary SAP access change from 04.08.2026 to 12.08.2026. The request came from Alice Johnson, and the account being updated is Alice Johnson, alice.johnson@embercoastshipping.com.\n\nDetails:\nSAP\nCurrent level: Display\nApproved level: User\n\nThis approval is temporary only and applies during the dates above. After 12.08.2026, the elevated access should no longer remain in place.\n\nIf you need me to verify once it’s visible on your side, feel free to reply.\n\nRegards,\nMiguel Santos\nmiguel.santos@embercoastshipping.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Miguel Santos",
+        "senderEmail": "miguel.santos@embercoastshipping.com",
+        "recipientName": "Alice Johnson",
+        "recipientEmail": "alice.johnson@embercoastshipping.com",
+        "requesterName": "Alice Johnson",
+        "requesterEmail": "alice.johnson@embercoastshipping.com",
+        "targetName": "Alice Johnson",
+        "targetEmail": "alice.johnson@embercoastshipping.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "04.08.2026",
+        "endDate": "12.08.2026",
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "Display",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: george.baker@stellarbloom.com\nFrom: ines.ferreira@stellarbloom.com\nSubject: Temporary access update request for design tools\n\nHi George,\n\nI need a temporary access change while I cover a short assignment from 05.08.2026 through 14.08.2026. The access is for me, Ines Ferreira, and the target account is Ines Ferreira (ines.ferreira@stellarbloom.com).\n\nCould you please review the following changes?\n- Figma: currently Viewer, requested Editor\n- Miro: currently Member, requested Admin\n\nThis is only needed for the assignment window above, after that my usual permissions should be fine again. If there is any formality I missed, I can sort it quickly.\n\nThanks a lot,\nInes Ferreira\nines.ferreira@stellarbloom.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Ines Ferreira",
+        "senderEmail": "ines.ferreira@stellarbloom.com",
+        "recipientName": "George Baker",
+        "recipientEmail": "george.baker@stellarbloom.com",
+        "requesterName": "Ines Ferreira",
+        "requesterEmail": "ines.ferreira@stellarbloom.com",
+        "targetName": "Ines Ferreira",
+        "targetEmail": "ines.ferreira@stellarbloom.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "05.08.2026",
+        "endDate": "14.08.2026",
+        "systems": [
+          {
+            "systemName": "Figma",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Editor"
+          },
+          {
+            "systemName": "Miro",
+            "currentAccessLevel": "Member",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: samantha.reed@highmeadowlabs.com\nFrom: kofi.boateng@highmeadowlabs.com\nSubject: Access request for Databricks and Snowflake\n\nHi Samantha,\n\nCan you help with a permanent permissions update for Kofi Boateng (kofi.boateng@highmeadowlabs.com)? This is for my own account, Kofi Boateng at kofi.boateng@highmeadowlabs.com, and I need it in place starting 06.08.2026 because of ongoing project work that now requires direct hands-on access rather than read-only views.\n\nA quick summary below:\n- permanent change effective 06.08.2026\n- Databricks: Viewer to User\n- Snowflake: Reader to Analyst\n\nI’ve recently taken on work that involves running analysis and validating outputs myself, so the current levels are a bit limiting for day-to-day delivery. Please let me know if you want manager confirmation added, but hopefully this is enough to get the request moving.\n\nBest,\nKofi Boateng\nkofi.boateng@highmeadowlabs.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Kofi Boateng",
+        "senderEmail": "kofi.boateng@highmeadowlabs.com",
+        "recipientName": "Samantha Reed",
+        "recipientEmail": "samantha.reed@highmeadowlabs.com",
+        "requesterName": "Kofi Boateng",
+        "requesterEmail": "kofi.boateng@highmeadowlabs.com",
+        "targetName": "Kofi Boateng",
+        "targetEmail": "kofi.boateng@highmeadowlabs.com",
+        "reasonCode": "project_need",
+        "durationType": "permanent",
+        "startDate": "06.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Databricks",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "Snowflake",
+            "currentAccessLevel": "Reader",
+            "requestedAccessLevel": "Analyst"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: cole.harris@brookstoneaviation.com\nFrom: yara.nasser@brookstoneaviation.com\nSubject: Re: ServiceNow access request for Ava Mitchell\n\nHi Cole,\n\nI reviewed the request you submitted for Ava Mitchell (ava.mitchell@brookstoneaviation.com).\n\nThe request has been denied.\n\nThis was the temporary change requested for the period 07.08.2026 to 27.08.2026, tied to Ava Mitchell’s short assignment coverage.\n\nDetails from the request:\n- ServiceNow\n- current access: User\n- requested access: Admin\n\nFor tracking purposes, you are listed as the requester, Cole Harris, and I’m replying directly so you have the decision in writing. If you want to pursue a different level of access later, please send a fresh request and we can look at that separately.\n\nRegards,\nYara Nasser\nyara.nasser@brookstoneaviation.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Yara Nasser",
+        "senderEmail": "yara.nasser@brookstoneaviation.com",
+        "recipientName": "Cole Harris",
+        "recipientEmail": "cole.harris@brookstoneaviation.com",
+        "requesterName": "Cole Harris",
+        "requesterEmail": "cole.harris@brookstoneaviation.com",
+        "targetName": "Ava Mitchell",
+        "targetEmail": "ava.mitchell@brookstoneaviation.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "07.08.2026",
+        "endDate": "27.08.2026",
+        "systems": [
+          {
+            "systemName": "ServiceNow",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": "denied"
+      }
+    },
+    {
+      "emailText": "To: logan.wright@northstarcivic.com\nFrom: rina.das@northstarcivic.com\nSubject: Workday permission change following role move\n\nHi Logan,\n\nI’m writing to request a permanent Workday access update effective 08.08.2026, following my role change.\n\nPlease update Rina Das (rina.das@northstarcivic.com). This request is for my own account, so the person asking and the person whose access should change are the same: Rina Das at rina.das@northstarcivic.com.\n\nRight now I have Workday access at User level, but I need that changed to HR Partner so I can handle the responsibilities that now sit with my new position. Since this is tied to the role move, I’m requesting the change on a permanent basis rather than for a short period.\n\nIf you need any supporting note from my manager, I can send it over, but I wanted to get the request in front of you today.\n\nThanks,\nRina Das\nrina.das@northstarcivic.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Rina Das",
+        "senderEmail": "rina.das@northstarcivic.com",
+        "recipientName": "Logan Wright",
+        "recipientEmail": "logan.wright@northstarcivic.com",
+        "requesterName": "Rina Das",
+        "requesterEmail": "rina.das@northstarcivic.com",
+        "targetName": "Rina Das",
+        "targetEmail": "rina.das@northstarcivic.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "08.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Workday",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "HR Partner"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: mia.collins@velvetoakstudio.com\nFrom: tomasz.zielinski@velvetoakstudio.com\nSubject: Temporary Adobe Admin Console access while covering support\n\nHi Mia,\n\nI’m covering support for part of the month and need a temporary access uplift to handle the admin-side tasks that will come with that coverage.\n\nThe request is for Tomasz Zielinski, and the account to update is Tomasz Zielinski (tomasz.zielinski@velvetoakstudio.com). Dates would be 09.08.2026 to 24.08.2026 only.\n\nCould you please arrange this change:\n- Adobe Admin Console: current level User, requested level Admin\n\nOnce the coverage period ends on 24.08.2026, the elevated access should no longer be needed. I’d appreciate it if you could take a look when you have a moment.\n\nBest regards,\nTomasz Zielinski\ntomasz.zielinski@velvetoakstudio.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Tomasz Zielinski",
+        "senderEmail": "tomasz.zielinski@velvetoakstudio.com",
+        "recipientName": "Mia Collins",
+        "recipientEmail": "mia.collins@velvetoakstudio.com",
+        "requesterName": "Tomasz Zielinski",
+        "requesterEmail": "tomasz.zielinski@velvetoakstudio.com",
+        "targetName": "Tomasz Zielinski",
+        "targetEmail": "tomasz.zielinski@velvetoakstudio.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "09.08.2026",
+        "endDate": "24.08.2026",
+        "systems": [
+          {
+            "systemName": "Adobe Admin Console",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: ryan.cooper@ironcedarworks.com\nFrom: noura.benali@ironcedarworks.com\nSubject: Re: Access update approved for GitHub and AWS\n\nHi Ryan,\n\nYour access change request has been approved for the project work you noted.\n\nFor Ryan Cooper (ryan.cooper@ironcedarworks.com), the temporary changes will be active from 10.08.2026 through 20.08.2026.\n\nDetails:\n- GitHub: current access is Read, approved change to Maintain\n- AWS Console: current access is Billing, approved change to AdministratorAccess\n\nPlease use the elevated permissions only for the duration above. After 20.08.2026, the access should revert in line with standard controls unless a follow-up extension is submitted.\n\nIf anything looks off once the changes propagate, let me know and I can double-check the setup.\n\nBest,\nNoura Benali\nnoura.benali@ironcedarworks.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Noura Benali",
+        "senderEmail": "noura.benali@ironcedarworks.com",
+        "recipientName": "Ryan Cooper",
+        "recipientEmail": "ryan.cooper@ironcedarworks.com",
+        "requesterName": "Ryan Cooper",
+        "requesterEmail": "ryan.cooper@ironcedarworks.com",
+        "targetName": "Ryan Cooper",
+        "targetEmail": "ryan.cooper@ironcedarworks.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "10.08.2026",
+        "endDate": "20.08.2026",
+        "systems": [
+          {
+            "systemName": "GitHub",
+            "currentAccessLevel": "Read",
+            "requestedAccessLevel": "Maintain"
+          },
+          {
+            "systemName": "AWS Console",
+            "currentAccessLevel": "Billing",
+            "requestedAccessLevel": "AdministratorAccess"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: nathan.kelly@seabrighttextiles.com\nFrom: ana.ionescu@seabrighttextiles.com\nSubject: Temporary access suspension request for Vlad Georgescu\n\nHi Nathan,\n\nCould you please arrange a temporary shutdown of access for the offboarding process below?\n\nAna Ionescu (ana.ionescu@seabrighttextiles.com)\nEmployee affected: Vlad Georgescu - vlad.georgescu@seabrighttextiles.com\nWindow needed: 11.08.2026 to 13.08.2026\nReason: he is in the offboarding cycle and we need his accounts restricted during that period.\n\nPlease update these items:\n- ERPNext: change from User to Disabled\n- Google Workspace: change from User to Suspended\n\nIf you need me to attach any HR reference before you action it, I can send that over separately.\n\nKind regards,\nAna Ionescu\nana.ionescu@seabrighttextiles.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Ana Ionescu",
+        "senderEmail": "ana.ionescu@seabrighttextiles.com",
+        "recipientName": "Nathan Kelly",
+        "recipientEmail": "nathan.kelly@seabrighttextiles.com",
+        "requesterName": "Ana Ionescu",
+        "requesterEmail": "ana.ionescu@seabrighttextiles.com",
+        "targetName": "Vlad Georgescu",
+        "targetEmail": "vlad.georgescu@seabrighttextiles.com",
+        "reasonCode": "offboarding",
+        "durationType": "temporary",
+        "startDate": "11.08.2026",
+        "endDate": "13.08.2026",
+        "systems": [
+          {
+            "systemName": "ERPNext",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Disabled"
+          },
+          {
+            "systemName": "Google Workspace",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Suspended"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: sienna.ward@cobalttrail.com\nFrom: haruto.yamada@cobalttrail.com\nSubject: Confirmation of permanent access setup\n\nHi Sienna,\n\nThis is to confirm that your onboarding access request has been granted.\n\nEffective 12/08/2026, the updates for Sienna Ward (sienna.ward@cobalttrail.com) have been approved as permanent access, not time-limited.\n\nThe changes are as follows: Jira will move from Viewer to User, and Confluence will move from None to User. That should give you the standard working access needed to get started in the environment.\n\nIf either application still shows the old permissions after sync catches up, send me a note and I will review it from my side.\n\nRegards,\nHaruto Yamada\nharuto.yamada@cobalttrail.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Haruto Yamada",
+        "senderEmail": "haruto.yamada@cobalttrail.com",
+        "recipientName": "Sienna Ward",
+        "recipientEmail": "sienna.ward@cobalttrail.com",
+        "requesterName": "Sienna Ward",
+        "requesterEmail": "sienna.ward@cobalttrail.com",
+        "targetName": "Sienna Ward",
+        "targetEmail": "sienna.ward@cobalttrail.com",
+        "reasonCode": "onboarding",
+        "durationType": "permanent",
+        "startDate": "12.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Jira",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          },
+          {
+            "systemName": "Confluence",
+            "currentAccessLevel": "None",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: aaron.powell@amberfieldrealty.com\nFrom: gabriela.rojas@amberfieldrealty.com\nSubject: Salesforce reporting access needed for audit review\n\nHi Aaron,\n\nI need a temporary access adjustment for an audit review I am supporting this month. The request is for Gabriela Rojas, and the account to update is gabriela.rojas@amberfieldrealty.com.\n\nPlease set this up for Gabriela Rojas (gabriela.rojas@amberfieldrealty.com) from 13.08.2026 until 28.08.2026 only.\n\nCurrent / requested change:\n- Salesforce: move from User to Report Admin\n\nThe extra reporting capability is needed strictly to pull and validate records during the audit window. I do not need a broader role than that, and the access can be removed again once the review closes.\n\nIf there is a standard form you want attached, I can send it, but I wanted to get the request in front of you now so there is enough lead time.\n\nThanks,\nGabriela Rojas\ngabriela.rojas@amberfieldrealty.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Gabriela Rojas",
+        "senderEmail": "gabriela.rojas@amberfieldrealty.com",
+        "recipientName": "Aaron Powell",
+        "recipientEmail": "aaron.powell@amberfieldrealty.com",
+        "requesterName": "Gabriela Rojas",
+        "requesterEmail": "gabriela.rojas@amberfieldrealty.com",
+        "targetName": "Gabriela Rojas",
+        "targetEmail": "gabriela.rojas@amberfieldrealty.com",
+        "reasonCode": "audit_requirement",
+        "durationType": "temporary",
+        "startDate": "13.08.2026",
+        "endDate": "28.08.2026",
+        "systems": [
+          {
+            "systemName": "Salesforce",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Report Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: rebecca.hughes@meadowglenmotors.com\nFrom: bilal.sheikh@meadowglenmotors.com\nSubject: Urgent request for temporary security access elevation\n\nHi Rebecca,\n\nI am requesting temporary elevated access for incident handling related to an active security issue.\n\nFor Bilal Sheikh (bilal.sheikh@meadowglenmotors.com), please apply the changes from 14.08.2026 to 18.08.2026 only. This is needed so I can work the response end-to-end without waiting on repeated handoffs.\n\nRequested changes:\n- CrowdStrike: currently Read, requested Responder\n- Azure Portal: currently Reader, requested Security Admin\n\nThe account to be updated is Bilal Sheikh, bilal.sheikh@meadowglenmotors.com. I am submitting this myself because the additional permissions are necessary for containment and review tasks during the incident window.\n\nPlease let me know if you need anything else from me to process it.\n\nRegards,\nBilal Sheikh\nbilal.sheikh@meadowglenmotors.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Bilal Sheikh",
+        "senderEmail": "bilal.sheikh@meadowglenmotors.com",
+        "recipientName": "Rebecca Hughes",
+        "recipientEmail": "rebecca.hughes@meadowglenmotors.com",
+        "requesterName": "Bilal Sheikh",
+        "requesterEmail": "bilal.sheikh@meadowglenmotors.com",
+        "targetName": "Bilal Sheikh",
+        "targetEmail": "bilal.sheikh@meadowglenmotors.com",
+        "reasonCode": "incident_response",
+        "durationType": "temporary",
+        "startDate": "14.08.2026",
+        "endDate": "18.08.2026",
+        "systems": [
+          {
+            "systemName": "CrowdStrike",
+            "currentAccessLevel": "Read",
+            "requestedAccessLevel": "Responder"
+          },
+          {
+            "systemName": "Azure Portal",
+            "currentAccessLevel": "Reader",
+            "requestedAccessLevel": "Security Admin"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: connor.james@crystalharborhotels.com\nFrom: elodie.laurent@crystalharborhotels.com\nSubject: Access update approved for Opera PMS\n\nHi Connor,\n\nYour access change has been approved.\n\nAs requested for Connor James (connor.james@crystalharborhotels.com), we will update Connor James (connor.james@crystalharborhotels.com) in Opera PMS from User to Supervisor. This is tied to your move into the new role and will be applied as a permanent change effective 15.08.2026.\n\nNo further action is needed from your side at this stage. If anything looks off after the change goes through, just reply here and I can check it.\n\nBest regards,\nElodie Laurent\nelodie.laurent@crystalharborhotels.com",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Elodie Laurent",
+        "senderEmail": "elodie.laurent@crystalharborhotels.com",
+        "recipientName": "Connor James",
+        "recipientEmail": "connor.james@crystalharborhotels.com",
+        "requesterName": "Connor James",
+        "requesterEmail": "connor.james@crystalharborhotels.com",
+        "targetName": "Connor James",
+        "targetEmail": "connor.james@crystalharborhotels.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "15.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "Opera PMS",
+            "currentAccessLevel": "User",
+            "requestedAccessLevel": "Supervisor"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: jason.white@silverbrooklearning.com\nFrom: adjoa.mensima@silverbrooklearning.com\nSubject: Temporary access request for upcoming project work\n\nHi Jason,\n\nCould you please help with a temporary access uplift for me while I cover the curriculum migration project?\n\nAdjoa Mensima\nadjoa.mensima@silverbrooklearning.com\nfor Adjoa Mensima (adjoa.mensima@silverbrooklearning.com)\n16.08.2026 to 29.08.2026\nneeded only for the duration of the project\n\nThe changes needed are:\n- Moodle: from Teacher to Manager\n- Google Drive: from Commenter to Editor\n\nPlease set this up for Adjoa Mensima at adjoa.mensima@silverbrooklearning.com starting 16.08.2026, with access ending on 29.08.2026. The extra permissions are needed so I can manage content changes, review course structure, and update working files with the project group during that period.\n\nThanks very much,\nAdjoa Mensima\nadjoa.mensima@silverbrooklearning.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Adjoa Mensima",
+        "senderEmail": "adjoa.mensima@silverbrooklearning.com",
+        "recipientName": "Jason White",
+        "recipientEmail": "jason.white@silverbrooklearning.com",
+        "requesterName": "Adjoa Mensima",
+        "requesterEmail": "adjoa.mensima@silverbrooklearning.com",
+        "targetName": "Adjoa Mensima",
+        "targetEmail": "adjoa.mensima@silverbrooklearning.com",
+        "reasonCode": "project_need",
+        "durationType": "temporary",
+        "startDate": "16.08.2026",
+        "endDate": "29.08.2026",
+        "systems": [
+          {
+            "systemName": "Moodle",
+            "currentAccessLevel": "Teacher",
+            "requestedAccessLevel": "Manager"
+          },
+          {
+            "systemName": "Google Drive",
+            "currentAccessLevel": "Commenter",
+            "requestedAccessLevel": "Editor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: eli.turner@ridgefluent.com\nFrom: giulia.conti@ridgefluent.com\nSubject: Re: Zendesk access for support coverage\n\nHi Eli,\n\nThis is confirmed — the request has been granted.\n\nWhile you are covering the support queue, Eli Turner (eli.turner@ridgefluent.com) will receive temporary Zendesk access at Agent level instead of Light Agent. The change is for Eli Turner (eli.turner@ridgefluent.com) from 17.08.2026 through 06.09.2026, after which the temporary coverage access period will end.\n\nDetails:\n- Zendesk: Light Agent to Agent\n- access window: 17.08.2026 to 06.09.2026\n- reason: backfill and coverage support\n\nIf you run into any issue once it is active, send me a note and I’ll have a look.\n\nRegards,\nGiulia Conti\nridgefluent.com\nGiulia Conti <giulia.conti@ridgefluent.com>",
+      "groundTruth": {
+        "emailType": "decision",
+        "senderName": "Giulia Conti",
+        "senderEmail": "giulia.conti@ridgefluent.com",
+        "recipientName": "Eli Turner",
+        "recipientEmail": "eli.turner@ridgefluent.com",
+        "requesterName": "Eli Turner",
+        "requesterEmail": "eli.turner@ridgefluent.com",
+        "targetName": "Eli Turner",
+        "targetEmail": "eli.turner@ridgefluent.com",
+        "reasonCode": "coverage_support",
+        "durationType": "temporary",
+        "startDate": "17.08.2026",
+        "endDate": "06.09.2026",
+        "systems": [
+          {
+            "systemName": "Zendesk",
+            "currentAccessLevel": "Light Agent",
+            "requestedAccessLevel": "Agent"
+          }
+        ],
+        "decisionStatus": "granted"
+      }
+    },
+    {
+      "emailText": "To: adam.brooks@skylineroasters.com\nFrom: farah.rahman@skylineroasters.com\nSubject: Please arrange temporary NetSuite access for Nadia\n\nHi Adam,\n\nCan you arrange a temporary change in NetSuite for Nadia while she is covering a short assignment with the finance operations side?\n\nDetails below:\n\nNadia Rahman (nadia.rahman@skylineroasters.com) currently has Viewer access in NetSuite and needs User access from 18.08.2026 until 08.09.2026. This is only for the assignment period, not a permanent change.\n\nI’m submitting this on her behalf as Farah Rahman, and if you need to match it back to the requestor, that’s Farah Rahman at farah.rahman@skylineroasters.com. Please update Nadia Rahman (nadia.rahman@skylineroasters.com) for that temporary window only.\n\nAppreciate the help.\n\nBest,\nFarah Rahman\nfarah.rahman@skylineroasters.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Farah Rahman",
+        "senderEmail": "farah.rahman@skylineroasters.com",
+        "recipientName": "Adam Brooks",
+        "recipientEmail": "adam.brooks@skylineroasters.com",
+        "requesterName": "Farah Rahman",
+        "requesterEmail": "farah.rahman@skylineroasters.com",
+        "targetName": "Nadia Rahman",
+        "targetEmail": "nadia.rahman@skylineroasters.com",
+        "reasonCode": "temporary_assignment",
+        "durationType": "temporary",
+        "startDate": "18.08.2026",
+        "endDate": "08.09.2026",
+        "systems": [
+          {
+            "systemName": "NetSuite",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "User"
+          }
+        ],
+        "decisionStatus": null
+      }
+    },
+    {
+      "emailText": "To: olivia.parker@harvestmoonagri.com\nFrom: pavel.novik@harvestmoonagri.com\nSubject: Permanent access update request following role change\n\nHi Olivia,\n\nI’d like to request a permanent update to my access from 19.08.2026 following my move into the purchasing side of the team.\n\nPlease update Pavel Novik (pavel.novik@harvestmoonagri.com). The target for the change is also Pavel Novik at pavel.novik@harvestmoonagri.com.\n\nThe access changes needed are:\n- SAP: currently Display, requested Purchasing User\n- Power BI: currently Viewer, requested Contributor\n\nThese changes are needed because my responsibilities have changed and I now need to work directly in purchasing workflows as well as contribute to reporting, rather than only view information. This should be a permanent adjustment effective 19.08.2026.\n\nIf you need anything else from me to process it, happy to send it over.\n\nKind regards,\nPavel Novik\npavel.novik@harvestmoonagri.com",
+      "groundTruth": {
+        "emailType": "request",
+        "senderName": "Pavel Novik",
+        "senderEmail": "pavel.novik@harvestmoonagri.com",
+        "recipientName": "Olivia Parker",
+        "recipientEmail": "olivia.parker@harvestmoonagri.com",
+        "requesterName": "Pavel Novik",
+        "requesterEmail": "pavel.novik@harvestmoonagri.com",
+        "targetName": "Pavel Novik",
+        "targetEmail": "pavel.novik@harvestmoonagri.com",
+        "reasonCode": "role_change",
+        "durationType": "permanent",
+        "startDate": "19.08.2026",
+        "endDate": null,
+        "systems": [
+          {
+            "systemName": "SAP",
+            "currentAccessLevel": "Display",
+            "requestedAccessLevel": "Purchasing User"
+          },
+          {
+            "systemName": "Power BI",
+            "currentAccessLevel": "Viewer",
+            "requestedAccessLevel": "Contributor"
+          }
+        ],
+        "decisionStatus": null
+      }
+    }
+  ],
+  "configs": {
+    "gt": {
+      "tier_id": "config_mid_long_clean",
+      "tier_name": "Mid Long Clean Configuration",
+      "general": {
+        "base_date": "05.07.2026",
+        "name_diversity": 1,
+        "p_recipient_name_null": 0.5,
+        "p_sender_name_null": 0,
+        "number_of_jsons": 70,
+        "output_format": 0
+      },
+      "scenario": {
+        "pDecisionEmail": 0.35,
+        "pDecisionGranted": 0.8,
+        "pTargetIsRequester": 0.75,
+        "pTemporary": 0.55,
+        "maxSystems": 3,
+        "emailDirectionMode": "mixed"
+      }
+    },
+    "json_message": {
+      "general": {
+        "e_tone": 1,
+        "e_length": 4,
+        "e_structure": 1,
+        "p_noise": 0,
+        "p_signature": 1,
+        "output_format": "json",
+        "language": "English"
+      },
+      "scenario": {}
+    }
+  }
+}

@@ -1,0 +1,3133 @@
+{
+    "scenario": "visitor_access_notification",
+    "run_name": "D5",
+    "total_cases": 71,
+    "cases": [
+        {
+            "emailText": "To: reception@northquayanalytics.com\nFrom: aisha.khan@northquayanalytics.com\nSubject: Visitor in on 05/07 - Hiro Tanaka\n\nHi reception,\n\nPlease expect Hiro Tanaka on 05.07.2026, here from 09:00 to 11:30. He'll be checking in with a passport ending 4821. He requires escorted access, and I’ll escort him myself once he arrives.\n\nAreas for this visit are Reception (escorted) and Conference Room A (escorted). If you can issue the pass at arrival and call up when he's in, that should do it. Thanks — sorry, meant to send this earlier.\n\nAisha Khan",
+            "groundTruth": {
+                "sender": {
+                    "name": "Aisha Khan",
+                    "email": "aisha.khan@northquayanalytics.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Hiro Tanaka",
+                        "id": {
+                            "type": "passport",
+                            "last4": "4821"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "05.07.2026",
+                            "time": {
+                                "start": "09:00",
+                                "end": "11:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Aisha Khan"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Conference Room A",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@verdantforge.com\nFrom: luca.bianchi@verdantforge.com\nSubject: Mariana Costa visit 06.07\n\nMariana Costa | 06.07.2026 | 13:15-15:15\nDriver's license ending 1734\nAccess okay for Lobby (unescorted) + Meeting Room 3B (unescorted)\nNo escort needed for this one.\n\nCan you pls have her checked in on arrival, thanks.\n\nLuca Bianchi",
+            "groundTruth": {
+                "sender": {
+                    "name": "Luca Bianchi",
+                    "email": "luca.bianchi@verdantforge.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Mariana Costa",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "1734"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "06.07.2026",
+                            "time": {
+                                "start": "13:15",
+                                "end": "15:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Meeting Room 3B",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@silvercircuitlabs.com\nFrom: nadia.elmansouri@silvercircuitlabs.com\nSubject: FW: visitor access for 7 July\n\nHey,\n\nPlease log Jonas Meyer for the morning of 07/07/2026. A few details below before I forget:\n\n- arriving 10:00 and expected out by 12:00\n- he'll present an ID card ending 6609\n- he will need to be escorted the whole time\n- Peter Novak is the assigned escort\n- Reception (escorted)\n- Lab A (escorted)\n- R&D Floor 2 (escorted)\n\nIf security needs to ring someone when he gets in, Peter Novak is the one to contact since escorted access is required beyond reception too. Appreciate it.",
+            "groundTruth": {
+                "sender": {
+                    "name": "Nadia El Mansouri",
+                    "email": "nadia.elmansouri@silvercircuitlabs.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Jonas Meyer",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "6609"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "07.07.2026",
+                            "time": {
+                                "start": "10:00",
+                                "end": "12:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Peter Novak"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Lab A",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "R&D Floor 2",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@harborstoneenergy.com\nFrom: priya.raman@harborstoneenergy.com\nSubject: Re: Daniel Okafor coming in Thursday\n\nHi team,\n\nCould you please expect Daniel Okafor on 08.07.2026, between 14:30 and 16:00? He'll check in with passport (last four 9245). He requires escorted access and must be escorted beyond the Lobby; I’ll accompany him during the visit.\n\nThe approved route is Lobby (escorted) and Conference Room C (escorted). Nothing else needed access-wise. Sorry if this is a bit last minute.\n\nThanks,\nPriya Raman",
+            "groundTruth": {
+                "sender": {
+                    "name": "Priya Raman",
+                    "email": "priya.raman@harborstoneenergy.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Daniel Okafor",
+                        "id": {
+                            "type": "passport",
+                            "last4": "9245"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "08.07.2026",
+                            "time": {
+                                "start": "14:30",
+                                "end": "16:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Priya Raman"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Conference Room C",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@clearpathbiologics.com\nFrom: sofia.petrova@clearpathbiologics.com\nSubject: Miguel Herrera visitor note\n\nHi, please expect Miguel Herrera on 09.07.2026 from 08:45 to 10:15, checking in with an ID card ending 3187.\n\n- Reception (unescorted)\n\nThat should be the only access point for him, no escort needed. If he arrives a little early that's fine too.\n\nBest,\nSofia Petrova",
+            "groundTruth": {
+                "sender": {
+                    "name": "Sofia Petrova",
+                    "email": "sofia.petrova@clearpathbiologics.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Miguel Herrera",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "3187"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "09.07.2026",
+                            "time": {
+                                "start": "08:45",
+                                "end": "10:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@frostlinebeverages.com\nFrom: luciana.rocha@frostlinebeverages.com\nSubject: visitor coming in on 19/08\n\nHi reception,\nCould you please expect Kofi Asare on 19.08.2026, arriving for a visit from 10:15 to 12:15. He’ll be using a passport ending 3908. He will need to be escorted for the visit, including through the Lobby and into the Tasting Room, both on escorted access. I’ll handle the escort on my side, just wanted him logged in properly.\n\nthanks,\nLuciana Rocha",
+            "groundTruth": {
+                "sender": {
+                    "name": "Luciana Rocha",
+                    "email": "luciana.rocha@frostlinebeverages.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Kofi Asare",
+                        "id": {
+                            "type": "passport",
+                            "last4": "3908"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "19.08.2026",
+                            "time": {
+                                "start": "10:15",
+                                "end": "12:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Luciana Rocha"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Tasting Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@hightidebiotech.com\nFrom: daria.ivanova@hightidebiotech.com\nSubject: Rafael Lima access request\n\nHi Security,\n\nRafael Lima | 20.08.2026 | 14:00-16:30 | driver's license ****8146\nAccess needed: Reception, escorted / Bio Lab 1, escorted\nImportant: he must be escorted beyond reception, this is required for the full visit. Nadia El Mansouri will be the escort for Bio Lab 1 access.\nPlease badge him in accordingly. thx\n\nBest,\nDaria Ivanova",
+            "groundTruth": {
+                "sender": {
+                    "name": "Daria Ivanova",
+                    "email": "daria.ivanova@hightidebiotech.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Rafael Lima",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "8146"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "20.08.2026",
+                            "time": {
+                                "start": "14:00",
+                                "end": "16:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Nadia El Mansouri"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Bio Lab 1",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@marblegrovearchitects.com\nFrom: farah.noor@marblegrovearchitects.com\nSubject: Stefan Petrov visiting Friday\n\nHello,\nPlease add the following visitor for 21/08:\n\n- Stefan Petrov, coming in 11:00 to 12:00\n- passport ending 2685\n- access for the Lobby and the Design Review Room\n- both of those areas are unescorted access, so no escort is needed for this one\n\nIf you can sign him in on arrival that should be enough. Slightly short notice, sorry.\n\nFarah Noor",
+            "groundTruth": {
+                "sender": {
+                    "name": "Farah Noor",
+                    "email": "farah.noor@marblegrovearchitects.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Stefan Petrov",
+                        "id": {
+                            "type": "passport",
+                            "last4": "2685"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "21.08.2026",
+                            "time": {
+                                "start": "11:00",
+                                "end": "12:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Design Review Room",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@northspiremobility.com\nFrom: joao.pereira@northspiremobility.com\nSubject: FW: visitor access for Yasmin Alami\n\nMorning — expecting Yasmin Alami on 22.08.2026, here 09:45 to 13:15, with ID card (last four 9437). She requires escorted access for the whole time, including Reception (escorted), Mobility Lab (escorted), and Prototype Garage (escorted). I’ll escort her personally once she arrives, but please note clearly that she must be escorted and not released unaccompanied past reception.\n\nmany thanks,\nJoao Pereira",
+            "groundTruth": {
+                "sender": {
+                    "name": "Joao Pereira",
+                    "email": "joao.pereira@northspiremobility.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Yasmin Alami",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "9437"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "22.08.2026",
+                            "time": {
+                                "start": "09:45",
+                                "end": "13:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Joao Pereira"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Mobility Lab",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Prototype Garage",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: securitydesk@bluecanyonmining.com\nFrom: irena.markovic@bluecanyonmining.com\nSubject: Sunil Peris on site 23 Aug\n\nHi,\nPlease expect Sunil Peris on 23.08.2026 between 13:30 and 15:30. He’ll check in with a passport ending 1579. He will need to be escorted for this visit, and Radu Popescu is the designated escort.\n\nAreas approved:\n- Reception (escorted)\n- Geology Briefing Room (escorted)\n\nThat should be all, unless anything changes last min. Thanks.\n\nIrena Markovic",
+            "groundTruth": {
+                "sender": {
+                    "name": "Irena Markovic",
+                    "email": "irena.markovic@bluecanyonmining.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Sunil Peris",
+                        "id": {
+                            "type": "passport",
+                            "last4": "1579"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "23.08.2026",
+                            "time": {
+                                "start": "13:30",
+                                "end": "15:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Radu Popescu"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Geology Briefing Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@greenhearthospital.com\nFrom: laila.hassan@greenhearthospital.com\nSubject: Visitor in on 24/08 - Mateusz Zielinski\n\nHi reception,\n\nPlease expect Mateusz Zielinski on 24.08.2026, arriving for an 08:15-10:15 visit. He'll be checking in with a driver's license ending 4850. He will need to be escorted for the whole visit, not cleared on his own.\n\nAccess is only for the Lobby and the Administration Wing, both on an escorted basis. I’ll collect him after sign-in, but again he must be escorted beyond the front desk.\n\nThanks,\nLaila Hassan",
+            "groundTruth": {
+                "sender": {
+                    "name": "Laila Hassan",
+                    "email": "laila.hassan@greenhearthospital.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Mateusz Zielinski",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "4850"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "24.08.2026",
+                            "time": {
+                                "start": "08:15",
+                                "end": "10:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Laila Hassan"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Administration Wing",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@rivermintstudios.com\nFrom: tomoko.arai@rivermintstudios.com\nSubject: Luis Andrade visit 25.08\n\nLuis Andrade | 25.08.2026 | 14:45-17:15 | passport ****7021\nPlease let him through for Reception and the Screening Room, both unescorted. No escort needed for this one.\nIf anything looks off at check-in just ring me, thx.\n\nTomoko Arai",
+            "groundTruth": {
+                "sender": {
+                    "name": "Tomoko Arai",
+                    "email": "tomoko.arai@rivermintstudios.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Luis Andrade",
+                        "id": {
+                            "type": "passport",
+                            "last4": "7021"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "25.08.2026",
+                            "time": {
+                                "start": "14:45",
+                                "end": "17:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Screening Room",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@clearbrookagri.com\nFrom: bogdan.stancu@clearbrookagri.com\nSubject: FW: visitor access for 26 Aug\n\nReception team,\n\nPlease add Nadia Farouk to the visitor log for 26.08.2026, expected from 10:00 to 12:30.\n\n- passport ending 3349\n- she will need to be escorted at all times\n- cleared areas: Reception (escorted)\n- Agronomy Lab (escorted)\n- Field Ops Office (escorted)\n\nI know this is a bit clunky, sorry - but access beyond the front area is not unaccompanied. I’ll handle the escort myself once she arrives, so if she gets there a few mins early just seat her in Reception and call through.\n\nRegards,\nBogdan Stancu",
+            "groundTruth": {
+                "sender": {
+                    "name": "Bogdan Stancu",
+                    "email": "bogdan.stancu@clearbrookagri.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Nadia Farouk",
+                        "id": {
+                            "type": "passport",
+                            "last4": "3349"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "26.08.2026",
+                            "time": {
+                                "start": "10:00",
+                                "end": "12:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Bogdan Stancu"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Agronomy Lab",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Field Ops Office",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@harborpeakshipping.com\nFrom: alina.stoica@harborpeakshipping.com\nSubject: Javier Morales coming in Thursday\n\nPlease expect Javier Morales on 27.08.2026 from 09:30 to 11:30 (ID card ending 9180). He requires escorted access and must be escorted beyond the Lobby; Kwame Mensah will be the assigned escort.\n\nApproved route is Lobby (escorted) and Port Logistics Room (escorted) only. If he arrives before Kwame, please hold him at the desk. Sorry for the scrappy note.\n\nBest,\nAlina Stoica",
+            "groundTruth": {
+                "sender": {
+                    "name": "Alina Stoica",
+                    "email": "alina.stoica@harborpeakshipping.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Javier Morales",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "9180"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "27.08.2026",
+                            "time": {
+                                "start": "09:30",
+                                "end": "11:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Kwame Mensah"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Port Logistics Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@solsticecapitaladvisors.com\nFrom: nneka.eze@solsticecapitaladvisors.com\nSubject: Ines Duarte - visitor access Friday\n\nHi,\nplease expect Ines Duarte on 28/08/2026 between 11:15 and 13:45. She'll present a passport ending 6517.\n\nAreas approved:\n- Reception (unescorted)\n- Investor Meeting Room (unescorted)\n\nNo escort is needed for this visit. If she asks for me before heading up, that's fine, but she can proceed under the above access. Slightly rushed note, sorry.\n\nThanks,\nNneka Eze",
+            "groundTruth": {
+                "sender": {
+                    "name": "Nneka Eze",
+                    "email": "nneka.eze@solsticecapitaladvisors.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Ines Duarte",
+                        "id": {
+                            "type": "passport",
+                            "last4": "6517"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "28.08.2026",
+                            "time": {
+                                "start": "11:15",
+                                "end": "13:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Investor Meeting Room",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@meridiancloudworks.com\nFrom: hassan.qureshi@meridiancloudworks.com\nSubject: visitor in on 29/08\n\nHi team,\nPlease expect Keiko Matsuda on 29.08.2026, arriving for a visit from 15:00 to 18:00. She’ll be checking in with a driver’s license ending 2794. She will need to be escorted for the full visit, incl. through the Lobby and into the Server Demo Room; escorted access is required beyond entry and I’ll accompany her.\n\nThanks —\nHassan Qureshi",
+            "groundTruth": {
+                "sender": {
+                    "name": "Hassan Qureshi",
+                    "email": "hassan.qureshi@meridiancloudworks.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Keiko Matsuda",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "2794"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "29.08.2026",
+                            "time": {
+                                "start": "15:00",
+                                "end": "18:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Hassan Qureshi"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Server Demo Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@seabrightmedia.com\nFrom: milena.vukovic@seabrightmedia.com\nSubject: FW: Abdulrahman Saleh visit 30.08\n\nReception / Security,\n\nAbdulrahman Saleh | 30.08.2026 | 10:30-12:00 | passport ****5432\nAccess note: must be escorted the whole time.\nAreas: Reception (escorted), Studio B (escorted).\nEscort on record is Priya Raman, not me.\n\nthx,\nMilena Vukovic",
+            "groundTruth": {
+                "sender": {
+                    "name": "Milena Vukovic",
+                    "email": "milena.vukovic@seabrightmedia.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Abdulrahman Saleh",
+                        "id": {
+                            "type": "passport",
+                            "last4": "5432"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "30.08.2026",
+                            "time": {
+                                "start": "10:30",
+                                "end": "12:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Priya Raman"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Studio B",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@northgrovechemicals.com\nFrom: sandeep.malhotra@northgrovechemicals.com\nSubject: Please log expected guest for 31 Aug\n\nHello,\nPlease have this visitor cleared at the desk on 31.08.2026:\n\n- Eliska Novakova (ID card ending 8069)\n- expected 08:45 to 11:45\n- she requires escorted access and must be escorted beyond Reception\n- route/areas for this visit: Reception (escorted), Chemistry Lab 3 (escorted), and Safety Control Room (escorted)\n- escort will be handled by me during the visit\n\nSorry bit rushed, but pls make sure the pass reflects escorted only access.\n\nRegards,\nSandeep Malhotra",
+            "groundTruth": {
+                "sender": {
+                    "name": "Sandeep Malhotra",
+                    "email": "sandeep.malhotra@northgrovechemicals.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Eliska Novakova",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "8069"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "31.08.2026",
+                            "time": {
+                                "start": "08:45",
+                                "end": "11:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Sandeep Malhotra"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Chemistry Lab 3",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Safety Control Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@winterpathtravel.com\nFrom: rosa.delgado@winterpathtravel.com\nSubject: Tendai Moyo coming by 1 Sept\n\nHi front desk,\nTendai Moyo is expected on 01.09.2026, here from 13:00 until 14:30, and will check in with passport ending 1673. Access is set for Lobby (unescorted) and Consultation Room 2 (unescorted), so no escort is needed for this one.\n\nGracias,\nRosa Delgado",
+            "groundTruth": {
+                "sender": {
+                    "name": "Rosa Delgado",
+                    "email": "rosa.delgado@winterpathtravel.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Tendai Moyo",
+                        "id": {
+                            "type": "passport",
+                            "last4": "1673"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "01.09.2026",
+                            "time": {
+                                "start": "13:00",
+                                "end": "14:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Consultation Room 2",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@opalwaveelectronics.com\nFrom: yusuf.demir@opalwaveelectronics.com\nSubject: Re: Helena Gruber access for 02/09\n\nMorning — please register Helena Gruber for 02.09.2026, 09:15-12:15, driver’s license ending 4958. She will need to be escorted throughout; escorted access applies at Reception and in the Electronics Lab, and I’ll take care of the escorting. Mini area list below bc easier:\n- Reception (escorted)\n- Electronics Lab (escorted)\n\nBest,\nYusuf Demir",
+            "groundTruth": {
+                "sender": {
+                    "name": "Yusuf Demir",
+                    "email": "yusuf.demir@opalwaveelectronics.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Helena Gruber",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "4958"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "02.09.2026",
+                            "time": {
+                                "start": "09:15",
+                                "end": "12:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Yusuf Demir"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Electronics Lab",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@ridgepointnonprofit.com\nFrom: chloe.martin@ridgepointnonprofit.com\nSubject: visitor coming by 03/09\n\nHi reception,\n\nCould you pls expect Farid Jalili on 03.09.2026, arriving for a 14:00-16:00 visit. He’ll be checking in with passport ending 7208. No escort is needed for this one, and he should have unescorted access through Reception and the Community Room.\n\nIf anything looks off at the desk just give me a ring. thanks,\nChloe Martin",
+            "groundTruth": {
+                "sender": {
+                    "name": "Chloe Martin",
+                    "email": "chloe.martin@ridgepointnonprofit.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Farid Jalili",
+                        "id": {
+                            "type": "passport",
+                            "last4": "7208"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "03.09.2026",
+                            "time": {
+                                "start": "14:00",
+                                "end": "16:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Community Room",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@suncliffrenewables.com\nFrom: marek.wisniewski@suncliffrenewables.com\nSubject: Re: access setup for Friday visitor\n\nPlease log the following for 04.09.2026.\n\nJi Eun Park | 10:00-13:30 | passport ****3845\nEscorted access is required for the full visit.\nEscort: Marek Wisniewski\nAreas: Lobby (escorted), Renewables Briefing Room (escorted), Control Systems Lab (escorted)\n\nthx,\nMarek Wisniewski",
+            "groundTruth": {
+                "sender": {
+                    "name": "Marek Wisniewski",
+                    "email": "marek.wisniewski@suncliffrenewables.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Ji Eun Park",
+                        "id": {
+                            "type": "passport",
+                            "last4": "3845"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "04.09.2026",
+                            "time": {
+                                "start": "10:00",
+                                "end": "13:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Marek Wisniewski"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Renewables Briefing Room",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Control Systems Lab",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@crestlineapparel.com\nFrom: talia.cohen@crestlineapparel.com\nSubject: Damir Kovac visit - please note\n\nHi,\n\nCan you put this one on the desk list for 05 Sep 2026?\n\n- Damir Kovac will be in from 11:30 to 12:30\n- ID card presented will end in 9136\n- He will need to be escorted for the visit\n- Adele Thompson is the escort contact\n- Access is only for Reception (escorted) and the Merchandising Studio (escorted)\n\nSorry, bit of a scramble this morning. If he comes a few mins early that should still be fine.\n\nBest,\nTalia Cohen",
+            "groundTruth": {
+                "sender": {
+                    "name": "Talia Cohen",
+                    "email": "talia.cohen@crestlineapparel.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Damir Kovac",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "9136"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "05.09.2026",
+                            "time": {
+                                "start": "11:30",
+                                "end": "12:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Adele Thompson"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Merchandising Studio",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: securitydesk@highcrestwater.com\nFrom: andres.fuentes@highcrestwater.com\nSubject: Olga Karpova on site 6/9\n\nHello security,\n\nPlease expect Olga Karpova on 06.09.2026 from 08:30 to 10:30. She’ll sign in with a passport (last four 2716). She must be escorted beyond Reception, and escorted access is required for both Reception and the Water Testing Lab. Andres Fuentes will be the escort for the visit.\n\nAppreciate it — bit early, I know.\n\nAndres Fuentes",
+            "groundTruth": {
+                "sender": {
+                    "name": "Andres Fuentes",
+                    "email": "andres.fuentes@highcrestwater.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Olga Karpova",
+                        "id": {
+                            "type": "passport",
+                            "last4": "2716"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "06.09.2026",
+                            "time": {
+                                "start": "08:30",
+                                "end": "10:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Andres Fuentes"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Water Testing Lab",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@blueorchidventures.com\nFrom: siti.rahman@blueorchidventures.com\nSubject: Marco Bellini visiting Monday afternoon\n\nHi team — please expect Marco Bellini on 07/09/2026, scheduled from 15:15 until 17:15, checking in with a driver's license ending 6451. He can come through the Lobby and go to the Partner Meeting Room unescorted.\n\n- Lobby: unescorted\n- Partner Meeting Room: unescorted\n\nMany thanks,\nSiti Rahman",
+            "groundTruth": {
+                "sender": {
+                    "name": "Siti Rahman",
+                    "email": "siti.rahman@blueorchidventures.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Marco Bellini",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "6451"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "07.09.2026",
+                            "time": {
+                                "start": "15:15",
+                                "end": "17:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Partner Meeting Room",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@greenridgeautomation.com\nFrom: anton.mihailov@greenridgeautomation.com\nSubject: visitor in on 08.09\n\nHi reception,\n\nPlease expect Laila Rahimi on 08.09.2026, here from 09:00 to 11:00. She’ll be coming in with passport ending 5320. She will need to be escorted for the visit, incl. from Reception onward, and access is only for Reception and Automation Cell 4, both on an escorted basis. Bit early maybe, but pls check her in and call me when she arrives.\n\nThanks,\nAnton Mihailov",
+            "groundTruth": {
+                "sender": {
+                    "name": "Anton Mihailov",
+                    "email": "anton.mihailov@greenridgeautomation.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Laila Rahimi",
+                        "id": {
+                            "type": "passport",
+                            "last4": "5320"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "08.09.2026",
+                            "time": {
+                                "start": "09:00",
+                                "end": "11:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Anton Mihailov"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Automation Cell 4",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@riverquartzlabs.com\nFrom: naledi.phiri@riverquartzlabs.com\nSubject: Re: guest access for tomorrow afternoon\n\nHello,\n\nTommaso Ricci | 09.09.2026 | 13:45-16:15 | id card ending 8801\nEscort is required for the full visit; Mila Jovanovic will be the escort.\nApproved route: Lobby (escorted) -> Materials Lab (escorted).\nIf he gets in a few mins early thats fine, just keep him at the desk till Mila arrives.\n\nRegards,\nNaledi Phiri",
+            "groundTruth": {
+                "sender": {
+                    "name": "Naledi Phiri",
+                    "email": "naledi.phiri@riverquartzlabs.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Tommaso Ricci",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "8801"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "09.09.2026",
+                            "time": {
+                                "start": "13:45",
+                                "end": "16:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Mila Jovanovic"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Materials Lab",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@harborlinen.com\nFrom: karolina.nowicka@harborlinen.com\nSubject: Nikhil Joshi visit 10/09\n\nHi team,\n\nCould you register a visitor for me on 10.09.2026?\n\n- Nikhil Joshi, arriving 10:15 and expected out by 12:15\n- passport, last four digits 4172\n- access cleared for Reception (unescorted)\n- also cleared for the Supplier Review Room (unescorted)\n- no escort needed for this one\n\nI may be tied up when he comes in, so a standard badge issue is fine. Thanks.\n\nBest,\nKarolina Nowicka",
+            "groundTruth": {
+                "sender": {
+                    "name": "Karolina Nowicka",
+                    "email": "karolina.nowicka@harborlinen.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Nikhil Joshi",
+                        "id": {
+                            "type": "passport",
+                            "last4": "4172"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "10.09.2026",
+                            "time": {
+                                "start": "10:15",
+                                "end": "12:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Supplier Review Room",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@cinderpathgaming.com\nFrom: mouna.trabelsi@cinderpathgaming.com\nSubject: FW: Sebastian Muller access\n\nHey,\n\nPlease log Sebastian Muller for 11.09.2026, 14:30 to 17:30, bringing a drivers license (last 4: 7639). He requires escorted access for the whole visit, not just beyond the desk, and Mouna Trabelsi will be accompanying him. Areas approved are Lobby (escorted), Game Testing Room (escorted), and Creative Studio (escorted). Sorry if this is a little last min-ish, just make sure he waits if I’m 2 min behind.\n\nThx,\nMouna Trabelsi",
+            "groundTruth": {
+                "sender": {
+                    "name": "Mouna Trabelsi",
+                    "email": "mouna.trabelsi@cinderpathgaming.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Sebastian Muller",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "7639"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "11.09.2026",
+                            "time": {
+                                "start": "14:30",
+                                "end": "17:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Mouna Trabelsi"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Game Testing Room",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Creative Studio",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: securitydesk@northcoastpackaging.com\nFrom: daniela.ibarra@northcoastpackaging.com\nSubject: early visitor Saturday\n\nMorning — please expect Aarav Mehta on 12.09.2026 between 08:45 and 10:15, passport ending 2048. He will need to be escorted throughout.\n\n- Reception (escorted)\n- Packaging Line Viewing Area (escorted)\n\nI’ll collect him from the front when he arrives.\n\nGracias,\nDaniela Ibarra",
+            "groundTruth": {
+                "sender": {
+                    "name": "Daniela Ibarra",
+                    "email": "daniela.ibarra@northcoastpackaging.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Aarav Mehta",
+                        "id": {
+                            "type": "passport",
+                            "last4": "2048"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "12.09.2026",
+                            "time": {
+                                "start": "08:45",
+                                "end": "10:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Daniela Ibarra"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Packaging Line Viewing Area",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@silverbranchdesign.com\nFrom: hye.jin.seo@silverbranchdesign.com\nSubject: visitor coming in on 13.09.2026\n\nHi reception,\n\nPlease expect Moussa Diop on 13.09.2026, here from 11:00 to 13:00. He’ll check in with an ID card ending 5914. No escort needed for this visit, he can move unescorted in the Lobby and also unescorted in the Design Workshop.\n\nIf anything looks off at sign-in just give me a ping. Thanks,\nHye Jin Seo",
+            "groundTruth": {
+                "sender": {
+                    "name": "Hye Jin Seo",
+                    "email": "hye.jin.seo@silverbranchdesign.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Moussa Diop",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "5914"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "13.09.2026",
+                            "time": {
+                                "start": "11:00",
+                                "end": "13:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Design Workshop",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@copperleafsystems.com\nFrom: kenji.sato@copperleafsystems.com\nSubject: Visitor coming in 10/07\n\nHi Reception,\n\nPlease expect Amina Yusuf on 10.07.2026, due in from 11:00 to 13:30. She’ll be checking in with a passport ending 5512. She will need to be escorted the whole time, including at Reception and into Engineering Bay 1; escorted access is required beyond the front desk, and I’ll take care of that.\n\nThanks,\nKenji Sato",
+            "groundTruth": {
+                "sender": {
+                    "name": "Kenji Sato",
+                    "email": "kenji.sato@copperleafsystems.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Amina Yusuf",
+                        "id": {
+                            "type": "passport",
+                            "last4": "5512"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "10.07.2026",
+                            "time": {
+                                "start": "11:00",
+                                "end": "13:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Kenji Sato"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Engineering Bay 1",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@brightharborfoods.com\nFrom: helena.sousa@brightharborfoods.com\nSubject: Re: visitor access for 11 July\n\nHi,\n\nWei Chen | 11.07.2026 | 15:00-17:00 | driver's license ****4076\nEscorted access required, pls. He must be escorted in the Lobby and also in the Warehouse Office.\nMateo Alvarez will be the escort for this visit.\nCould you have him cleared at arrival, thanks.\n\nBest,\nHelena Sousa",
+            "groundTruth": {
+                "sender": {
+                    "name": "Helena Sousa",
+                    "email": "helena.sousa@brightharborfoods.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Wei Chen",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "4076"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "11.07.2026",
+                            "time": {
+                                "start": "15:00",
+                                "end": "17:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Mateo Alvarez"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Warehouse Office",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@orchidpeakmedia.com\nFrom: thabo.ndlovu@orchidpeakmedia.com\nSubject: Elena Ionescu arriving Saturday morning\n\nMorning,\n\nCould you log Elena Ionescu in for 12/07/2026 please.\n\n- expected 09:30 to 12:30\n- passport, last four 2863\n- she will need to be escorted, not a general pass-through\n- Reception will be escorted access\n- Boardroom 2 will also be escorted access\n- I’ll accompany her after check-in\n\nSorry for the choppy format.\n\nRegards,\nThabo Ndlovu",
+            "groundTruth": {
+                "sender": {
+                    "name": "Thabo Ndlovu",
+                    "email": "thabo.ndlovu@orchidpeakmedia.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Elena Ionescu",
+                        "id": {
+                            "type": "passport",
+                            "last4": "2863"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "12.07.2026",
+                            "time": {
+                                "start": "09:30",
+                                "end": "12:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Thabo Ndlovu"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Boardroom 2",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@redcedarlogistics.com\nFrom: isabelle.moreau@redcedarlogistics.com\nSubject: Ravi Menon - access on 13 July\n\nHello,\n\nPlease note Ravi Menon is expected on 13.07.2026, roughly 10:15 to 11:45, and he’ll present an ID card (ending 7740) when he arrives. Access is fine without an escort for this visit. He should be allowed through the Lobby and on to Meeting Room 2A, both on an unescorted basis.\n\nMerci,\nIsabelle Moreau",
+            "groundTruth": {
+                "sender": {
+                    "name": "Isabelle Moreau",
+                    "email": "isabelle.moreau@redcedarlogistics.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Ravi Menon",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "7740"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "13.07.2026",
+                            "time": {
+                                "start": "10:15",
+                                "end": "11:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Meeting Room 2A",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: securitydesk@atlasmereholdings.com\nFrom: mateo.alvarez@atlasmereholdings.com\nSubject: FW: Yuki Nakamura visit 14/07\n\nHi security, quick one: Yuki Nakamura is coming in on 14.07.2026, expected from 13:00 until 16:30, passport ending 1905. She will need to be escorted for the visit and must be escorted beyond Reception. I’ll handle that part.\n\nAreas:\n- Reception (escorted)\n- Data Center Viewing Room (escorted)\n\nthx,\nMateo Alvarez",
+            "groundTruth": {
+                "sender": {
+                    "name": "Mateo Alvarez",
+                    "email": "mateo.alvarez@atlasmereholdings.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Yuki Nakamura",
+                        "id": {
+                            "type": "passport",
+                            "last4": "1905"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "14.07.2026",
+                            "time": {
+                                "start": "13:00",
+                                "end": "16:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Mateo Alvarez"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Data Center Viewing Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@lakespanhardware.com\nFrom: grace.kim@lakespanhardware.com\nSubject: visitor coming in 15/07\n\nHi,\n\nPlease expect Omar Haddad on 15.07.2026 from 08:30 to 10:30. He’ll be checking in with a driver's license ending 6318. He will need to be escorted for the whole visit, not just past the desk — Fatima Zahra is the escort on record.\n\nAccess is only for Reception (escorted) and Lab B (escorted). If he shows up a few mins early that’s fine, just please keep him at reception until Fatima gets there.\n\nThanks,\nGrace Kim",
+            "groundTruth": {
+                "sender": {
+                    "name": "Grace Kim",
+                    "email": "grace.kim@lakespanhardware.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Omar Haddad",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "6318"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "15.07.2026",
+                            "time": {
+                                "start": "08:30",
+                                "end": "10:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Fatima Zahra"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Lab B",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@novafieldcapital.com\nFrom: fatima.zahra@novafieldcapital.com\nSubject: Carlos Mendez visit - 16.07\n\nReception/security,\n\nCarlos Mendez | 16.07.2026 | 11:45-14:15 | passport ending 8457\nEscorted access is required for this visit, and I will be the escort.\nApproved route: Lobby (escorted) / Conference Room B (escorted) / Executive Floor Reception (escorted).\nPlease issue access accordingly and ring me if timing slips, thx.\n\nFatima Zahra",
+            "groundTruth": {
+                "sender": {
+                    "name": "Fatima Zahra",
+                    "email": "fatima.zahra@novafieldcapital.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Carlos Mendez",
+                        "id": {
+                            "type": "passport",
+                            "last4": "8457"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "16.07.2026",
+                            "time": {
+                                "start": "11:45",
+                                "end": "14:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Fatima Zahra"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Conference Room B",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Executive Floor Reception",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@stonebridgeaero.com\nFrom: jakub.kowalski@stonebridgeaero.com\nSubject: Linh Nguyen on site Friday\n\nHey front desk,\n\nLinh Nguyen is expected on 17/07/2026, here from 14:00 until 15:00, using an ID card with the last four 2591.\n\n- Reception access is unescorted\n- Training Room 1 is also unescorted\n\nNo escort is needed for this one, so she can be signed in and directed through without waiting around. If anything looks off with the ID, just call me.\n\nJakub Kowalski",
+            "groundTruth": {
+                "sender": {
+                    "name": "Jakub Kowalski",
+                    "email": "jakub.kowalski@stonebridgeaero.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Linh Nguyen",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "2591"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "17.07.2026",
+                            "time": {
+                                "start": "14:00",
+                                "end": "15:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Training Room 1",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@aurorastacktech.com\nFrom: noemi.farkas@aurorastacktech.com\nSubject: Re: guest access for Saturday morning\n\nHi team,\n\nPlease log Samuel Boateng for 18.07.2026, scheduled 09:15-11:15, passport (last four 5026). He requires escorted access for the visit. Lobby (escorted) and Product Demo Suite (escorted) are the only approved areas, and I’ll be accompanying him after check-in.\n\nCould you hold him in the lobby if I’m a minute behind? traffic has been weird lately. Anyway, no other access beyond those two points please.\n\nBest,\nNoemi Farkas",
+            "groundTruth": {
+                "sender": {
+                    "name": "Noemi Farkas",
+                    "email": "noemi.farkas@aurorastacktech.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Samuel Boateng",
+                        "id": {
+                            "type": "passport",
+                            "last4": "5026"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "18.07.2026",
+                            "time": {
+                                "start": "09:15",
+                                "end": "11:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Noemi Farkas"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Product Demo Suite",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: securitydesk@mapleridgepharma.com\nFrom: diego.romero@mapleridgepharma.com\nSubject: Aya Suzuki access request\n\nPlease expect Aya Suzuki on 19 July 2026 between 16:00 and 18:00; she’ll present a driver's license ending 1148. She must be escorted beyond reception, with Elena Ruiz assigned as escort.\n\n- Reception (escorted)\n- Quality Lab (escorted)\n\nSorry for the late send.\n\nDiego Romero",
+            "groundTruth": {
+                "sender": {
+                    "name": "Diego Romero",
+                    "email": "diego.romero@mapleridgepharma.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Aya Suzuki",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "1148"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "19.07.2026",
+                            "time": {
+                                "start": "16:00",
+                                "end": "18:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Elena Ruiz"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Quality Lab",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@pinecrestventures.com\nFrom: mila.jovanovic@pinecrestventures.com\nSubject: visitor coming in 20/07\n\nHi reception,\n\nCould you pls expect Ahmed El Sayed on 20.07.2026, arriving around 10:30 and staying until 12:30. He’ll check in with a passport ending 9384. Access is simple: lobby on an escorted basis at entry, then Meeting Room 5C unescorted after that. No escort is required for the visit overall.\n\nIf anything looks off at sign-in just call me, thanks.\n\nMila Jovanovic",
+            "groundTruth": {
+                "sender": {
+                    "name": "Mila Jovanovic",
+                    "email": "mila.jovanovic@pinecrestventures.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Ahmed El Sayed",
+                        "id": {
+                            "type": "passport",
+                            "last4": "9384"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "20.07.2026",
+                            "time": {
+                                "start": "10:30",
+                                "end": "12:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Meeting Room 5C",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@glacierbaymotors.com\nFrom: tariq.rahman@glacierbaymotors.com\nSubject: Re: Sofia Rossi visit on 21 July\n\nPlease log this visitor for Tuesday.\n\nSofia Rossi | 21.07.2026 | 13:30-17:00 | id card ending 3612\nEscorted access required for the full visit.\nReception (escorted) | Assembly Floor Viewing Deck (escorted) | Conference Room D (escorted)\nEscort will be Tariq Rahman.\n\nthx,\nTariq Rahman",
+            "groundTruth": {
+                "sender": {
+                    "name": "Tariq Rahman",
+                    "email": "tariq.rahman@glacierbaymotors.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Sofia Rossi",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "3612"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "21.07.2026",
+                            "time": {
+                                "start": "13:30",
+                                "end": "17:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Tariq Rahman"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Assembly Floor Viewing Deck",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Conference Room D",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@quartzriverdesign.com\nFrom: elena.ruiz@quartzriverdesign.com\nSubject: quick heads-up for 22/07 reception guest\n\nHello,\n\nA visitor will be coming by on 22.07.2026. Please register:\n- Bongani Dlamini (passport ending 7203)\n- expected between 09:00 and 09:45\n- access only to Reception, unescorted\n\nThat should be all for this one. Short stop only, probably in and out pretty fast.\n\nGracias,\nElena Ruiz",
+            "groundTruth": {
+                "sender": {
+                    "name": "Elena Ruiz",
+                    "email": "elena.ruiz@quartzriverdesign.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Bongani Dlamini",
+                        "id": {
+                            "type": "passport",
+                            "last4": "7203"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "22.07.2026",
+                            "time": {
+                                "start": "09:00",
+                                "end": "09:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: securitydesk@ivoryharborlegal.com\nFrom: hana.lee@ivoryharborlegal.com\nSubject: Petar Dimitrov visit Thurs afternoon\n\nHi Security,\n\nPlease note Petar Dimitrov is due in on 23.07.2026 (15:15-17:15), bringing a drivers license ending 4471. He will need to be escorted for the visit. Entry through the Lobby (escorted), then onward to the Client Meeting Suite (escorted). Hana Lee will be the escort.\n\nPlease badge him accordingly and keep him on escorted status beyond the front area.\n\nBest,\nHana Lee",
+            "groundTruth": {
+                "sender": {
+                    "name": "Hana Lee",
+                    "email": "hana.lee@ivoryharborlegal.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Petar Dimitrov",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "4471"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "23.07.2026",
+                            "time": {
+                                "start": "15:15",
+                                "end": "17:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Hana Lee"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Client Meeting Suite",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@sunwardmarine.com\nFrom: kwame.mensah@sunwardmarine.com\nSubject: FW: visitor access Friday morning\n\nMorning — please set up access for Claire Dubois on 24.07.2026 from 08:00 to 10:00. She’ll present a passport ending 8065, and this visit requires escorted access the whole time; Joseph Carter is the assigned escort.\n\nAreas:\n- Reception (escorted)\n- Dock Operations Office (escorted)\n\nSorry for the scrappy note, just don’t want her getting held up at the desk.\n\nKwame Mensah",
+            "groundTruth": {
+                "sender": {
+                    "name": "Kwame Mensah",
+                    "email": "kwame.mensah@sunwardmarine.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Claire Dubois",
+                        "id": {
+                            "type": "passport",
+                            "last4": "8065"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "24.07.2026",
+                            "time": {
+                                "start": "08:00",
+                                "end": "10:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Joseph Carter"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Dock Operations Office",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@emberlinretail.com\nFrom: camila.torres@emberlinretail.com\nSubject: visitor coming in sat 25/07\n\nHi reception,\n\nPlease expect Ivan Horvat on 25.07.2026, visiting from 12:00 to 14:00. He’ll check in with an ID card ending 2950. He does not need an escort; access is fine unescorted for the Lobby and also the Showroom.\n\nIf anything looks off at sign-in just ring me, thanks.\n\nCamila Torres\ncamila.torres@emberlinretail.com",
+            "groundTruth": {
+                "sender": {
+                    "name": "Camila Torres",
+                    "email": "camila.torres@emberlinretail.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Ivan Horvat",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "2950"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "25.07.2026",
+                            "time": {
+                                "start": "12:00",
+                                "end": "14:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Showroom",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@bluehollowfinance.com\nFrom: arjun.patel@bluehollowfinance.com\nSubject: Mina Park visit - 26 July\n\nMina Park | 26.07.2026 | 10:00-13:00 | passport ****5789\nEscorted access only.\nReception (escorted), Conference Room E (escorted), Executive Briefing Center (escorted).\nShe will need to be escorted throughout, and Arjun Patel is the assigned escort.\n\nThanks,\nArjun Patel\narjun.patel@bluehollowfinance.com",
+            "groundTruth": {
+                "sender": {
+                    "name": "Arjun Patel",
+                    "email": "arjun.patel@bluehollowfinance.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Mina Park",
+                        "id": {
+                            "type": "passport",
+                            "last4": "5789"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "26.07.2026",
+                            "time": {
+                                "start": "10:00",
+                                "end": "13:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Arjun Patel"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Conference Room E",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Executive Briefing Center",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@crestpointhealth.com\nFrom: zanele.mokoena@crestpointhealth.com\nSubject: Please log visitor for Monday morning\n\nHello,\n\nCould you please register Tomasz Nowak for 27/07/2026.\n\n- arriving for a 09:45-11:45 visit\n- presenting a driver's license ending 1346\n- access is for Reception and the Clinical Lab, both escorted\n- he will need to be escorted for the full visit\n- Lebo Nkosi is the escort on this one\n\nA bit last min, sorry. Please have him held at reception until Lebo arrives.\n\nRegards,\nZanele Mokoena\nzanele.mokoena@crestpointhealth.com",
+            "groundTruth": {
+                "sender": {
+                    "name": "Zanele Mokoena",
+                    "email": "zanele.mokoena@crestpointhealth.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Tomasz Nowak",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "1346"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "27.07.2026",
+                            "time": {
+                                "start": "09:45",
+                                "end": "11:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Lebo Nkosi"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Clinical Lab",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@westharboraviation.com\nFrom: emre.yilmaz@westharboraviation.com\nSubject: Re: Natalia Silva access on 28.07\n\nHi team,\n\nPlease allow Natalia Silva in on 28.07.2026 for the 14:15 to 16:45 slot, passport (last four 6624). She requires escorted access and must be escorted beyond the Lobby; the approved route is Lobby (escorted) and Hangar Conference Room (escorted). I'll escort her myself, so if she arrives a few min early that's okay, just keep her at check-in and call through.\n\nthx,\nEmre Yilmaz\nemre.yilmaz@westharboraviation.com",
+            "groundTruth": {
+                "sender": {
+                    "name": "Emre Yilmaz",
+                    "email": "emre.yilmaz@westharboraviation.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Natalia Silva",
+                        "id": {
+                            "type": "passport",
+                            "last4": "6624"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "28.07.2026",
+                            "time": {
+                                "start": "14:15",
+                                "end": "16:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Emre Yilmaz"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Hangar Conference Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@granitewaveit.com\nFrom: aoife.murphy@granitewaveit.com\nSubject: Khalid Mansoor expected 29/07\n\nHi,\n\nKhalid Mansoor is due in on 29.07.2026 from 11:30 to 12:30, checking in with an ID card ending 8892. Please grant unescorted access for Reception and Interview Room 4.\n\n- Reception (unescorted)\n- Interview Room 4 (unescorted)\n\nCheers,\nAoife Murphy\naoife.murphy@granitewaveit.com",
+            "groundTruth": {
+                "sender": {
+                    "name": "Aoife Murphy",
+                    "email": "aoife.murphy@granitewaveit.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Khalid Mansoor",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "8892"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "29.07.2026",
+                            "time": {
+                                "start": "11:30",
+                                "end": "12:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Interview Room 4",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@everpineproperties.com\nFrom: leila.haddad@everpineproperties.com\nSubject: Visitor expected Thu 30/07\n\nHi reception,\n\nPlease expect Jin Woo Kim on 30.07.2026, arriving for a 13:00 to 15:30 visit. He’ll be presenting a passport ending 2475 at check-in. He will need to be escorted for the full visit, incl. from the Lobby and on to the Property Viewing Suite, both on an escorted basis. I’ll handle the escort myself, but please keep him at the desk until I get there.\n\nIf he’s early by a few mins that’s fine.\n\nLeila Haddad",
+            "groundTruth": {
+                "sender": {
+                    "name": "Leila Haddad",
+                    "email": "leila.haddad@everpineproperties.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Jin Woo Kim",
+                        "id": {
+                            "type": "passport",
+                            "last4": "2475"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "30.07.2026",
+                            "time": {
+                                "start": "13:00",
+                                "end": "15:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Leila Haddad"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Property Viewing Suite",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security.desk@opalbridgemanufacturing.com\nFrom: radu.popescu@opalbridgemanufacturing.com\nSubject: Friday visitor - Lucia Fernandez\n\nLucia Fernandez | 31.07.2026 | 08:30-11:00 | driver's license ****5119\nEscorted access required for the whole visit.\nReception (escorted), Production Floor Corridor (escorted), Safety Briefing Room (escorted).\nPlease hold at front desk; Radu Popescu will escort beyond reception.\n\nThanks,\nRadu Popescu",
+            "groundTruth": {
+                "sender": {
+                    "name": "Radu Popescu",
+                    "email": "radu.popescu@opalbridgemanufacturing.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Lucia Fernandez",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "5119"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "31.07.2026",
+                            "time": {
+                                "start": "08:30",
+                                "end": "11:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Radu Popescu"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Production Floor Corridor",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Safety Briefing Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@ironvaleconstruction.com\nFrom: mei.lin@ironvaleconstruction.com\nSubject: George Papadopoulos coming in 01/08\n\nCould you log a visitor for Saturday morning please? Details below - sorry, sending this a bit late.\n\n- George Papadopoulos (passport ending 3760)\n- 01.08.2026, 09:00-10:30\n- He must be escorted beyond Reception\n- Access is for Reception (escorted) and the Site Planning Office (escorted)\n- Victor Hughes is the named escort for the appointment\n\nPlease direct him to wait at Reception until Victor arrives. If anything changes I’ll update, but this should be the final timing.\n\nMei Lin",
+            "groundTruth": {
+                "sender": {
+                    "name": "Mei Lin",
+                    "email": "mei.lin@ironvaleconstruction.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "George Papadopoulos",
+                        "id": {
+                            "type": "passport",
+                            "last4": "3760"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "01.08.2026",
+                            "time": {
+                                "start": "09:00",
+                                "end": "10:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Victor Hughes"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Site Planning Office",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@willowcresteducation.com\nFrom: yara.nasser@willowcresteducation.com\nSubject: Felix Schneider visitor access\n\nHello,\n\nFelix Schneider is expected on 02.08.2026 from 14:00 until 16:00 (ID card ending 6034). Access is for the Lobby (unescorted) and Seminar Room 2 (unescorted), so he can make his way through without an escort once signed in.\n\nPlease issue the usual visitor pass on arrival. Should be straightforward unless he turns up super early.\n\nBest,\nYara Nasser",
+            "groundTruth": {
+                "sender": {
+                    "name": "Yara Nasser",
+                    "email": "yara.nasser@willowcresteducation.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Felix Schneider",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "6034"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "02.08.2026",
+                            "time": {
+                                "start": "14:00",
+                                "end": "16:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Seminar Room 2",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: control.room@tidalcrestsecurity.com\nFrom: bruno.almeida@tidalcrestsecurity.com\nSubject: SOC visitor on 3 Aug\n\nPlease expect Noura Al Farsi on 03.08.2026 between 10:45 and 12:15. She’ll check in with a passport ending 9183 and will require escorted access throughout. Areas cleared are:\n- Reception (escorted)\n- Security Operations Center (escorted)\n\nI’ll escort her personally, so please don’t release her past Reception before I come down. little tight for time that morning, but I will be there.\n\nBruno Almeida",
+            "groundTruth": {
+                "sender": {
+                    "name": "Bruno Almeida",
+                    "email": "bruno.almeida@tidalcrestsecurity.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Noura Al Farsi",
+                        "id": {
+                            "type": "passport",
+                            "last4": "9183"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "03.08.2026",
+                            "time": {
+                                "start": "10:45",
+                                "end": "12:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Bruno Almeida"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Security Operations Center",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@highmeadowpublishing.com\nFrom: anika.das@highmeadowpublishing.com\nSubject: Visitor in on 04/08 - Matej Kral\n\nHi reception,\n\nPlease expect Matej Kral on 04.08.2026, here from 15:30 to 17:30. He'll be showing a driver's license ending 4407 at sign-in. This visit requires escorted access, so please do not let him go through on his own. Sara Bennett is the assigned escort.\n\nAccess for him is only the Lobby (escorted) and the Editorial Suite (escorted).\n\nThanks,\nAnika Das",
+            "groundTruth": {
+                "sender": {
+                    "name": "Anika Das",
+                    "email": "anika.das@highmeadowpublishing.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Matej Kral",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "4407"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "04.08.2026",
+                            "time": {
+                                "start": "15:30",
+                                "end": "17:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Sara Bennett"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Editorial Suite",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@northfieldrobotics.com\nFrom: nikos.georgiou@northfieldrobotics.com\nSubject: Valeria Ortiz visitor access 05.08\n\nMorning,\n\nValeria Ortiz | 05.08.2026 | 09:15-12:45 | passport ****1258\nEscorted access is required for the full visit. She must be escorted beyond Reception, through Robotics Lab 2, and in the Testing Corridor.\nEscort on file: Nikos Georgiou.\nPlease badge accordingly, thx.\n\nNikos Georgiou",
+            "groundTruth": {
+                "sender": {
+                    "name": "Nikos Georgiou",
+                    "email": "nikos.georgiou@northfieldrobotics.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Valeria Ortiz",
+                        "id": {
+                            "type": "passport",
+                            "last4": "1258"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "05.08.2026",
+                            "time": {
+                                "start": "09:15",
+                                "end": "12:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Nikos Georgiou"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Robotics Lab 2",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Testing Corridor",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@riverstoneinsurance.com\nFrom: adele.thompson@riverstoneinsurance.com\nSubject: Chen Hao arriving 6 Aug\n\nHello,\n\nCan you please add Chen Hao to the visitor list for 06.08.2026.\n\n- expected between 11:00 and 13:00\n- bringing an ID card ending 7341\n- access for Reception (unescorted)\n- and Meeting Room 7 (also unescorted)\n\nNo escort is needed for this one, he can go through under the normal visitor process for those areas.\n\nBest,\nAdele Thompson",
+            "groundTruth": {
+                "sender": {
+                    "name": "Adele Thompson",
+                    "email": "adele.thompson@riverstoneinsurance.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Chen Hao",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "7341"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "06.08.2026",
+                            "time": {
+                                "start": "11:00",
+                                "end": "13:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Meeting Room 7",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@meadowlarktextiles.com\nFrom: joseph.carter@meadowlarktextiles.com\nSubject: Re: Friday visitor - Amara Obi\n\nHi team,\n\nPlease expect Amara Obi on 07/08/2026 from 08:45 until 10:45, passport (last four 8610). She requires escorted access for the visit and must be escorted both in the Lobby and in the Design Studio. I'll accompany her, but just to be clear for the desk, she should not be released unescorted beyond arrival.\n\nAreas approved: Lobby (escorted) and Design Studio (escorted).\n\nThanks,\nJoseph Carter",
+            "groundTruth": {
+                "sender": {
+                    "name": "Joseph Carter",
+                    "email": "joseph.carter@meadowlarktextiles.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Amara Obi",
+                        "id": {
+                            "type": "passport",
+                            "last4": "8610"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "07.08.2026",
+                            "time": {
+                                "start": "08:45",
+                                "end": "10:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Joseph Carter"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Design Studio",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: receptiondesk@silvergrovebank.com\nFrom: lebo.nkosi@silvergrovebank.com\nSubject: Julien Martin visitor access\n\nReception, please log Julien Martin for 08.08.2026, 13:15-14:45, with driver's license ending 2087. He will need to be escorted for the visit; Clara Evans is the escort, and access is limited to the areas below.\n\n- Reception (escorted)\n- Client Advisory Room (escorted)\n\nRegards,\nLebo Nkosi",
+            "groundTruth": {
+                "sender": {
+                    "name": "Lebo Nkosi",
+                    "email": "lebo.nkosi@silvergrovebank.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Julien Martin",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "2087"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "08.08.2026",
+                            "time": {
+                                "start": "13:15",
+                                "end": "14:45"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Clara Evans"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Client Advisory Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@cobaltvistaenergy.com\nFrom: sara.bennett@cobaltvistaenergy.com\nSubject: Visitor in on 09/08 - Haruto Watanabe\n\nHi reception,\n\nPlease expect Haruto Watanabe on 09.08.2026, arriving for a visit from 10:00 to 12:00. He'll be showing a passport ending 6922 at check-in. He will need to be escorted for the duration of the visit, including through the Lobby and into the Control Room Briefing Area, both on an escorted basis. I’ll pick him up, but just to be clear he cannot go beyond the front desk unescorted.\n\nThanks,\nSara Bennett",
+            "groundTruth": {
+                "sender": {
+                    "name": "Sara Bennett",
+                    "email": "sara.bennett@cobaltvistaenergy.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Haruto Watanabe",
+                        "id": {
+                            "type": "passport",
+                            "last4": "6922"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "09.08.2026",
+                            "time": {
+                                "start": "10:00",
+                                "end": "12:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Sara Bennett"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Control Room Briefing Area",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@goldenreedconsulting.com\nFrom: victor.hughes@goldenreedconsulting.com\nSubject: Salma Benali visiting tomorrow\n\nNeed a pass ready for Salma Benali.\n10.08.2026 | 14:30-17:30 | ID card ending 3154.\nUnescorted access is fine for Reception and Meeting Room 4D, no escort needed.\n\nCheers,\nVictor Hughes",
+            "groundTruth": {
+                "sender": {
+                    "name": "Victor Hughes",
+                    "email": "victor.hughes@goldenreedconsulting.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Salma Benali",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "3154"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "10.08.2026",
+                            "time": {
+                                "start": "14:30",
+                                "end": "17:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Meeting Room 4D",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@stoneharborrealty.com\nFrom: clara.evans@stoneharborrealty.com\nSubject: RE: visitor access for 11 Aug\n\nMorning,\n\nCould you please log Bogdan Iliev for 11.08.2026, here between 09:30 and 11:00. He'll present a passport with last four digits 5496.\n\nA few details so there’s no confusion:\n- access starts in the Lobby, and that portion is escorted\n- after that he is going to the Sales Gallery, also escorted\n- he will need to be escorted beyond the entrance; escorted access is required for the whole visit\n\nI know the note is a bit last-minute, sorry. I’ll handle the accompaniment from reception myself.\n\nThanks,\nClara Evans",
+            "groundTruth": {
+                "sender": {
+                    "name": "Clara Evans",
+                    "email": "clara.evans@stoneharborrealty.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Bogdan Iliev",
+                        "id": {
+                            "type": "passport",
+                            "last4": "5496"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "11.08.2026",
+                            "time": {
+                                "start": "09:30",
+                                "end": "11:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Clara Evans"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Sales Gallery",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: noc-security@everstreamtelecom.com\nFrom: peter.novak@everstreamtelecom.com\nSubject: Priyanka Sen access tonight\n\nPlease expect Priyanka Sen on 12/08/2026, 16:00 to 18:30, with a driver's license ending 8720. She requires escorted access, with Marta Zielinska as the escort, and should only be admitted to Reception (escorted) and the Network Operations Room (escorted). If she arrives a little early that's okay, but she still must be escorted beyond reception.\n\nRegards,\nPeter Novak",
+            "groundTruth": {
+                "sender": {
+                    "name": "Peter Novak",
+                    "email": "peter.novak@everstreamtelecom.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Priyanka Sen",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "8720"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "12.08.2026",
+                            "time": {
+                                "start": "16:00",
+                                "end": "18:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Marta Zielinska"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Network Operations Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: lobbydesk@oakwellhospitality.com\nFrom: marta.zielinska@oakwellhospitality.com\nSubject: Diego Paredes visitor note\n\nDiego Paredes is due in on 13.08.2026 from 11:15 to 13:15, passport ending 4613. He will need to be escorted during the visit.\n\n- Lobby: escorted\n- Banquet Planning Office: escorted\n\nThanks,\nMarta Zielinska",
+            "groundTruth": {
+                "sender": {
+                    "name": "Marta Zielinska",
+                    "email": "marta.zielinska@oakwellhospitality.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Diego Paredes",
+                        "id": {
+                            "type": "passport",
+                            "last4": "4613"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "13.08.2026",
+                            "time": {
+                                "start": "11:15",
+                                "end": "13:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Marta Zielinska"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Banquet Planning Office",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: frontdesk@horizonforgeai.com\nFrom: lina.ibrahim@horizonforgeai.com\nSubject: visitor for Friday morning\n\nHi reception,\nAndrei Marin is expected on 14.08.2026, coming in for the 10:30 to 12:30 slot. He’ll check in with an ID card ending 1004. Please allow him into Reception and then the Demo Theater, both on an unescorted basis, so no escort is needed for this one.\n\nthanks,\nLina Ibrahim",
+            "groundTruth": {
+                "sender": {
+                    "name": "Lina Ibrahim",
+                    "email": "lina.ibrahim@horizonforgeai.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Andrei Marin",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "1004"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "14.08.2026",
+                            "time": {
+                                "start": "10:30",
+                                "end": "12:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Demo Theater",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: security@baysideprocurement.com\nFrom: elif.kaya@baysideprocurement.com\nSubject: FW: early visitor access 15/08\n\nMorning — please log this one.\nNoah Mensima | 15/08/2026 | 08:30-10:00 | passport ****9842\nEscorted access is required throughout. Reception (escorted), then Vendor Meeting Room (escorted). Elif Kaya will escort him, so please hold him at the desk until pickup. sorry, bit early one.\n\nRegards,\nElif Kaya",
+            "groundTruth": {
+                "sender": {
+                    "name": "Elif Kaya",
+                    "email": "elif.kaya@baysideprocurement.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Noah Mensima",
+                        "id": {
+                            "type": "passport",
+                            "last4": "9842"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "15.08.2026",
+                            "time": {
+                                "start": "08:30",
+                                "end": "10:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Elif Kaya"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Vendor Meeting Room",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: reception@wildpinesoftware.com\nFrom: rina.perera@wildpinesoftware.com\nSubject: Please expect visitor on 16 Aug\n\nHi team,\nCould you please expect Takeshi Mori on 16.08.2026 between 13:45 and 15:15.\n\n- He will present a driver's license ending in 2368 at check-in.\n- Access must be escorted beyond the Lobby.\n- Lobby (escorted)\n- Development Pod 6 (escorted)\n- Owen Walsh is the assigned escort for the visit.\n\nIf he arrives a few mins early, just keep him at the front until Owen gets there. Thank you.\n\nBest,\nRina Perera",
+            "groundTruth": {
+                "sender": {
+                    "name": "Rina Perera",
+                    "email": "rina.perera@wildpinesoftware.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Takeshi Mori",
+                        "id": {
+                            "type": "drivers_license",
+                            "last4": "2368"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "16.08.2026",
+                            "time": {
+                                "start": "13:45",
+                                "end": "15:15"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Owen Walsh"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Lobby",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Development Pod 6",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: visitors@greystoneanalytics.com\nFrom: owen.walsh@greystoneanalytics.com\nSubject: Re: visitor booking for Monday\n\nPlease note Zahra Rahimi is due in on 17.08.2026 from 09:00 until 11:30, carrying a passport (last four 7544). She requires escorted access for the full visit and must be escorted beyond Reception; route is Reception (escorted), Analytics War Room (escorted), and Client Demo Lab (escorted). I’ll accompany her myself, but wanted it on record in case she gets there before me.\n\ncheers,\nOwen Walsh",
+            "groundTruth": {
+                "sender": {
+                    "name": "Owen Walsh",
+                    "email": "owen.walsh@greystoneanalytics.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Zahra Rahimi",
+                        "id": {
+                            "type": "passport",
+                            "last4": "7544"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "17.08.2026",
+                            "time": {
+                                "start": "09:00",
+                                "end": "11:30"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": true,
+                                "name": "Owen Walsh"
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Analytics War Room",
+                                    "mode": "escorted"
+                                },
+                                {
+                                    "area": "Client Demo Lab",
+                                    "mode": "escorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "emailText": "To: securitydesk@cedarstoneimports.com\nFrom: mpho.dube@cedarstoneimports.com\nSubject: Ana Milosevic visit - 18 Aug\n\nQuick one: Ana Milosevic is expected on 18/08/2026, 15:00-17:00, and she’ll check in using an ID card ending 6271. Please allow access to:\n- Reception (unescorted)\n- Sample Review Room (unescorted)\n\nNo escort needed for this visit. thx.\n\nMpho Dube",
+            "groundTruth": {
+                "sender": {
+                    "name": "Mpho Dube",
+                    "email": "mpho.dube@cedarstoneimports.com"
+                },
+                "visit": {
+                    "who": {
+                        "visitor": "Ana Milosevic",
+                        "id": {
+                            "type": "id_card",
+                            "last4": "6271"
+                        }
+                    },
+                    "details": {
+                        "when": {
+                            "date": "18.08.2026",
+                            "time": {
+                                "start": "15:00",
+                                "end": "17:00"
+                            }
+                        },
+                        "access": {
+                            "escort": {
+                                "required": false,
+                                "name": null
+                            },
+                            "areas": [
+                                {
+                                    "area": "Reception",
+                                    "mode": "unescorted"
+                                },
+                                {
+                                    "area": "Sample Review Room",
+                                    "mode": "unescorted"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "configs": {
+        "gt": {
+            "tier_id": "config_mid_messy",
+            "tier_name": "Midlength Messy Configuration",
+            "general": {
+                "base_date": "05.07.2026",
+                "name_diversity": 1,
+                "p_recipient_name_null": 0.5,
+                "p_sender_name_null": 0,
+                "number_of_jsons": 70,
+                "output_format": 0
+            },
+            "scenario": {
+                "pEscortRequired": 0.65,
+                "pEscortIsSender": 0.7,
+                "pVisitorIdTypePassport": 0.4,
+                "maxAreas": 3,
+                "pIncludeUnescortedArea": 0.35
+            }
+        },
+        "json_message": {
+            "general": {
+                "e_tone": 4,
+                "e_length": 3,
+                "e_structure": 3,
+                "p_noise": 1,
+                "p_signature": 1,
+                "output_format": "json",
+                "language": "English"
+            },
+            "scenario": {}
+        }
+    }
+}

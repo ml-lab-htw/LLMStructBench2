@@ -1,0 +1,64 @@
+name = "Shift Swap / Shift Coverage Requests"
+
+# probabilities (defaults; can be overridden by user input)
+pCoverFound = 0.55                 # probability coverFound=true
+pCoverEmailProvided = 0.65         # probability coverPersonEmail is present when coverFound=true
+pOvernightShift = 0.08             # rare overnight-ish shifts
+
+name_logic = """
+- All emails in that object must share the same domain.
+- employeeName and employeeEmail must never be null.
+
+- recipientName logic:
+  - If recipientEmail is a department/role mailbox (e.g., hr@domain, staffing@domain, ops@domain, management@domain):
+    - recipientName must be null.
+  - If recipientName is not null:
+    - recipientEmail should look like a person mailbox (firstname.lastname@domain).
+
+- cover person logic:
+  - If coverFound = true:
+    - coverPersonName must be present (not null).
+    - coverPersonEmail is present with probability pCoverEmailProvided.
+    - If coverPersonEmail is present:
+      - It should look like firstname.lastname@domain.
+    - If coverPersonEmail is not present:
+      - coverPersonEmail must be null.
+  - If coverFound = false:
+    - coverPersonName = null
+    - coverPersonEmail = null
+"""
+
+date_logic = """
+- shiftDate must be on or after base_date.
+- Prefer near-term shifts: shiftDate should usually be within 0–21 days after base_date.
+- All dates formatted as DD.MM.YYYY.
+"""
+
+use_case_logic = """
+Employee role / industry variety:
+- employeeRole must be realistic and varied across the batch (mixed industries).
+- Examples: Cashier, Store Associate, Barista, Line Cook, Server, Warehouse Associate, Forklift Operator, Security Guard, Call Center Agent, Nurse, Care Assistant, Cleaner, Receptionist, Production Operator, Delivery Driver, Pharmacy Technician, Lab Assistant.
+- Avoid making everything office/tech. Keep it broad.
+
+Shift time rules:
+- shiftStartTime and shiftEndTime are 24h HH:MM.
+- Typical shift length: 4–10 hours.
+- Most shifts are daytime/evening.
+- With probability pOvernightShift, allow an overnight shift that crosses midnight:
+  - Example: start 22:00, end 06:00 (still a valid HH:MM).
+  - If you do this, keep it sensible (night/security/warehouse roles fit well).
+
+Cover rules:
+- coverFound is true with probability pCoverFound.
+- If coverFound is true:
+  - coverPersonName must be present (not null)
+  - coverPersonEmail is present with probability pCoverEmailProvided, otherwise null.
+- If coverFound is false:
+  - coverPersonName and coverPersonEmail must be null.
+"""
+
+use_case_parameters = """
+- pCoverFound: probability that coverFound = true (a covering person has already agreed)
+- pCoverEmailProvided: probability that coverPersonEmail is present when coverFound = true
+- pOvernightShift: probability of an overnight shift (rare)
+"""

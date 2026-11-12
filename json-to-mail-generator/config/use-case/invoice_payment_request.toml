@@ -1,0 +1,166 @@
+use_case_name = "Invoice / Payment Requests"
+use_case_sentance = "emails requesting payment for one or multiple invoices with explicit totals, VAT treatment, due dates, overdue status, and payment instructions"
+use_case_direction = "from the vendor billing team to the customer Accounts Payable / Finance contact"
+
+use_case_fields = """
+Interpret and include all relevant fields from the JSON object. Every value must be explicitly recoverable from the email text (formatting variations allowed):
+
+Vendor:
+- vendor.vendorName
+- vendor.vendorEmail
+
+Customer:
+- customer.customerCompany
+- customer.recipientName
+- customer.recipientEmail
+
+Payment instructions:
+- paymentDetails.paymentMethod
+- paymentDetails.bankDetails (accountHolder, bankName, iban, bic) when not null
+- paymentDetails.paymentPortalUrl when not null
+
+Per invoice (for each element in invoices[]):
+- invoiceNumber
+- poNumber
+- invoiceDate
+- dueDate
+- currency
+- lineItems[] (description, quantity, unitPrice, lineTotal)
+- netAmount
+- vatTreatment
+- vatRate
+- vatAmount
+- grossAmount
+- paymentStatus
+- amountOutstanding
+- isOverdue
+- lateFeeApplies
+- lateFeeAmount
+- lateFeeDueDate
+
+Do not output JSON key names in emailText; express everything naturally.
+"""
+
+use_case_logic = """
+Extractive fidelity (critical):
+- Every non-null JSON value must appear explicitly in the emailText (allowed: formatting changes only).
+- If a field is null, the email must NOT contain a concrete value for it.
+
+Company name visibility (exact string match, hard requirement):
+- The vendor.vendorName string from the JSON MUST appear verbatim and unmodified in the emailText.
+- The match must be character-exact (including capitalization, punctuation, and legal suffixes such as “Inc.”, “Ltd.”, “GmbH”, “LLC”).
+- It MUST appear only once and ONLY in the signature block.
+- Do NOT paraphrase, shorten, translate, or reformat the company name.
+
+
+
+  Customer company visibility (exact string match, hard requirement):
+- The customer.customerCompany string from the JSON MUST appear verbatim and unmodified in the emailText at least once.
+- The match must be character-exact (including capitalization, punctuation, and legal suffixes such as “Inc.”, “Ltd.”, “GmbH”, “LLC”).
+- It MUST appear in the BODY (not in the greeting line, and not in the vendor signature block).
+- Keep it short and natural, especially for short emails. Acceptable placements:
+  - In the first body sentence: “This is a reminder regarding invoices for {{customerCompany}}.”
+  - In a compact reference line: “Customer: {{customerCompany}}”
+  - In a one-liner before the invoice block: “For: {{customerCompany}}”
+- Do NOT paraphrase, shorten, translate, or reformat the company name (e.g., never drop legal suffixes).
+- Avoid repeating it more than once unless required for clarity.
+
+
+
+
+Greeting / addressee formatting:
+- If customer.recipientName is not null:
+  - In the greeting line, address the person by FIRST NAME ONLY (e.g., "Hi Amira," not "Hi Amira Wilson,").
+  - Do NOT include the customer company in parentheses after the name (never "Amira (BlueSky Development)").
+  - The full recipientName may appear elsewhere only if needed for realism, but prefer first name only.
+- If customer.recipientName is null:
+  - Use a role greeting like "Hi Accounts Payable," / "Hello AP team," / "Hello team,".
+
+
+Headers:
+- To: must contain customer.recipientEmail
+- From: must contain vendor.vendorEmail
+- Subject: must include at least one invoiceNumber (if multiple, include one and mention "multiple invoices" in body).
+
+Dates:
+- You may vary date formats, but the calendar meaning must stay exact (e.g., 20.01.2026 -> 20 Jan 2026).
+- For multiple invoices, clearly associate each due date with its invoice number.
+
+Per-invoice date completeness — hard requirement:
+- For EVERY invoice, explicitly include both invoiceDate and dueDate.
+- This also applies to paid, settled, historical, and zero-balance invoices.
+- Never omit dueDate because paymentStatus is "paid" or amountOutstanding is 0.
+- Associate each invoiceDate and dueDate directly with its invoiceNumber.
+- A compact format is allowed, for example:
+  "Invoice <invoiceNumber> | issued <invoiceDate> | due <dueDate> | status <paymentStatus>"
+
+Amounts & currency formatting:
+- Always include numeric amounts in digits for netAmount, vatAmount, grossAmount, amountOutstanding (per invoice).
+- Currency formatting may vary (€, 20 €, EUR 20.00, $25.00, USD 25), but the numeric value must remain extractable.
+- Spelled-out amount variant: sometimes include a spelled-out version of one total amount in words, but digits must also be present.
+  This behavior is controlled by a user parameter p_amount_spellout.
+
+VAT treatment wording (must be explicit and non-inferential):
+- If vatTreatment = standard: explicitly label net, VAT rate (%), VAT amount, and gross.
+- If vatTreatment = zero_rated: explicitly say "VAT 0%" (or "zero-rated VAT") and show vatRate=0 and vatAmount=0 in digits.
+- If vatTreatment = not_applicable: explicitly state that VAT is not applicable (e.g., "VAT not applicable") and show vatRate=0 and vatAmount=0 in digits.
+
+Line items:
+- Include line items in a readable list/table-like block per invoice with description, quantity, unit price, and line total.
+
+Formatting variety (important):
+- Do NOT always use the same bullet-list layout.
+- For each email, choose ONE layout style and stick to it:
+  1) "Narrative + compact table": 1 short paragraph, then a compact monospaced/column-style block per invoice.
+  2) "Inline summary": values embedded in sentences, plus a short 3–5 line mini-summary (no long bullet lists).
+  3) "Invoice header blocks": each invoice starts with a 1–2 line header, then a small item list; totals at the end.
+  4) "Messy but human": mixed punctuation, some lines wrapped oddly, but still clearly readable.
+- When e_structure=3 (very messy), prefer style (4) or (2) and avoid perfect, repeated indentation.
+- Deterministic distribution rule: for the Nth JSON object in the input array (1-indexed), use layout style ((N-1) mod 4)+1.
+
+Overdue & late fees (mention ONLY when true):
+- If isOverdue is true:
+  - You MUST explicitly say "overdue" or "past due" and restate the invoice dueDate.
+- If isOverdue is false:
+  - You MUST NOT use the words "overdue", "past due", "late", "late fee", "penalty", "charges", "default", or similar.
+  - Do NOT say "not overdue" either. Just omit it.
+- If lateFeeApplies is true:
+  - You MUST state that a late fee applies (already applies), and include lateFeeAmount (digits) and lateFeeDueDate (date meaning exact).
+  - You MUST NOT use conditional language such as "will apply if", "may apply", "could apply", "if not paid by".
+  - lateFeeDueDate must be described as the date the late fee is due by / payable on.
+- If lateFeeApplies is false:
+  - Do not mention late fees at all (no "late fee: none", no "no late fee", nothing).
+
+
+
+Payment instructions:
+- If bankDetails is present: include accountHolder, bankName, iban, bic explicitly.
+- If paymentPortalUrl is present: include it explicitly.
+- Ensure the described payment method matches paymentDetails.paymentMethod (bank transfer, portal, or both).
+
+No inference / no extras:
+- Do not invent taxes, discounts, extra fees, partial payments, or banking details beyond the JSON.
+- Do not imply a PO number when poNumber is null.
+
+Self-check before finalizing:
+- For every invoice with lateFeeApplies=true, scan your wording and ensure there is NO conditional phrasing ("will apply if", "if not paid by", "may apply").
+- If you find it, rewrite that sentence to state it already applies.
+
+Self-check before finalizing:
+- Verify customer.customerCompany appears verbatim (exact string match) in the BODY.
+- If it is missing or shortened, rewrite the email to include the exact full string once.
+
+Per-invoice completeness self-check:
+- Iterate over every element in invoices[] separately.
+- For each invoice, verify that invoiceNumber, invoiceDate, dueDate,
+  paymentStatus, and amountOutstanding appear explicitly in the email.
+- Do not skip this check for paid or zero-balance invoices.
+- If any value is missing, rewrite the email before returning it.
+
+
+"""
+
+
+use_case_parameters = """
+- p_amount_spellout: probability (0.0–1.0) that the email includes a spelled-out amount in words in addition to digits
+"""

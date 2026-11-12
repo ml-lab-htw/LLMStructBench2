@@ -1,0 +1,68 @@
+name = "Borrowed Item Return Reminder"
+
+max_items = 5 # [0-1]
+overdueRate = 0.5 # [0-1]
+p_fee_when_overdue = 0.6 # [0-1]
+
+name_logic = """
+- All emails in that object must share the same domain.
+- Departments and borrowed items must make sense for the company (industry can be fictional).
+"""
+
+date_logic = """
+Use base_date as the reference date ("today"), DD.MM.YYYY.
+
+For EACH borrowed item:
+1) Generate borrowedDate first.
+2) Choose expectedReturnDate relative to base_date:
+   - With probability overdueRate: expectedReturnDate must be 1–30 days BEFORE base_date.
+   - Otherwise: expectedReturnDate must be ON base_date or 1–30 days AFTER base_date.
+3) Enforce borrowedDate < expectedReturnDate.
+
+FINAL NORMALIZATION (MUST APPLY AS THE LAST STEP):
+- Compute itemOverdue[i] := (expectedReturnDate[i] < base_date).
+- Overwrite the top-level isOverdue based ONLY on dates:
+    isOverdue := (ANY itemOverdue[i] is true)
+- IMPORTANT: expectedReturnDate == base_date is NOT overdue.
+
+If isOverdue = true:
+- newReturnDate must be present and must be AFTER base_date (base_date + 2–21 days).
+If isOverdue = false:
+- newReturnDate must be null.
+"""
+
+
+
+use_case_logic = """
+Overdue logic (isOverdue = true):
+- pendingLateFees is true with probability p_fee_when_overdue, otherwise false.
+- If pendingLateFees = true:
+  - feeAmount is a number between 5 and 200
+  - feeDueDate > base_date
+- If pendingLateFees = false:
+  - feeAmount = null
+  - feeDueDate = null
+
+Not overdue (isOverdue = false):
+- pendingLateFees = false
+- feeAmount = null
+- feeDueDate = null
+
+
+
+
+- newReturnDate: may be null or a valid extension date after expectedReturnDate.
+
+
+- expectedReturnDate must be at least 3 days after borrowedDate for normal items.
+- For short-term gear (e.g., projector, microphone), minimum 1 day, but not same-day.
+
+Item realism
+- itemName must be a trackable company asset (IT/AV/keys/tools/lab equipment). No swag or personal items like water bottles, mugs, t-shirts, snacks.
+"""
+
+use_case_parameters = """
+- max_items: Defines the maximum of how many items users typically borrow
+- overdueRate: (Approximate percentage (0–1) defining how many of the generated records should be overdue)
+- p_fee_when_overdue: probability (0.0–1.0) that an overdue record has late fees
+"""

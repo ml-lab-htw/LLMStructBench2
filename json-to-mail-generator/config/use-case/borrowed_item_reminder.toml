@@ -1,0 +1,111 @@
+# usecase_borrowed_items_return_reminder.toml
+
+use_case_name = "Borrowed Item Return Reminder Emails"
+use_case_sentance = "emails reminding employees to return borrowed company items (including overdue cases, deadline extensions, and conditional late fees)"
+use_case_direction = "from an internal equipment, facilities, or administrative team to the employee who borrowed the items"
+
+use_case_fields = """
+Interpret and include all relevant fields from the JSON object:
+
+- sentTo (recipient information)
+  - recipientName: Full name of the email recipient. May be null; if null, address them generically (e.g., “Hi there,” “Hello,”) and use a role mailbox style.
+  - recipientEmail: Recipient email address (used in the To: line).
+  - department: The recipient’s department or team; may be referenced to add context (“Marketing team”, “Engineering”, etc.).
+  - company: The company name; use to ground the context and sender identity.
+
+- borrowedItems (array of borrowed assets; include all items)
+  - itemName: The borrowed asset name.
+  - quantity: How many units were borrowed.
+  - borrowedDate: MUST be explicitly stated for every item.
+  - expectedReturnDate: Original due date; should be referenced clearly.
+
+- isOverdue: Whether the borrowed items are overdue relative to the reference date.
+  - If true: communicate that the items are overdue (polite but clear).
+  - If false: communicate that the items are due today or in the future. Do NOT imply that any due date has already passed.
+
+- newReturnDate: New agreed return date (extension).
+  - If isOverdue is true: this will be present and must be mentioned as the updated deadline.
+  - If null: do not mention an extension.
+
+- pendingLateFees: Whether late fees apply.
+  - If true: mention that a late fee applies.
+  - If false: do not mention any fees; in overdue-but-no-fee cases you may explicitly mention “no fee for now” as part of the extension.
+
+- feeAmount: Amount of the late fee.
+  - Only meaningful when pendingLateFees is true; otherwise it will be null and must not be mentioned.
+
+- feeDueDate: Deadline for paying the late fee.
+  - Only meaningful when pendingLateFees is true; otherwise it will be null and must not be mentioned.
+
+Important: These field names (sentTo, recipientName, borrowedItems, expectedReturnDate, etc.) must NEVER appear verbatim in emailText.
+They must only be expressed implicitly through natural language.
+"""
+
+use_case_logic = """
+Content & realism rules (specific to this use case)
+
+1) Core intent:
+   - Clearly list which company-owned items are still checked out.
+   - Include the original due date(s) and what action is needed (return/drop-off).
+   - Provide a simple next step (where to return items: IT desk, facilities, reception, equipment room), inferred from context.
+
+2) Overdue handling with NO fees:
+   - If isOverdue = true AND pendingLateFees = false:
+     - Mention the overdue status and present the new deadline as an extension.
+     - Sometimes explicitly state that no late fee is being charged at this time (as a courtesy/extension).
+     - Do not mention amounts, invoices, or payment instructions.
+
+3) Overdue handling WITH fees:
+   - If isOverdue = true AND pendingLateFees = true:
+     - Mention the fee amount and the date it is due.
+     - Keep language administrative and neutral, not threatening.
+     - Currency formatting: When mentioning late fees, vary the currency symbol and format naturally (e.g., €20, 20 €, EUR 20.00, $25, USD 25), but always keep the numeric value consistent with the ground truth.
+
+4) Not overdue cases:
+   - If isOverdue = false:
+     - Do not mention extensions or fees.
+     - The email must describe the items as due today or due in the future.
+     - Do NOT use overdue-like wording.
+     - Forbidden wording for isOverdue=false: overdue, past due, late, already passed, has passed, was due, were due, just passed.
+     - Use wording such as: "due soon", "due on", "coming up", "return reminder before the due date".
+
+5) Date rendering:
+   - You may rewrite dates into natural formats (e.g., “11 Jan”, “11.01”, “January 11th”),
+     but must preserve the same calendar meaning as the ground truth.
+   - If multiple items have different due dates, reflect this accurately (per item or summarized).
+
+6) Sender realism:
+   - The sender should sound like a plausible internal owner (IT Asset Desk, Facilities, Office Admin).
+   - The email should feel like a real human wrote it, not an automated notification.
+
+7) Item realism:
+   - Items must be plausible tracked company assets (IT hardware, AV gear, access items, tools, lab equipment).
+   - Avoid promotional/lifestyle items (e.g., water bottles, mugs, swag, “eco-friendly” items).
+
+8) Schema hygiene:
+   - Do NOT include any JSON key names or snake_case identifiers in emailText.
+   - Forbidden examples include (but are not limited to):
+     sentTo, borrowedItems, expectedReturnDate, newReturnDate,
+     pendingLateFees, feeAmount, feeDueDate, isOverdue.
+
+9) Company name visibility (exact match):
+    - The full company name string from the JSON (including legal suffixes like “Inc.”, “Ltd.”, “GmbH”, “LLC”) must appear verbatim somewhere in the emailText (e.g., in the signature, header line, or a footer).
+    - Do not abbreviate, shorten, or alter the company name.
+
+10) Recipient department visibility (hard requirement):
+   - If sentTo.department is not null, the department MUST be referenced at least once in the emailText.
+   - The reference must be natural and contextual (e.g., “for the Marketing team”, “Engineering department”, “your team in Finance”).
+   - Do NOT add a standalone “Department:” label.
+   - The department should appear only once and should not dominate the message.
+   - This rule applies to short, medium, and long emails equally.
+
+11) Even in compact reminders, never omit the borrowedDate for any borrowed item.
+   - If multiple items are listed, each item must include its own borrowedDate explicitly.
+   - Do not collapse several items into a shared summary if that would remove item-level borrowedDate evidence.
+"""
+
+use_case_parameters = """
+# No additional use-case-specific parameters beyond the shared base parameters.
+"""
+
+
