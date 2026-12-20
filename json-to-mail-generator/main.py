@@ -11,6 +11,13 @@ import json
 from utils.openAI_api import OpenAIAdapter as openApi
 from utils.md_generator import MarkdownDatasetReport as MDGen
 
+# The model returns its emails as JSON and sometimes writes a broken escape for a
+# typographic character, for example \u0019 where \u2019 was meant. The JSON parser
+# turns such an escape into a control character. The repair rules live with the
+# cleaning step of the validation, which applies them to runs generated before this fix.
+sys.path.append(str(Path(__file__).resolve().parent.parent / "validation" / "utils"))
+from text_repair import repair_text, has_control_chars
+
 # The run name is set once for all pipeline stages, as RUN_NAME in the .env file of
 # the project root (see .env.example).
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
@@ -149,6 +156,15 @@ if __name__ == "__main__":
                 output_token_summ += output_tokens
                 input_token_summ += input_tokens
                 result = response.get("cases", [])
+
+                # Replace control characters from broken escapes by the intended characters
+                for i, case in enumerate(result):
+                    repaired, edits = repair_text(case.get("emailText", ""))
+                    if edits:
+                        case["emailText"] = repaired
+                        print(f"[INFO] Case {i+1}: replaced {len(edits)} control character(s) from broken escapes")
+                    if has_control_chars(repaired):
+                        print(f"[WARNING] Case {i+1}: the email keeps a control character that no repair rule covers")
 
                 # Accumulate cases
                 accumulated_cases.extend(result)

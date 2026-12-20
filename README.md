@@ -326,7 +326,9 @@ The constant `MODE` in `validation/clean.py` selects how failed cases are handle
 - **`MODE = "remove"`** drops every failed case.
 - **`MODE = "null"`** (default) sets a rejected value to `null` in the ground truth when the email only omits a single nullable field, and drops the case otherwise.
 
-The generated emails under `json-to-mail-generator/output/` are never modified. The manifest lists every removed case and every nulled field. For the run `D5`, cleaning removed 46 of 6,100 emails and nulled 25 fields, which leaves the 6,054 emails of the released dataset.
+Independently of the mode, cleaning replaces control characters in the email text by the intended characters. The generator model sometimes writes a broken escape for a typographic character in its JSON answer, for example `\u0019` where `\u2019` was meant, and the JSON parser turns such an escape into a control character. The rules in `validation/utils/text_repair.py` put the apostrophe, dash, quotation mark, or accented letter back and never touch the ground truth. The email generator applies the same rules to every new run, so the repair in the cleaning step only matters for runs that were generated before.
+
+The generated emails under `json-to-mail-generator/output/` are never modified. The manifest lists every removed case, every nulled field, and every text repair. For the run `D5`, cleaning removed 46 of 6,100 emails, nulled 25 fields, and repaired the text of 62 emails, which leaves the 6,054 emails of the released dataset.
 
 ### 5. Publish the Dataset
 
