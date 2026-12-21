@@ -15,6 +15,7 @@ share of ``FIG_WIDTH``.
 import os
 import re
 
+import matplotlib
 import matplotlib.pyplot as plt  # noqa: F401  (imported so callers can rely on it)
 import seaborn as sns
 
@@ -41,6 +42,11 @@ def _display_path(path):
 
 
 def apply_style():
+    # Start from the defaults of matplotlib. An editor can set its own chart style in
+    # the kernel before the notebook runs (PyCharm does, with a lighter grid), and
+    # set_theme only overwrites the settings it knows, so the rest would leak into
+    # the figures and they would differ between an editor and a headless run.
+    matplotlib.rcdefaults()
     sns.set_theme(
         context="notebook",
         style="whitegrid",
