@@ -10,17 +10,17 @@ from .constants import (
     LEVELS,
     LENGTH_ORDER,
     LENGTH_RANK,
+    REQUESTED_WORDS,
     CHAOS_ORDER,
     FLAVOUR_ORDER,
     LENGTH_COLOURS,
     CHAOS_COLOURS,
     LEVEL_COLOURS,
     CORPUS_COLOURS,
-    REFERENCE_PAIR_COLOUR,
-    OURS_CHAOS_COLOURS,
     STRUCTURAL_FEATURES,
     STRUCTURAL_LABELS,
     PRESENTATIONAL_FEATURES,
+    LENGTH_MEASURES,
     parse_flavour,
     flavour_label,
 )
@@ -30,6 +30,7 @@ from .loader import (
     load_validation_config,
     load_clean_manifest,
     load_failed_cases,
+    load_decisions,
     available_levels,
     default_level,
     resolve_source_root,
@@ -44,16 +45,10 @@ from .structure import (
     array_cardinalities,
     flatten_leaves,
 )
-from .text_metrics import message_metrics, tokenize, ngrams
-from .diversity import (
-    distinct_n,
-    self_bleu,
-    vendi_score,
-    diversity_groups,
-    diversity_per_object,
-    distinct_groups,
-    distinct_per_scenario,
+from .text_metrics import (
+    message_metrics, count_tokens, has_control_characters, off_target_times, TOKEN_ENCODING,
 )
+from .diversity import vendi_score, sampled_vendi
 from . import references
 from . import realism
 from . import reliability
@@ -64,17 +59,16 @@ from .plotting import (
 
 __all__ = [
     "constants",
-    "SCENARIOS", "LEVELS", "LENGTH_ORDER", "LENGTH_RANK", "CHAOS_ORDER", "FLAVOUR_ORDER",
-    "LENGTH_COLOURS", "CHAOS_COLOURS", "LEVEL_COLOURS", "CORPUS_COLOURS", "REFERENCE_PAIR_COLOUR", "OURS_CHAOS_COLOURS",
-    "STRUCTURAL_FEATURES", "STRUCTURAL_LABELS", "PRESENTATIONAL_FEATURES",
+    "SCENARIOS", "LEVELS", "LENGTH_ORDER", "LENGTH_RANK", "REQUESTED_WORDS", "CHAOS_ORDER", "FLAVOUR_ORDER",
+    "LENGTH_COLOURS", "CHAOS_COLOURS", "LEVEL_COLOURS", "CORPUS_COLOURS",
+    "STRUCTURAL_FEATURES", "STRUCTURAL_LABELS", "PRESENTATIONAL_FEATURES", "LENGTH_MEASURES",
     "parse_flavour", "flavour_label",
     "load_dataset", "load_schemas", "load_validation_config",
-    "load_clean_manifest", "load_failed_cases", "available_levels", "default_level", "resolve_source_root",
+    "load_clean_manifest", "load_failed_cases", "load_decisions", "available_levels", "default_level", "resolve_source_root",
     "json_structure", "schema_structure", "item_schema", "schema_fields",
     "count_null_leaves", "array_lengths", "array_cardinalities", "flatten_leaves",
-    "message_metrics", "tokenize", "ngrams",
-    "distinct_n", "self_bleu", "vendi_score",
-    "diversity_groups", "diversity_per_object", "distinct_groups", "distinct_per_scenario",
+    "message_metrics", "count_tokens", "has_control_characters", "off_target_times", "TOKEN_ENCODING",
+    "vendi_score", "sampled_vendi",
     "references", "realism", "reliability",
     "apply_style", "save_figure", "save_table", "save_values", "macro_name",
     "FIGURES_DIR", "TABLES_DIR", "FIG_WIDTH",

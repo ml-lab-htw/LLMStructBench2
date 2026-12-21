@@ -18,6 +18,7 @@ GENERATOR_ROOT = os.path.join(REPO_ROOT, "json-to-mail-generator", "output")
 SCHEMA_DIR = os.path.join(REPO_ROOT, "gt-generator", "schemas")
 REPORTS_DIR = os.path.join(REPO_ROOT, "validation", "reports")
 VALIDATION_CONFIG = os.path.join(REPO_ROOT, "validation", "configurations", "config.json")
+VALIDATION_RULES = os.path.join(REPO_ROOT, "validation", "utils", "validation_handler.py")
 
 # Environment overrides let a notebook point at live data without editing code.
 # DQ_SOURCE_ROOT overrides where the per-case dataset is read from.
@@ -54,6 +55,17 @@ LEVELS = ["D2", "D3", "D5"]
 LENGTH_ORDER = ["short", "mid_short", "mid", "mid_long", "long"]
 LENGTH_RANK = {name: i + 1 for i, name in enumerate(LENGTH_ORDER)}
 CHAOS_ORDER = ["clean", "messy"]
+
+# Word count range that the email prompt requests for each length tier, from the
+# e_length rule in json-to-mail-generator/template/base.jinja. The prompt counts the
+# greeting, the body, and the signature of an email.
+REQUESTED_WORDS = {
+    "short": (40, 80),
+    "mid_short": (80, 130),
+    "mid": (130, 200),
+    "mid_long": (200, 300),
+    "long": (300, 450),
+}
 
 # The full flavour grid is length crossed with chaos, ordered by length then chaos
 # so paired clean and messy bars sit next to each other in every figure.
@@ -107,20 +119,13 @@ LEVEL_COLOURS = {
     "D3": "#1C4587",
     "D5": "#0B2545",
 }
-# The three corpora of the realism comparison keep one colour in every figure. The
-# hues are distinct under colour-vision deficiency for every pair, and the
-# reference pair (two human corpora against each other) is a neutral dark grey.
+# The two human references keep one colour in every figure. The dataset is always
+# shown by formatting condition in CHAOS_COLOURS, so clean and messy read the same in
+# every figure. The four colours are distinct for every pair under protanopia,
+# deuteranopia, and tritanopia.
 CORPUS_COLOURS = {
-    "Ours": "#EB6834",
-    "Enron": "#2A78D6",
-    "IDL": "#1BAF7A",
-}
-REFERENCE_PAIR_COLOUR = "#4A4A4A"
-# The dataset split by formatting condition keeps the hue of the dataset, the messy
-# condition in a darker step, so the split never reads as another corpus.
-OURS_CHAOS_COLOURS = {
-    "clean": "#EB6834",
-    "messy": "#A8380C",
+    "Enron": "#1C4587",
+    "IDL": "#E0A800",
 }
 
 # --- structural / presentational feature names --------------------------------
@@ -133,3 +138,6 @@ STRUCTURAL_LABELS = {
     "total_keys": "total keys",
 }
 PRESENTATIONAL_FEATURES = ["chars", "words", "lines", "sentences"]
+# The two length measures of the length figure. Tokens are counted with tiktoken, see
+# text_metrics.TOKEN_ENCODING.
+LENGTH_MEASURES = ["words", "tokens"]

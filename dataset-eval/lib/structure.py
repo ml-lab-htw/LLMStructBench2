@@ -114,8 +114,9 @@ def schema_fields(schema):
 
     Each entry carries the dotted path, whether the field is optional (its parent
     object does not list it in ``required``), whether it is nullable (its ``type``
-    includes ``null``), and whether it declares an ``enum``. Feeds the edge-case
-    inventory (empty optional fields, missing values) and coverage reporting.
+    includes ``null``), whether it declares an ``enum``, and whether it is a Boolean
+    (its ``type`` includes ``boolean``). Feeds the edge-case inventory (empty optional
+    fields, missing values) and coverage reporting.
     """
     fields = []
 
@@ -141,6 +142,7 @@ def schema_fields(schema):
                 "optional": not required_here,
                 "nullable": _is_nullable(node),
                 "enum": "enum" in node,
+                "boolean": "boolean" in types,
             })
 
     recurse(schema, "", True)

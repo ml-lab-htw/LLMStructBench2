@@ -11,10 +11,9 @@ ipywidgets
 jupyter
 python-dotenv         # reads RUN_NAME, the dataset to report on, from the project .env
 
-# Diversity and realism metrics:
-scikit-learn          # TF-IDF kernel for Vendi, pairwise metrics
-sacrebleu             # Self-BLEU
-sentence-transformers # embedder for Vendi and the realism encoders (pulls torch and transformers)
-mauve-text            # MAUVE distribution-level realism
-umap-learn            # UMAP map of the realism feature space
+# Length, variety, and realism measures:
+tiktoken              # token count of the emails (o200k_base encoding)
+scikit-learn          # nearest neighbours in the style feature space
+sentence-transformers # style encoder for the Vendi kernel and the realism map (pulls torch and transformers)
+umap-learn            # UMAP map of the style feature space
 datasets              # auto-download of the Enron reference corpus from the Hugging Face Hub

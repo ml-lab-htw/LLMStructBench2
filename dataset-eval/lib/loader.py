@@ -113,7 +113,7 @@ def load_dataset(levels=None, source_root=None):
 
     Columns: level, scenario, flavour, length, chaos, case_idx, object_key,
     email_text, gt, then structural features (L, D, A, total_keys), the realized
-    null-leaf count and max array length, and text features (chars, words, lines,
+    null-leaf count and max array length, and text features (chars, words, tokens, lines,
     sentences). One row is one rendering of one ground-truth object.
     """
     root, label = resolve_source_root(source_root)
@@ -207,6 +207,15 @@ def load_clean_manifest(level):
 def load_failed_cases(level):
     """The failed-case audit log for a level, or None if not present."""
     path = os.path.join(C.REPORTS_DIR, f"{level}_failed_cases.json")
+    if not os.path.isfile(path):
+        return None
+    with open(path, "r", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def load_decisions(level):
+    """The decision log of the model stage for a level, or None if not present."""
+    path = os.path.join(C.REPORTS_DIR, f"{level}_decisions.json")
     if not os.path.isfile(path):
         return None
     with open(path, "r", encoding="utf-8") as fh:

@@ -54,6 +54,10 @@ def apply_style():
             "axes.spines.top": False,
             "axes.spines.right": False,
             "legend.frameon": False,
+            # TrueType instead of Type 3 fonts in the pdf and ps output, which
+            # publishers require and which keeps the text of a figure selectable
+            "pdf.fonttype": 42,
+            "ps.fonttype": 42,
         },
     )
 
