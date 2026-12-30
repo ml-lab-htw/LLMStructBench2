@@ -1,7 +1,7 @@
 {
   "scenario": "permissions_change",
   "run_name": "D5",
-  "total_cases": 77,
+  "total_cases": 74,
   "cases": [
     {
       "emailText": "To: sophie.martin@northquaylabs.com\nFrom: amina.elidrissi@northquaylabs.com\nSubject: quick access bump for July work\n\nHi Sophie,\n\nCould you please put through a temporary access change for Amina El Idrissi (amina.elidrissi@northquaylabs.com)? It’s for a project I’m covering, and the target account is also Amina El Idrissi, amina.elidrissi@northquaylabs.com.\n\nNeeded window is 07.07.2026 through 22.07.2026 only.\n\n- GitLab: currently User, need Maintainer\n- Jira: currently Viewer, need User\n\nI need the extra rights just for that delivery period so I can manage merges and move the related tickets without pinging someone every hour. After 22.07.2026 it can drop back.\n\nThanks — a bit last minute, sorry.\n\nAmina El Idrissi\namina.elidrissi@northquaylabs.com",
@@ -286,37 +286,6 @@
           }
         ],
         "decisionStatus": null
-      }
-    },
-    {
-      "emailText": "To: jordan.perry@echofieldsecurity.com\nFrom: natalia.volkova@echofieldsecurity.com\nSubject: Re: access change for your coverage window\n\nHi Jordan,\n\nApproved.\n\nFor Jordan Perry (jordan.perry@echofieldsecurity.com), the temporary change has been granted for project coverage from 25.08.2026 through 14.09.2026.\n\nDetails below, just so we’re aligned:\n- Splunk: User to Admin\n- ServiceNow: Viewer to User\n\nThis is for Jordan Perry / jordan.perry@echofieldsecurity.com and only for that period, not beyond it. If something looks off once it lands, ping me and I’ll check it. A little delay can happen while it propagates, usual story.\n\nNatalia Volkova",
-      "groundTruth": {
-        "emailType": "decision",
-        "senderName": "Natalia Volkova",
-        "senderEmail": "natalia.volkova@echofieldsecurity.com",
-        "recipientName": "Jordan Perry",
-        "recipientEmail": "jordan.perry@echofieldsecurity.com",
-        "requesterName": "Jordan Perry",
-        "requesterEmail": "jordan.perry@echofieldsecurity.com",
-        "targetName": "Jordan Perry",
-        "targetEmail": "jordan.perry@echofieldsecurity.com",
-        "reasonCode": "project_need",
-        "durationType": "temporary",
-        "startDate": "25.08.2026",
-        "endDate": "14.09.2026",
-        "systems": [
-          {
-            "systemName": "Splunk",
-            "currentAccessLevel": "User",
-            "requestedAccessLevel": "Admin"
-          },
-          {
-            "systemName": "ServiceNow",
-            "currentAccessLevel": "Viewer",
-            "requestedAccessLevel": "User"
-          }
-        ],
-        "decisionStatus": "granted"
       }
     },
     {
@@ -1087,37 +1056,6 @@
       }
     },
     {
-      "emailText": "To: daniel.murphy@harborcrestmedia.com\nFrom: camila.souza@harborcrestmedia.com\nSubject: Temporary access adjustment while I cover new responsibilities\n\nHi Daniel,\n\nCan you set up a temporary change for me? I’ve stepped into a slightly different role for the next couple of weeks, so I need a bit more room in a couple systems than I normally have.\n\nCamila Souza / camila.souza@harborcrestmedia.com\nPlease make the update for Camila Souza at camila.souza@harborcrestmedia.com\nFrom 11.07.2026 until 25.07.2026 only\nReason is the temporary role shift\n\nNeeded changes:\nSalesforce — Viewer now, should be User\nSlack — User now, should be Admin\n\nAfter 25.07.2026 it can go back to normal. Sorry this is a bit last minute.\n\nThanks,\nCamila Souza\ncamila.souza@harborcrestmedia.com",
-      "groundTruth": {
-        "emailType": "request",
-        "senderName": "Camila Souza",
-        "senderEmail": "camila.souza@harborcrestmedia.com",
-        "recipientName": "Daniel Murphy",
-        "recipientEmail": "daniel.murphy@harborcrestmedia.com",
-        "requesterName": "Camila Souza",
-        "requesterEmail": "camila.souza@harborcrestmedia.com",
-        "targetName": "Camila Souza",
-        "targetEmail": "camila.souza@harborcrestmedia.com",
-        "reasonCode": "role_change",
-        "durationType": "temporary",
-        "startDate": "11.07.2026",
-        "endDate": "25.07.2026",
-        "systems": [
-          {
-            "systemName": "Salesforce",
-            "currentAccessLevel": "Viewer",
-            "requestedAccessLevel": "User"
-          },
-          {
-            "systemName": "Slack",
-            "currentAccessLevel": "User",
-            "requestedAccessLevel": "Admin"
-          }
-        ],
-        "decisionStatus": null
-      }
-    },
-    {
       "emailText": "To: jonas.weber@ivorystreamfinance.com\nFrom: aisha.khan@ivorystreamfinance.com\nSubject: Re: Access update approved\n\nHi Jonas,\n\nYour access request has been granted.\n\nFor coverage while the team is out, we’ve approved the temporary changes for Jonas Weber (jonas.weber@ivorystreamfinance.com) from 09.07.2026 through 19.07.2026.\n\nThat means:\n- SAP: Viewer to User\n- Workday: None to Viewer\n\nPlease just use the additional access for the support window above, then it’ll be rolled back after 19.07.2026. If something looks off once it hits, ping me and we’ll check it. Should be all set shortly.\n\nBest,\nAisha Khan\naisha.khan@ivorystreamfinance.com",
       "groundTruth": {
         "emailType": "decision",
@@ -1840,32 +1778,6 @@
           }
         ],
         "decisionStatus": null
-      }
-    },
-    {
-      "emailText": "To: cole.harris@brookstoneaviation.com\nFrom: yara.nasser@brookstoneaviation.com\nSubject: Re: ServiceNow access for Ava Mitchell\n\nHi Cole,\n\nI checked the request you submitted, and it was denied.\n\nThis was for Ava Mitchell (ava.mitchell@brookstoneaviation.com), with you, Cole Harris, as the requester on file. The access asked for was a temporary change from 07.08.2026 to 27.08.2026.\n\nRequested update was:\n- ServiceNow: User to Admin\n\nSo just to be clear, no change will be made and Ava Mitchell will remain at the current User level in ServiceNow.\n\nIf you want to try again later, please resend through the usual route. Sorry, a bit blunt maybe, but wanted to keep it clear.\n\nRegards,\nYara Nasser\nyara.nasser@brookstoneaviation.com",
-      "groundTruth": {
-        "emailType": "decision",
-        "senderName": "Yara Nasser",
-        "senderEmail": "yara.nasser@brookstoneaviation.com",
-        "recipientName": "Cole Harris",
-        "recipientEmail": "cole.harris@brookstoneaviation.com",
-        "requesterName": "Cole Harris",
-        "requesterEmail": "cole.harris@brookstoneaviation.com",
-        "targetName": "Ava Mitchell",
-        "targetEmail": "ava.mitchell@brookstoneaviation.com",
-        "reasonCode": "temporary_assignment",
-        "durationType": "temporary",
-        "startDate": "07.08.2026",
-        "endDate": "27.08.2026",
-        "systems": [
-          {
-            "systemName": "ServiceNow",
-            "currentAccessLevel": "User",
-            "requestedAccessLevel": "Admin"
-          }
-        ],
-        "decisionStatus": "denied"
       }
     },
     {

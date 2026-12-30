@@ -1,7 +1,7 @@
 {
   "scenario": "borrowed_item_reminder",
   "run_name": "D5",
-  "total_cases": 78,
+  "total_cases": 80,
   "cases": [
     {
       "emailText": "To: amina.diallo@lumenforge.ai\nFrom: equipment.desk@lumenforge.ai\nSubject: Re: return of field gear / fee note\n\nHi Amina,\n\nQuick follow-up from the equipment desk at LumenForge Robotics. We still show two Field Engineering items out under your name and both are now behind schedule.\n\n- Thermal Imaging Camera, 1 unit, checked out on 18.06.2026, originally due back 03.07.2026\n- Calibration Toolkit, 1 unit, checked out on 20.06.2026, originally due back 01.07.2026\n\nWe’ve updated the return deadline to 14.07.2026. Please drop both items at the equipment room/front reception as soon as you can, ideally before end of day on that date.\n\nThere is also an outstanding late charge of USD 86, payable by 17.07.2026. Admin will clear it once payment lands and the gear is checked back in.\n\nIf one of these was already returned and we crossed wires, just reply and say so. thanks.\n\nBest,\nMarta\nEquipment Control\nLumenForge Robotics",
@@ -1324,6 +1324,30 @@
       }
     },
     {
+      "emailText": "To: admin@silverpinesecurity.com\nFrom: Facilities Control <facilities@silverpinesecurity.com>\nSubject: FW: master fob still out\n\nHi there,\n\nJust circling back from Facilities for the Administration side at Silver Pine Security.\n\nWe still have 1 Master Key Fob showing as not yet returned. It was signed out on 17.06.2026 and the original return date was 25.06.2026, so it does need to come back as soon as possible. We’ve allowed an extension and the revised hand-in date is 18.07.2026.\n\nPlease leave it with front reception or bring it straight to the facilities office so we can clear the log. No fee is being added at this time — we're treating this as a courtesy extension for now — but we do need the fob back by the updated date because of access control resets.\n\nThanks,\nKev\nFacilities Control\nSilver Pine Security",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "admin@silverpinesecurity.com",
+          "department": "Administration",
+          "company": "Silver Pine Security"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Master Key Fob",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "25.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "18.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
       "emailText": "To: mei.lin@redcanopydesign.com\nFrom: Studio Admin <studioadmin@redcanopydesign.com>\nSubject: Reminder: borrowed kit due on 05.07 and 18.07\n\nHi Mei,\n\nSending a quick reminder from Studio Admin for the Creative Technology team at Red Canopy Design.\n\nOur checkout list shows:\n- 1 Drawing Tablet, taken on 22.06.2026, due on 05.07.2026\n- 1 Color Calibration Device, taken on 24.06.2026, due on 18.07.2026\n\nCould you return each item to the front studio desk by its due date? If the tablet is already packed away for handoff, that one can just be left with reception and we’ll sign it back in. The calibration device should ideally come directly to admin because we need to reassign it for another workstation booking.\n\nNot a big drama, just trying to keep the gear moving and the log semi-clean :) Thanks Mei.\n\nBest,\nAly\nStudio Admin\nRed Canopy Design",
       "groundTruth": {
         "sentTo": {
@@ -1351,6 +1375,36 @@
         "pendingLateFees": false,
         "feeAmount": null,
         "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: jakub.nowak@glacierpathanalytics.com\nFrom: DC Tools & Asset Room <assets@glacierpathanalytics.com>\nSubject: Re: rack room gear still out\n\nHi Jakub,\n\nQuick ping from the asset room for the Data Center Operations side — we still show two GlacierPath Analytics tools checked out under your name.\n\n- 1 Rack Mount Toolkit, taken on 13.06.2026, originally due back 21.06.2026\n- 1 Fiber Optic Tester, taken on 18.06.2026, originally due back 04.07.2026\n\nBoth are now outstanding. We’ve extended the return window to 07.07.2026, so please drop them back to the equipment cage before end of day if you can. If they’re already with someone else on your team, just reply and say who has them, no problem.\n\nAlso, finance has a conditional late-use charge of USD 67 on the file, payable by 15.07.2026, unless the return is cleared in the system first. Sorry, bit admin-y, I know.\n\nThanks,\nMarek\nDC Tools & Asset Room\nGlacierPath Analytics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Jakub Nowak",
+          "recipientEmail": "jakub.nowak@glacierpathanalytics.com",
+          "department": "Data Center Operations",
+          "company": "GlacierPath Analytics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Rack Mount Toolkit",
+            "quantity": 1,
+            "borrowedDate": "13.06.2026",
+            "expectedReturnDate": "21.06.2026"
+          },
+          {
+            "itemName": "Fiber Optic Tester",
+            "quantity": 1,
+            "borrowedDate": "18.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "07.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 67,
+        "feeDueDate": "15.07.2026"
       }
     },
     {

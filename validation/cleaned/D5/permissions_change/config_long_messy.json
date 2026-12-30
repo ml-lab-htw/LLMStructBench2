@@ -1,7 +1,7 @@
 {
   "scenario": "permissions_change",
   "run_name": "D5",
-  "total_cases": 77,
+  "total_cases": 73,
   "cases": [
     {
       "emailText": "To: sophie.martin@northquaylabs.com\nFrom: amina.elidrissi@northquaylabs.com\nSubject: quick access bump for the July workstream\n\nHi Sophie,\n\nCould you please put through a temporary access change for me? I’m Amina El Idrissi, and this is for Amina El Idrissi (amina.elidrissi@northquaylabs.com) because I’m covering a chunk of repo and ticket ownership on the project during the next sprint block. The need is tied directly to project delivery rather than a general role update.\n\nA bit messy, sorry, doing this between calls — but the dates should be exactly from 07.07.2026 until 22.07.2026, and after that it can drop back.\n\nWhat I need changed:\n- GitLab: currently User, requested Maintainer\n- Jira: currently Viewer, requested User\n\nThat should let me handle branch permissions / merges in GitLab and move issues properly in Jira while we’re closing out the work. It’s only temporary, not a permanent uplift.\n\nIf you need it written another way: requester is Amina El Idrissi, same person as the target, and my contact for the request is amina.elidrissi@northquaylabs.com. Again, the account to update is Amina El Idrissi at amina.elidrissi@northquaylabs.com.\n\nSorry for the duplicate-ish wording, bit fried today. Let me know if there’s some extra internal form I forgot.\n\nThanks,\nAmina El Idrissi\namina.elidrissi@northquaylabs.com",
@@ -724,32 +724,6 @@
       }
     },
     {
-      "emailText": "To: paige.morris@stonebridgecargo.com\nFrom: amir.hosseini@stonebridgecargo.com\nSubject: Quick access change for Laleh while she covers shipping\n\nHi Paige,\n\nNeed your help with a temporary access adjustment for Laleh Hosseini (laleh.hosseini@stonebridgecargo.com). She’s stepping in on a short assignment and will be covering some shipping coordination tasks while the usual queue is a bit upside down. Right now she only has Display in SAP, which isn’t enough for what she needs to do day to day.\n\nCould you please set this up for the period 09.09.2026 through 29.09.2026 only:\n- SAP: change from Display to Shipping Coordinator\n\nThis request is coming from me, Amir Hosseini, and if you need the trail for it my email is amir.hosseini@stonebridgecargo.com. Just to be clear, the access is for Laleh Hosseini, not for me. She’ll need it only for the temporary assignment window above, then it can roll back after 29.09.2026.\n\nI know this is a bit last minute, sorry about that. We had the coverage plan shift around twice and I should've sent it earlier.\n\nThanks,\nAmir Hosseini\namir.hosseini@stonebridgecargo.com",
-      "groundTruth": {
-        "emailType": "request",
-        "senderName": "Amir Hosseini",
-        "senderEmail": "amir.hosseini@stonebridgecargo.com",
-        "recipientName": "Paige Morris",
-        "recipientEmail": "paige.morris@stonebridgecargo.com",
-        "requesterName": "Amir Hosseini",
-        "requesterEmail": "amir.hosseini@stonebridgecargo.com",
-        "targetName": "Laleh Hosseini",
-        "targetEmail": "laleh.hosseini@stonebridgecargo.com",
-        "reasonCode": "temporary_assignment",
-        "durationType": "temporary",
-        "startDate": "09.09.2026",
-        "endDate": "29.09.2026",
-        "systems": [
-          {
-            "systemName": "SAP",
-            "currentAccessLevel": "Display",
-            "requestedAccessLevel": "Shipping Coordinator"
-          }
-        ],
-        "decisionStatus": null
-      }
-    },
-    {
       "emailText": "To: gavin.hughes@aurorapointenergy.com\nFrom: thandiwe.ncube@aurorapointenergy.com\nSubject: Re: SCADA access for incident work\n\nHi Gavin,\n\nApproved.\n\nA quick note below so we're on the same page:\n\nGavin Hughes, for your own account gavin.hughes@aurorapointenergy.com, the temporary elevation for incident response has been granted. This is for Gavin Hughes (gavin.hughes@aurorapointenergy.com) from 10.09.2026 to 12.09.2026.\n\nDetails:\n- SCADA Portal\n- current level: Viewer\n- approved level: Operator\n\nThe change is temporary only and should cover the response window you asked for, nothing beyond 12.09.2026. If you hit any odd permission caching after it goes live, log out and back in first before raising a fuss with us :) that usually sorts it.\n\nThanks,\nThandiwe Ncube\nthandiwe.ncube@aurorapointenergy.com",
       "groundTruth": {
         "emailType": "decision",
@@ -1434,37 +1408,6 @@
       }
     },
     {
-      "emailText": "To: benjamin.reed@larkspurdesign.com\nFrom: zanele.dlamini@larkspurdesign.com\nSubject: Access removal for Musa Khumalo\n\nHi Benjamin,\n\nPlease process an urgent temporary access change tied to offboarding.\n\nDetails:\n- Request came from Zanele Dlamini, and you can reach me back at zanele.dlamini@larkspurdesign.com if anything is unclear.\n- The account affected is Musa Khumalo, musa.khumalo@larkspurdesign.com.\n- Timing should be 23.07.2026 to 24.07.2026 only.\n\nWhat needs to happen:\n- In Google Workspace Admin, Musa Khumalo currently has Admin access; please change that to Suspended.\n- In Dropbox Business, Musa Khumalo currently has User access; please change that to Removed.\n\nThis is part of his offboarding steps, so I’d appreciate it if you can make sure both changes are covered in the same window and not left half-done. I know the wording on “temporary” sounds odd when one of the requested states is Removed, but I’m using the dates here as the execution window for the change.\n\nPlease let me know once done, or if there’s any hold-up on your side.\n\nThanks,\nZanele Dlamini\nzanele.dlamini@larkspurdesign.com",
-      "groundTruth": {
-        "emailType": "request",
-        "senderName": "Zanele Dlamini",
-        "senderEmail": "zanele.dlamini@larkspurdesign.com",
-        "recipientName": "Benjamin Reed",
-        "recipientEmail": "benjamin.reed@larkspurdesign.com",
-        "requesterName": "Zanele Dlamini",
-        "requesterEmail": "zanele.dlamini@larkspurdesign.com",
-        "targetName": "Musa Khumalo",
-        "targetEmail": "musa.khumalo@larkspurdesign.com",
-        "reasonCode": "offboarding",
-        "durationType": "temporary",
-        "startDate": "23.07.2026",
-        "endDate": "24.07.2026",
-        "systems": [
-          {
-            "systemName": "Google Workspace Admin",
-            "currentAccessLevel": "Admin",
-            "requestedAccessLevel": "Suspended"
-          },
-          {
-            "systemName": "Dropbox Business",
-            "currentAccessLevel": "User",
-            "requestedAccessLevel": "Removed"
-          }
-        ],
-        "decisionStatus": null
-      }
-    },
-    {
       "emailText": "To: owen.price@driftstonecapital.com\nFrom: helena.novak@driftstonecapital.com\nSubject: Approval confirmed for SAP / SharePoint access\n\nHi Owen,\n\nThis is to confirm your temporary access request has been granted.\n\nYou asked for the change as Owen Price, and the approved update applies to Owen Price at owen.price@driftstonecapital.com. I’m noting your contact as owen.price@driftstonecapital.com here as well so the record is complete on the mail itself.\n\nApproved window: 24.07.2026 through 05.08.2026.\nThe request was tied to audit work, so the elevated access is approved for that temporary period only.\n\nApproved changes:\n- SAP: current access is User, approved to Display All\n- SharePoint: current access is Member, approved to Owner\n\nPlease treat this as a time-bound approval and make sure anything done with the broader permissions stays within the audit requirement. Access should be updated accordingly for the dates above. If something looks off once it lands, reply back and I’ll check, but as of now the decision is granted and you’re cleared for the requested levels during that period.\n\nBest,\nHelena Novak\nhelena.novak@driftstonecapital.com",
       "groundTruth": {
         "emailType": "decision",
@@ -1519,32 +1462,6 @@
           }
         ],
         "decisionStatus": null
-      }
-    },
-    {
-      "emailText": "To: hannah.moore@oakriverpharma.com\nFrom: wei.chen@oakriverpharma.com\nSubject: Re: Veeva access for Luca Romano\n\nHi Hannah,\n\nApproved.\n\nI’ve reviewed the request you submitted for Luca Romano and we can grant the temporary Veeva change as requested. For the record, this was raised by Hannah Moore, and it concerns Luca Romano (luca.romano@oakriverpharma.com). I know you probably already have the details in your note, but I’m repeating them here so there’s no confusion later when someone digs this out of the mailbox archive six months from now.\n\nDetails:\nLuca Romano will move in Veeva from Viewer to User.\nThe access is temporary only, starting 27.07.2026 and ending 18.08.2026.\nReason is his short-term assignment support, so the timing is limited to that cover period.\n\nI’ve marked it as granted on my side and the change should be processed accordingly. If Luca finds he still has Viewer permissions after the update window, send me a quick ping and we’ll chase it. Otherwise this one is sorted.\n\nBest,\nWei Chen\nwei.chen@oakriverpharma.com",
-      "groundTruth": {
-        "emailType": "decision",
-        "senderName": "Wei Chen",
-        "senderEmail": "wei.chen@oakriverpharma.com",
-        "recipientName": "Hannah Moore",
-        "recipientEmail": "hannah.moore@oakriverpharma.com",
-        "requesterName": "Hannah Moore",
-        "requesterEmail": "hannah.moore@oakriverpharma.com",
-        "targetName": "Luca Romano",
-        "targetEmail": "luca.romano@oakriverpharma.com",
-        "reasonCode": "temporary_assignment",
-        "durationType": "temporary",
-        "startDate": "27.07.2026",
-        "endDate": "18.08.2026",
-        "systems": [
-          {
-            "systemName": "Veeva",
-            "currentAccessLevel": "Viewer",
-            "requestedAccessLevel": "User"
-          }
-        ],
-        "decisionStatus": "granted"
       }
     },
     {
@@ -1778,37 +1695,6 @@
           }
         ],
         "decisionStatus": "granted"
-      }
-    },
-    {
-      "emailText": "To: george.baker@stellarbloom.com\nFrom: ines.ferreira@stellarbloom.com\nSubject: quick access bump for my cover period in August\n\nHi George,\n\nI need a temporary access change while I’m covering a short assignment from 05.08.2026 through 14.08.2026. It’s for me, Ines Ferreira, and the account to update is Ines Ferreira <ines.ferreira@stellarbloom.com>.\n\nDuring that window I’ll be stepping into a bit more hands-on coordination than usual, so my current access is a little too light. Could you please change the following just for that period:\n\n- Figma: currently Viewer, requested Editor\n- Miro: currently Member, requested Admin\n\nThis isn’t intended as a permanent change, only for the assignment dates above, and after 14.08.2026 it can go back to normal. I know Miro Admin is a bit of a bigger jump, but I’ll need to manage boards, permissions, and cleanup while the team lead is away. Figma Editor is mainly so I can make direct updates instead of routing every tiny change through someone else, which has been slowing things down already a little.\n\nIf you need it phrased differently for the queue, no problem — requester is also me, Ines Ferreira, same address: ines.ferreira@stellarbloom.com. Slightly awkward asking for my own access, but here we are :)\n\nThanks a lot,\nInes Ferreira\nines.ferreira@stellarbloom.com",
-      "groundTruth": {
-        "emailType": "request",
-        "senderName": "Ines Ferreira",
-        "senderEmail": "ines.ferreira@stellarbloom.com",
-        "recipientName": "George Baker",
-        "recipientEmail": "george.baker@stellarbloom.com",
-        "requesterName": "Ines Ferreira",
-        "requesterEmail": "ines.ferreira@stellarbloom.com",
-        "targetName": "Ines Ferreira",
-        "targetEmail": "ines.ferreira@stellarbloom.com",
-        "reasonCode": "temporary_assignment",
-        "durationType": "temporary",
-        "startDate": "05.08.2026",
-        "endDate": "14.08.2026",
-        "systems": [
-          {
-            "systemName": "Figma",
-            "currentAccessLevel": "Viewer",
-            "requestedAccessLevel": "Editor"
-          },
-          {
-            "systemName": "Miro",
-            "currentAccessLevel": "Member",
-            "requestedAccessLevel": "Admin"
-          }
-        ],
-        "decisionStatus": null
       }
     },
     {

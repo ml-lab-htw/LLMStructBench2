@@ -1,7 +1,7 @@
 {
   "scenario": "visitor_access_notification",
   "run_name": "D5",
-  "total_cases": 71,
+  "total_cases": 70,
   "cases": [
     {
       "emailText": "To: reception@northquayanalytics.com\nFrom: aisha.khan@northquayanalytics.com\nSubject: Visitor tomorrow - Hiro Tanaka\n\nHi reception,\n\nExpecting Hiro Tanaka on 05.07.2026, here 09:00-11:30. Passport ending 4821. He will need to be escorted the whole time, incl. Reception and then Conference Room A, both escorted access only. I'll handle it.\n\nthanks,\nAisha Khan",
@@ -562,49 +562,6 @@
                 },
                 {
                   "area": "Field Ops Office",
-                  "mode": "escorted"
-                }
-              ]
-            }
-          }
-        }
-      }
-    },
-    {
-      "emailText": "To: visitors@harborpeakshipping.com\nFrom: alina.stoica@harborpeakshipping.com\nSubject: Javier Morales access\n\nHello,\nPlease note Javier Morales is expected on 27/08/2026, 09:30-11:30, carrying an ID card (last four 9180). He requires escorted access beyond the Lobby and into the Port Logistics Room, and must be escorted for those areas by Kwame Mensah.\n\nThanks,\nAlina Stoica",
-      "groundTruth": {
-        "sender": {
-          "name": "Alina Stoica",
-          "email": "alina.stoica@harborpeakshipping.com"
-        },
-        "visit": {
-          "who": {
-            "visitor": "Javier Morales",
-            "id": {
-              "type": "id_card",
-              "last4": "9180"
-            }
-          },
-          "details": {
-            "when": {
-              "date": "27.08.2026",
-              "time": {
-                "start": "09:30",
-                "end": "11:30"
-              }
-            },
-            "access": {
-              "escort": {
-                "required": true,
-                "name": "Kwame Mensah"
-              },
-              "areas": [
-                {
-                  "area": "Lobby",
-                  "mode": "escorted"
-                },
-                {
-                  "area": "Port Logistics Room",
                   "mode": "escorted"
                 }
               ]

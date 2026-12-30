@@ -1,43 +1,19 @@
 {
   "run_id": "D5",
+  "source_run": "D5",
   "mode": "null",
   "source": "../json-to-mail-generator/output/D5",
   "failed_cases_report": "reports/D5_failed_cases.json",
   "files_written": 80,
-  "cases_kept": 6054,
-  "cases_removed": 46,
+  "cases_kept": 6037,
+  "cases_removed": 63,
   "fields_nulled": 25,
-  "texts_repaired": 62,
+  "texts_repaired": 63,
   "files": [
-    {
-      "file": "borrowed_item_reminder/config_long_messy.json",
-      "removed_cases": [
-        43
-      ],
-      "nulled": [],
-      "text_repairs": []
-    },
-    {
-      "file": "borrowed_item_reminder/config_mid_messy.json",
-      "removed_cases": [
-        43,
-        45
-      ],
-      "nulled": [],
-      "text_repairs": []
-    },
     {
       "file": "borrowed_item_reminder/config_short_clean.json",
       "removed_cases": [
-        43
-      ],
-      "nulled": [],
-      "text_repairs": []
-    },
-    {
-      "file": "borrowed_item_reminder/config_short_messy.json",
-      "removed_cases": [
-        59
+        48
       ],
       "nulled": [],
       "text_repairs": []
@@ -188,6 +164,14 @@
           ]
         }
       ]
+    },
+    {
+      "file": "employee_sickleave_request/config_mid_clean.json",
+      "removed_cases": [
+        22
+      ],
+      "nulled": [],
+      "text_repairs": []
     },
     {
       "file": "employee_sickleave_request/config_mid_long_clean.json",
@@ -439,7 +423,6 @@
     {
       "file": "employee_summit_requests/config_mid_short_clean.json",
       "removed_cases": [
-        3,
         21,
         53,
         55,
@@ -501,18 +484,8 @@
       "text_repairs": []
     },
     {
-      "file": "invoice_payment_request/config_mid_clean.json",
-      "removed_cases": [
-        58
-      ],
-      "nulled": [],
-      "text_repairs": []
-    },
-    {
       "file": "invoice_payment_request/config_mid_long_clean.json",
-      "removed_cases": [
-        58
-      ],
+      "removed_cases": [],
       "nulled": [
         {
           "case_id": 76,
@@ -524,9 +497,7 @@
     },
     {
       "file": "invoice_payment_request/config_mid_long_messy.json",
-      "removed_cases": [
-        72
-      ],
+      "removed_cases": [],
       "nulled": [
         {
           "case_id": 23,
@@ -567,7 +538,7 @@
     {
       "file": "invoice_payment_request/config_mid_short_clean.json",
       "removed_cases": [
-        58
+        6
       ],
       "nulled": [
         {
@@ -591,7 +562,7 @@
     {
       "file": "invoice_payment_request/config_mid_short_messy.json",
       "removed_cases": [
-        63
+        38
       ],
       "nulled": [
         {
@@ -631,7 +602,7 @@
     {
       "file": "invoice_payment_request/config_short_clean.json",
       "removed_cases": [
-        21
+        38
       ],
       "nulled": [
         {
@@ -660,7 +631,9 @@
     },
     {
       "file": "invoice_payment_request/config_short_messy.json",
-      "removed_cases": [],
+      "removed_cases": [
+        65
+      ],
       "nulled": [
         {
           "case_id": 2,
@@ -687,7 +660,9 @@
     },
     {
       "file": "meeting_reschedule/config_long_clean.json",
-      "removed_cases": [],
+      "removed_cases": [
+        30
+      ],
       "nulled": [
         {
           "case_id": 78,
@@ -713,14 +688,6 @@
       "file": "meeting_reschedule/config_mid_long_clean.json",
       "removed_cases": [
         78
-      ],
-      "nulled": [],
-      "text_repairs": []
-    },
-    {
-      "file": "meeting_reschedule/config_mid_long_messy.json",
-      "removed_cases": [
-        27
       ],
       "nulled": [],
       "text_repairs": []
@@ -769,6 +736,27 @@
       "removed_cases": [
         5,
         13,
+        62,
+        69
+      ],
+      "nulled": [],
+      "text_repairs": []
+    },
+    {
+      "file": "permissions_change/config_long_clean.json",
+      "removed_cases": [
+        50,
+        62
+      ],
+      "nulled": [],
+      "text_repairs": []
+    },
+    {
+      "file": "permissions_change/config_long_messy.json",
+      "removed_cases": [
+        25,
+        50,
+        53,
         62
       ],
       "nulled": [],
@@ -777,14 +765,39 @@
     {
       "file": "permissions_change/config_mid_clean.json",
       "removed_cases": [
-        48
+        37,
+        48,
+        58
+      ],
+      "nulled": [],
+      "text_repairs": []
+    },
+    {
+      "file": "permissions_change/config_mid_long_messy.json",
+      "removed_cases": [
+        11,
+        38,
+        53,
+        75
+      ],
+      "nulled": [],
+      "text_repairs": []
+    },
+    {
+      "file": "permissions_change/config_mid_messy.json",
+      "removed_cases": [
+        10,
+        38,
+        64
       ],
       "nulled": [],
       "text_repairs": []
     },
     {
       "file": "permissions_change/config_mid_short_clean.json",
-      "removed_cases": [],
+      "removed_cases": [
+        38
+      ],
       "nulled": [],
       "text_repairs": [
         {
@@ -880,12 +893,84 @@
       ]
     },
     {
-      "file": "shift_swap/config_long_messy.json",
+      "file": "permissions_change/config_short_clean.json",
       "removed_cases": [
-        5
+        38
       ],
       "nulled": [],
+      "text_repairs": []
+    },
+    {
+      "file": "permissions_change/config_short_messy.json",
+      "removed_cases": [
+        11,
+        38,
+        50,
+        64
+      ],
+      "nulled": [],
+      "text_repairs": []
+    },
+    {
+      "file": "shift_swap/config_long_messy.json",
+      "removed_cases": [],
+      "nulled": [],
       "text_repairs": [
+        {
+          "case_id": 5,
+          "replacements": [
+            {
+              "rule": "time_range_dash_and_hour",
+              "old": "\u0016",
+              "new": "–1"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "apostrophe",
+              "old": "\u0019",
+              "new": "’"
+            },
+            {
+              "rule": "em_dash",
+              "old": "\u0014",
+              "new": "—"
+            }
+          ]
+        },
         {
           "case_id": 6,
           "replacements": [
@@ -1952,6 +2037,22 @@
           "value": "ines.martins@amberfieldevents.com"
         }
       ],
+      "text_repairs": []
+    },
+    {
+      "file": "visitor_access_notification/config_mid_long_messy.json",
+      "removed_cases": [
+        42
+      ],
+      "nulled": [],
+      "text_repairs": []
+    },
+    {
+      "file": "visitor_access_notification/config_short_messy.json",
+      "removed_cases": [
+        13
+      ],
+      "nulled": [],
       "text_repairs": []
     }
   ]

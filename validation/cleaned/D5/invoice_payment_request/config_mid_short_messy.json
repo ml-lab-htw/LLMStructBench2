@@ -2429,64 +2429,6 @@
       }
     },
     {
-      "emailText": "To: emma.lewis@townsquaregrocers.com\nFrom: felix.schroder@brookfieldmerchants.com\nSubject: BMS-30672 remittance?\n\nHi Emma,\n\nJust checking in re invoice BMS-30672 for TownSquare Grocers — PO TSG-PO-643. It was issued 15.06.2026 and is due 19.07.2026. Status: unpaid. Amount outstanding: EUR 681.87.\n\nBit of a rough summary below:\nBMS-30672 / shelf labels 12 @ 25 = 300\ncleaning consumables 7 @ 39 = 273\nnet 573\nstandard VAT 19% = 108.87\ngross 681.87\n\nPayment by bank transfer please:\nBrookfield Merchants Supply\nSparkasse\nIBAN DE55760501010012345678\nBIC BYLADEM1NRS\n\ncheers,\nFelix\nBrookfield Merchants Supply",
-      "groundTruth": {
-        "vendor": {
-          "vendorName": "Brookfield Merchants Supply",
-          "vendorEmail": "felix.schroder@brookfieldmerchants.com"
-        },
-        "customer": {
-          "customerCompany": "TownSquare Grocers",
-          "recipientName": "Emma Lewis",
-          "recipientEmail": "emma.lewis@townsquaregrocers.com"
-        },
-        "paymentDetails": {
-          "paymentMethod": "bank_transfer",
-          "bankDetails": {
-            "accountHolder": "Brookfield Merchants Supply",
-            "bankName": "Sparkasse",
-            "iban": "DE55760501010012345678",
-            "bic": "BYLADEM1NRS"
-          },
-          "paymentPortalUrl": null
-        },
-        "invoices": [
-          {
-            "invoiceNumber": "BMS-30672",
-            "poNumber": "TSG-PO-643",
-            "invoiceDate": "15.06.2026",
-            "dueDate": "19.07.2026",
-            "currency": "EUR",
-            "lineItems": [
-              {
-                "description": "Bulk order of shelf labels",
-                "quantity": 12,
-                "unitPrice": 25,
-                "lineTotal": 300
-              },
-              {
-                "description": "Cleaning consumables",
-                "quantity": 7,
-                "unitPrice": 39,
-                "lineTotal": 273
-              }
-            ],
-            "netAmount": 573,
-            "vatTreatment": "standard",
-            "vatRate": 19,
-            "vatAmount": 108.87,
-            "grossAmount": 681.87,
-            "paymentStatus": "unpaid",
-            "amountOutstanding": 681.87,
-            "isOverdue": false,
-            "lateFeeApplies": false,
-            "lateFeeAmount": null,
-            "lateFeeDueDate": null
-          }
-        ]
-      }
-    },
-    {
       "emailText": "To: noah.phillips@cedarlanestationery.com\nFrom: camille.dupont@lighthousestorycreative.com\nSubject: Re: LSC-88015 outstanding balance\n\nHi Noah,\n\nA quick follow-up for Cedar Lane Stationery on invoice LSC-88015, PO CLS-PO-441. The invoice date was 28.05.2026 and the due date was 26.06.2026. Current status is partially paid, with EUR 720 still outstanding, so this one is overdue.\n\nLine detail:\n- Brand design refresh: 1 x EUR 1720 = EUR 1720\n- Print production for in-store signage: 3 x EUR 210 = EUR 630\n\nTotals were net EUR 2350, standard VAT 20% EUR 470, gross EUR 2820.\nPayment can be made either via https://pay.lighthousestorycreative.com or by bank transfer to account holder Lighthouse Story Creative, bank Société Générale, IBAN FR7630003000400002021690705, BIC SOGEFRPP.\n\nIf you've already arranged the remaining 720, ignore me :) otherwise pls send the remittance.\n\nCamille\nLighthouse Story Creative",
       "groundTruth": {
         "vendor": {
@@ -4123,6 +4065,90 @@
             "grossAmount": 1275,
             "paymentStatus": "unpaid",
             "amountOutstanding": 1275,
+            "isOverdue": false,
+            "lateFeeApplies": false,
+            "lateFeeAmount": null,
+            "lateFeeDueDate": null
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: ava.mitchell@pineharborshipping.com\nFrom: jonas.weber@meridiantaxadvisory.com\nSubject: FW: MTA-7426 outstanding and MTA-7452 due soon\n\nHi Ava,\n\nA bit of a mixed note here re Pine Harbor Shipping Ltd.\n\nInvoice MTA-7426, PO PHS-PO-177, invoice date 17.04.2026, due 30.05.2026, status partially paid, outstanding EUR 618 — this one is overdue. Work billed: VAT filing support qty 1 at EUR 960, line EUR 960; Quarterly tax advisory qty 1 at EUR 1240, line EUR 1240. Net EUR 2200, VAT 19% EUR 418, gross EUR 2618.\n\nAnd invoice MTA-7452, no PO on this one, invoice date 25.06.2026, due 24.07.2026, status unpaid, outstanding EUR 928.2. Item was Transfer pricing memo review, qty 1, unit EUR 780, line EUR 780. Net EUR 780, VAT 19% EUR 148.2, gross EUR 928.2.\n\nPlease send payment by bank transfer to Meridian Tax Advisory, Commerzbank, IBAN DE88500400009876543210, BIC COBADEFFXXX. If easier, just reply once scheduled.\n\nRegards,\nJonas Weber\nMeridian Tax Advisory",
+      "groundTruth": {
+        "vendor": {
+          "vendorName": "Meridian Tax Advisory",
+          "vendorEmail": "jonas.weber@meridiantaxadvisory.com"
+        },
+        "customer": {
+          "customerCompany": "Pine Harbor Shipping Ltd",
+          "recipientName": "Ava Mitchell",
+          "recipientEmail": "ava.mitchell@pineharborshipping.com"
+        },
+        "paymentDetails": {
+          "paymentMethod": "bank_transfer",
+          "bankDetails": {
+            "accountHolder": "Meridian Tax Advisory",
+            "bankName": "Commerzbank",
+            "iban": "DE88500400009876543210",
+            "bic": "COBADEFFXXX"
+          },
+          "paymentPortalUrl": null
+        },
+        "invoices": [
+          {
+            "invoiceNumber": "MTA-7426",
+            "poNumber": "PHS-PO-177",
+            "invoiceDate": "17.04.2026",
+            "dueDate": "30.05.2026",
+            "currency": "EUR",
+            "lineItems": [
+              {
+                "description": "VAT filing support",
+                "quantity": 1,
+                "unitPrice": 960,
+                "lineTotal": 960
+              },
+              {
+                "description": "Quarterly tax advisory",
+                "quantity": 1,
+                "unitPrice": 1240,
+                "lineTotal": 1240
+              }
+            ],
+            "netAmount": 2200,
+            "vatTreatment": "standard",
+            "vatRate": 19,
+            "vatAmount": 418,
+            "grossAmount": 2618,
+            "paymentStatus": "partially_paid",
+            "amountOutstanding": 618,
+            "isOverdue": true,
+            "lateFeeApplies": false,
+            "lateFeeAmount": null,
+            "lateFeeDueDate": null
+          },
+          {
+            "invoiceNumber": "MTA-7452",
+            "poNumber": null,
+            "invoiceDate": "25.06.2026",
+            "dueDate": "24.07.2026",
+            "currency": "EUR",
+            "lineItems": [
+              {
+                "description": "Transfer pricing memo review",
+                "quantity": 1,
+                "unitPrice": 780,
+                "lineTotal": 780
+              }
+            ],
+            "netAmount": 780,
+            "vatTreatment": "standard",
+            "vatRate": 19,
+            "vatAmount": 148.2,
+            "grossAmount": 928.2,
+            "paymentStatus": "unpaid",
+            "amountOutstanding": 928.2,
             "isOverdue": false,
             "lateFeeApplies": false,
             "lateFeeAmount": null,

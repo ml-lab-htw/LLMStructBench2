@@ -1,7 +1,7 @@
 {
   "scenario": "invoice_payment_request",
   "run_name": "D5",
-  "total_cases": 79,
+  "total_cases": 80,
   "cases": [
     {
       "emailText": "To: ap@aureliaproperty.com\nFrom: emma.clarke@northspanfacilities.com\nSubject: Payment reminder - invoice NSF-2606-184\n\nHello AP team,\n\nThis is a reminder regarding open invoices for Aurelia Property Holdings. We currently have two balances on file and would appreciate payment by bank transfer using the details below. One of the invoices is now overdue and already has an added late fee payable on the date noted.\n\nInvoice NSF-2606-184 | PO PO-78431 | issued 04.05.2026 | due 17.06.2026 | status unpaid\nDescription                               Qty   Unit      Line total\nHVAC maintenance - June service visit      2   EUR 420    EUR 840\nReplacement air filters                    8   EUR 32.5   EUR 260\nEmergency call-out labor                   1   EUR 285    EUR 285\nNet EUR 1385 | VAT 20% EUR 277 | Gross EUR 1662\nOutstanding: EUR 1662\nThis invoice is overdue since 17.06.2026. A late fee applies: EUR 48.5, payable on 20.07.2026.\n\nInvoice NSF-2606-201 | issued 13.06.2026 | due 05.07.2026 | status unpaid\nDescription                               Qty   Unit      Line total\nElectrical inspection of common areas      1   EUR 690    EUR 690\nNet EUR 690 | VAT 20% EUR 138 | Gross EUR 828\nOutstanding: EUR 828\n\nPlease remit by bank transfer to:\nAccount holder: NorthSpan Facilities Group\nBank: Barclays\nIBAN: GB12BARC20201544321098\nBIC: BARCGB22\n\nIf payment has already been arranged, please ignore this note and feel free to send remittance advice.\n\nBest regards,\nEmma Clarke\nAccounts Receivable\nNorthSpan Facilities Group",
@@ -3785,6 +3785,85 @@
             "grossAmount": 591,
             "paymentStatus": "unpaid",
             "amountOutstanding": 591,
+            "isOverdue": false,
+            "lateFeeApplies": false,
+            "lateFeeAmount": null,
+            "lateFeeDueDate": null
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: finance@everbrooklearningpress.com\nFrom: renata.sousa@paperkitemarketing.com\nSubject: FW: PKM-27088 payment follow-up\n\nHello finance team,\n\nI’m writing with a quick account check for Everbrook Learning Press because we still have one open invoice on our side, and I wanted to put both recent invoice records in one email for clarity.\n\nPKM-27088 — issued 13.04.2026, due 19.05.2026, PO ELP-PO-502.\nItems were: Campaign management for summer catalog, quantity 1, unit price EUR 1680, line total EUR 1680; and Print production - poster series, quantity 5, unit price EUR 120, line total EUR 600.\nNet EUR 2280, VAT at 20%, VAT amount EUR 456, gross EUR 2736.\nStatus is unpaid, amount outstanding EUR 2736, and this invoice is overdue from 19.05.2026. A late fee applies in the amount of EUR 63.2, payable on 21.07.2026.\n\nPKM-27111 — issued 22.06.2026, due 28.07.2026, PO ELP-PO-517.\nThis covered Social media creative adaptation, quantity 2, unit price EUR 245, line total EUR 490.\nNet EUR 490, VAT at 20%, VAT amount EUR 98, gross EUR 588.\nStatus is paid, with amount outstanding EUR 0.\n\nFor the open balance, please use our payment portal: https://portal.paperkitemarketing.com/pay\n\nMany thanks,\nRenata Sousa\nAccounts Receivable\nPaper Kite Marketing House",
+      "groundTruth": {
+        "vendor": {
+          "vendorName": "Paper Kite Marketing House",
+          "vendorEmail": "renata.sousa@paperkitemarketing.com"
+        },
+        "customer": {
+          "customerCompany": "Everbrook Learning Press",
+          "recipientName": null,
+          "recipientEmail": "finance@everbrooklearningpress.com"
+        },
+        "paymentDetails": {
+          "paymentMethod": "payment_portal",
+          "bankDetails": null,
+          "paymentPortalUrl": "https://portal.paperkitemarketing.com/pay"
+        },
+        "invoices": [
+          {
+            "invoiceNumber": "PKM-27088",
+            "poNumber": "ELP-PO-502",
+            "invoiceDate": "13.04.2026",
+            "dueDate": "19.05.2026",
+            "currency": "EUR",
+            "lineItems": [
+              {
+                "description": "Campaign management for summer catalog",
+                "quantity": 1,
+                "unitPrice": 1680,
+                "lineTotal": 1680
+              },
+              {
+                "description": "Print production - poster series",
+                "quantity": 5,
+                "unitPrice": 120,
+                "lineTotal": 600
+              }
+            ],
+            "netAmount": 2280,
+            "vatTreatment": "standard",
+            "vatRate": 20,
+            "vatAmount": 456,
+            "grossAmount": 2736,
+            "paymentStatus": "unpaid",
+            "amountOutstanding": 2736,
+            "isOverdue": true,
+            "lateFeeApplies": true,
+            "lateFeeAmount": 63.2,
+            "lateFeeDueDate": "21.07.2026"
+          },
+          {
+            "invoiceNumber": "PKM-27111",
+            "poNumber": "ELP-PO-517",
+            "invoiceDate": "22.06.2026",
+            "dueDate": "28.07.2026",
+            "currency": "EUR",
+            "lineItems": [
+              {
+                "description": "Social media creative adaptation",
+                "quantity": 2,
+                "unitPrice": 245,
+                "lineTotal": 490
+              }
+            ],
+            "netAmount": 490,
+            "vatTreatment": "standard",
+            "vatRate": 20,
+            "vatAmount": 98,
+            "grossAmount": 588,
+            "paymentStatus": "paid",
+            "amountOutstanding": 0,
             "isOverdue": false,
             "lateFeeApplies": false,
             "lateFeeAmount": null,

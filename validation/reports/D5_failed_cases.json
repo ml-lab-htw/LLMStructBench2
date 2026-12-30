@@ -1,82 +1,39 @@
 {
   "run_id": "D5",
-  "model": "gemma4:31b",
-  "generated": "2026-08-04 13:29:29",
+  "model": "qwen3.8-27b",
+  "generated": "2026-12-28 16:01:30",
   "total_cases": 6100,
-  "total_failed_cases": 67,
+  "total_failed_cases": 84,
   "failed_cases": [
-    {
-      "file": "borrowed_item_reminder/config_long_messy.json",
-      "scenario": "borrowed_item_reminder",
-      "flavour": "config_long_messy",
-      "case_id": 43,
-      "rejected_elements": [
-        {
-          "key": "isOverdue",
-          "value": true,
-          "type": "boolean",
-          "evidence_found": false,
-          "judgement_reason": "The email states that a 'courtesy extension' has been provided and the revised return date is 18.07.2026, meaning it is not currently overdue."
-        }
-      ]
-    },
-    {
-      "file": "borrowed_item_reminder/config_mid_messy.json",
-      "scenario": "borrowed_item_reminder",
-      "flavour": "config_mid_messy",
-      "case_id": 43,
-      "rejected_elements": [
-        {
-          "key": "isOverdue",
-          "value": true,
-          "type": "boolean",
-          "evidence_found": false,
-          "judgement_reason": "The email states a revised hand-in date of 18.07.2026, which is after the reference date of 05.07.2026, and does not use explicit overdue wording."
-        }
-      ]
-    },
-    {
-      "file": "borrowed_item_reminder/config_mid_messy.json",
-      "scenario": "borrowed_item_reminder",
-      "flavour": "config_mid_messy",
-      "case_id": 45,
-      "rejected_elements": [
-        {
-          "key": "pendingLateFees",
-          "value": true,
-          "type": "boolean",
-          "evidence_found": true,
-          "judgement_reason": "The email describes a 'conditional late-use charge' that is payable unless the return is cleared in the system first, which falls under the category of a possible future consequence."
-        }
-      ]
-    },
     {
       "file": "borrowed_item_reminder/config_short_clean.json",
       "scenario": "borrowed_item_reminder",
       "flavour": "config_short_clean",
-      "case_id": 43,
+      "case_id": 48,
       "rejected_elements": [
         {
-          "key": "isOverdue",
-          "value": true,
-          "type": "boolean",
+          "key": "sentTo.recipientName",
+          "value": "Nadia El Mansouri",
+          "type": "name",
           "evidence_found": true,
-          "judgement_reason": "The email states an extension has been granted through 18.07.2026, meaning the item is not currently overdue."
+          "judgement_reason": "The email address nadia.elmansouri@brightshorehealth.com does not unambiguously encode the full expected name “Nadia El Mansouri” because the “El” component is absent.",
+          "enum_choice": null
         }
       ]
     },
     {
-      "file": "borrowed_item_reminder/config_short_messy.json",
-      "scenario": "borrowed_item_reminder",
-      "flavour": "config_short_messy",
-      "case_id": 59,
+      "file": "employee_sickleave_request/config_mid_clean.json",
+      "scenario": "employee_sickleave_request",
+      "flavour": "config_mid_clean",
+      "case_id": 22,
       "rejected_elements": [
         {
-          "key": "isOverdue",
+          "key": "doctorNoteProvided",
           "value": true,
           "type": "boolean",
           "evidence_found": true,
-          "judgement_reason": "The email states that the return deadline was extended to 17.07.2026, and since today is 05.07.2026, the items are not currently overdue."
+          "judgement_reason": "The email says “I’ve already got the doctor’s note and can share it… if needed,” which shows the note exists but has not actually been attached or provided yet.",
+          "enum_choice": null
         }
       ]
     },
@@ -91,7 +48,8 @@
           "value": true,
           "type": "boolean",
           "evidence_found": true,
-          "judgement_reason": "The author states she has a note but says she 'can forward it / attach it', indicating it has not yet been provided."
+          "judgement_reason": "Adele says she “already got a doctor’s note” but only offers that she “can forward it / attach it,” indicating availability rather than that the note has already been provided.",
+          "enum_choice": null
         }
       ]
     },
@@ -106,7 +64,8 @@
           "value": "Tokyo",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -121,7 +80,8 @@
           "value": "Istanbul",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -136,7 +96,8 @@
           "value": "Geneva",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -151,7 +112,8 @@
           "value": "Bengaluru",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -166,22 +128,8 @@
           "value": "Istanbul",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
-        }
-      ]
-    },
-    {
-      "file": "employee_summit_requests/config_mid_short_clean.json",
-      "scenario": "employee_summit_requests",
-      "flavour": "config_mid_short_clean",
-      "case_id": 3,
-      "rejected_elements": [
-        {
-          "key": "summits[0].virtual_attendance",
-          "value": true,
-          "type": "boolean",
-          "evidence_found": true,
-          "judgement_reason": "The author is requesting approval for online attendance ('This would be online attendance only'), meaning it is a conditional request rather than an established fact or plan."
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -196,7 +144,8 @@
           "value": "Istanbul",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -211,7 +160,8 @@
           "value": "Detroit",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -226,7 +176,8 @@
           "value": "Edinburgh",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -241,7 +192,8 @@
           "value": "Budapest",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -256,7 +208,8 @@
           "value": "Procurement",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -271,7 +224,8 @@
           "value": "Procurement",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -286,7 +240,8 @@
           "value": "Seoul",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -301,7 +256,8 @@
           "value": "Riyadh",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -316,7 +272,8 @@
           "value": "Cybersecurity",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -331,7 +288,8 @@
           "value": "Detroit",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -346,7 +304,8 @@
           "value": "Edinburgh",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -361,7 +320,8 @@
           "value": "Cape Town",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -376,7 +336,8 @@
           "value": "Budapest",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -391,7 +352,8 @@
           "value": "MFC-PO-708",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -406,44 +368,16 @@
           "value": "CSR-909",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         },
         {
           "key": "invoices[1].poNumber",
           "value": "CSR-914",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
-        }
-      ]
-    },
-    {
-      "file": "invoice_payment_request/config_mid_clean.json",
-      "scenario": "invoice_payment_request",
-      "flavour": "config_mid_clean",
-      "case_id": 58,
-      "rejected_elements": [
-        {
-          "key": "invoices[1].vatTreatment",
-          "value": "standard",
-          "type": "enum",
-          "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
-        }
-      ]
-    },
-    {
-      "file": "invoice_payment_request/config_mid_long_clean.json",
-      "scenario": "invoice_payment_request",
-      "flavour": "config_mid_long_clean",
-      "case_id": 58,
-      "rejected_elements": [
-        {
-          "key": "invoices[0].vatTreatment",
-          "value": "standard",
-          "type": "enum",
-          "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -458,7 +392,8 @@
           "value": "MBI-PO-3108",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -473,53 +408,56 @@
           "value": "MFC-PO-708",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
     {
-      "file": "invoice_payment_request/config_mid_long_messy.json",
+      "file": "invoice_payment_request/config_mid_messy.json",
       "scenario": "invoice_payment_request",
-      "flavour": "config_mid_long_messy",
-      "case_id": 72,
+      "flavour": "config_mid_messy",
+      "case_id": 23,
       "rejected_elements": [
         {
-          "key": "invoices[0].isOverdue",
-          "value": true,
-          "type": "boolean",
+          "key": "invoices[0].poNumber",
+          "value": "MFC-PO-708",
+          "type": "text",
+          "evidence_found": false,
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
+        }
+      ]
+    },
+    {
+      "file": "invoice_payment_request/config_mid_messy.json",
+      "scenario": "invoice_payment_request",
+      "flavour": "config_mid_messy",
+      "case_id": 53,
+      "rejected_elements": [
+        {
+          "key": "invoices[0].poNumber",
+          "value": "DME-8012",
+          "type": "text",
+          "evidence_found": false,
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
+        }
+      ]
+    },
+    {
+      "file": "invoice_payment_request/config_mid_short_clean.json",
+      "scenario": "invoice_payment_request",
+      "flavour": "config_mid_short_clean",
+      "case_id": 6,
+      "rejected_elements": [
+        {
+          "key": "invoices[0].lineItems[0].description",
+          "value": "Bulk order of paper napkins",
+          "type": "text",
           "evidence_found": true,
-          "judgement_reason": "Boolean judge LLM call failed",
-          "inconclusive": true
-        }
-      ]
-    },
-    {
-      "file": "invoice_payment_request/config_mid_messy.json",
-      "scenario": "invoice_payment_request",
-      "flavour": "config_mid_messy",
-      "case_id": 23,
-      "rejected_elements": [
-        {
-          "key": "invoices[0].poNumber",
-          "value": "MFC-PO-708",
-          "type": "text",
-          "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
-        }
-      ]
-    },
-    {
-      "file": "invoice_payment_request/config_mid_messy.json",
-      "scenario": "invoice_payment_request",
-      "flavour": "config_mid_messy",
-      "case_id": 53,
-      "rejected_elements": [
-        {
-          "key": "invoices[0].poNumber",
-          "value": "DME-8012",
-          "type": "text",
-          "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "The email identifies the item as \"paper napkins\" but never states or unambiguously derives the full expected description \"Bulk order of paper napkins\".",
+          "enum_choice": null
         }
       ]
     },
@@ -534,7 +472,8 @@
           "value": "MFC-PO-708",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -549,22 +488,8 @@
           "value": "DME-8012",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
-        }
-      ]
-    },
-    {
-      "file": "invoice_payment_request/config_mid_short_clean.json",
-      "scenario": "invoice_payment_request",
-      "flavour": "config_mid_short_clean",
-      "case_id": 58,
-      "rejected_elements": [
-        {
-          "key": "invoices[1].vatTreatment",
-          "value": "standard",
-          "type": "enum",
-          "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -579,7 +504,8 @@
           "value": "SWH-PO-120",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -594,14 +520,16 @@
           "value": "HGV-PO-499",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         },
         {
           "key": "invoices[1].poNumber",
           "value": "HGV-PO-503",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -616,7 +544,8 @@
           "value": "CGH-PO-188",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -624,14 +553,15 @@
       "file": "invoice_payment_request/config_mid_short_messy.json",
       "scenario": "invoice_payment_request",
       "flavour": "config_mid_short_messy",
-      "case_id": 63,
+      "case_id": 38,
       "rejected_elements": [
         {
-          "key": "invoices[0].vatTreatment",
-          "value": "standard",
-          "type": "enum",
-          "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "key": "invoices[0].lineItems[0].description",
+          "value": "Bulk order of shelf labels",
+          "type": "text",
+          "evidence_found": true,
+          "judgement_reason": "The email identifies the matching line only as \"shelf labels\" without stating or unambiguously implying \"Bulk order of\", so the complete expected description is not present.",
+          "enum_choice": null
         }
       ]
     },
@@ -646,7 +576,8 @@
           "value": "MBI-PO-3108",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -654,14 +585,15 @@
       "file": "invoice_payment_request/config_short_clean.json",
       "scenario": "invoice_payment_request",
       "flavour": "config_short_clean",
-      "case_id": 21,
+      "case_id": 38,
       "rejected_elements": [
         {
-          "key": "invoices[0].isOverdue",
-          "value": false,
-          "type": "boolean",
+          "key": "invoices[0].lineItems[0].description",
+          "value": "Bulk order of shelf labels",
+          "type": "text",
           "evidence_found": true,
-          "judgement_reason": "The email states that invoice BEH-50872 'remains unpaid with USD 1070 outstanding' and is due on 05.07.2026."
+          "judgement_reason": "The email identifies the matching line item only as \"Shelf labels\" and never states or unambiguously implies the additional descriptor \"Bulk order\".",
+          "enum_choice": null
         }
       ]
     },
@@ -676,7 +608,8 @@
           "value": "DME-8012",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -691,7 +624,8 @@
           "value": "SWH-PO-120",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -706,14 +640,16 @@
           "value": "VP-PO-6114",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         },
         {
           "key": "invoices[1].poNumber",
           "value": "VP-PO-6190",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -728,14 +664,56 @@
           "value": "NGH-PO-602",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         },
         {
           "key": "invoices[1].poNumber",
           "value": "NGH-PO-614",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
+        }
+      ]
+    },
+    {
+      "file": "invoice_payment_request/config_short_messy.json",
+      "scenario": "invoice_payment_request",
+      "flavour": "config_short_messy",
+      "case_id": 65,
+      "rejected_elements": [
+        {
+          "key": "invoices[0].lineItems[0].description",
+          "value": "Bulk order of produce crates",
+          "type": "text",
+          "evidence_found": true,
+          "judgement_reason": "The matching line item only states \"produce crates\" and does not include or unambiguously derive the additional wording \"Bulk order of\".",
+          "enum_choice": null
+        },
+        {
+          "key": "invoices[0].lineItems[1].description",
+          "value": "Packaging materials - produce liners",
+          "type": "text",
+          "evidence_found": true,
+          "judgement_reason": "The email identifies the matching line item only as \"produce liners\" and never states or unambiguously derives the additional expected descriptor \"Packaging materials - \", making the full expected description incomplete.",
+          "enum_choice": null
+        }
+      ]
+    },
+    {
+      "file": "meeting_reschedule/config_long_clean.json",
+      "scenario": "meeting_reschedule",
+      "flavour": "config_long_clean",
+      "case_id": 30,
+      "rejected_elements": [
+        {
+          "key": "recipientAction",
+          "value": "rsvp_on_invite",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states the meeting is \"now confirmed\" and says the sender—not the recipient—will \"watch for the revised invite ... and respond there,\" so the recipient is not asked to confirm by reply or RSVP.",
+          "enum_choice": "none"
         }
       ]
     },
@@ -750,7 +728,8 @@
           "value": "https://horizonmint.zoom.us/j/8234501765",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -765,7 +744,8 @@
           "value": "https://horizonmint.zoom.us/j/8234501765",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -780,29 +760,16 @@
           "value": true,
           "type": "boolean",
           "evidence_found": false,
-          "judgement_reason": "The email cancels a meeting but provides no mention of whether it was virtual (e.g., Zoom, Teams) or in-person."
+          "judgement_reason": "The email only states that the scheduled “Month-end close sync” is cancelled and gives a generic “Meeting ID,” without mentioning Zoom, Teams, a video call, an online link, or any physical location.",
+          "enum_choice": null
         },
         {
           "key": "zoomLink",
           "value": "https://horizonmint.zoom.us/j/8234501765",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
-        }
-      ]
-    },
-    {
-      "file": "meeting_reschedule/config_mid_long_messy.json",
-      "scenario": "meeting_reschedule",
-      "flavour": "config_mid_long_messy",
-      "case_id": 27,
-      "rejected_elements": [
-        {
-          "key": "newDateStatus",
-          "value": "confirmed",
-          "type": "enum",
-          "evidence_found": true,
-          "judgement_reason": "The email proposes a new time ('let's do') rather than confirming it as a fixed fact, and the sender explicitly states 'No action needed from you', which aligns with a proposed status in this context of rescheduling."
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -817,7 +784,8 @@
           "value": "Product",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -832,7 +800,8 @@
           "value": "Safety",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -847,7 +816,8 @@
           "value": "confirmed",
           "type": "enum",
           "evidence_found": true,
-          "judgement_reason": "The email proposes a new time (13:30) and asks the recipient to accept the invite if they are okay with it, which corresponds to 'proposed' rather than 'confirmed'."
+          "judgement_reason": "The email offers “13:30 will work better” and asks “If Product is okay with the shift,” indicating the new time is suggested rather than fixed.",
+          "enum_choice": "proposed"
         }
       ]
     },
@@ -862,7 +832,8 @@
           "value": "MTG-433870",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -876,8 +847,9 @@
           "key": "newDateStatus",
           "value": "confirmed",
           "type": "enum",
-          "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "evidence_found": true,
+          "judgement_reason": "The sender asks “Can we do 12:45 instead, same day?” rather than stating the new time as fixed.",
+          "enum_choice": "proposed"
         }
       ]
     },
@@ -892,7 +864,8 @@
           "value": "https://horizonmint.zoom.us/j/8234501765",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -907,7 +880,8 @@
           "value": "Supply Planning",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -922,7 +896,8 @@
           "value": "https://horizonmint.zoom.us/j/8234501765",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -937,7 +912,8 @@
           "value": "Manufacturing",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -952,7 +928,8 @@
           "value": "Supply Planning",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -967,7 +944,136 @@
           "value": "Operations",
           "type": "text",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
+        }
+      ]
+    },
+    {
+      "file": "meeting_reschedule/config_short_messy.json",
+      "scenario": "meeting_reschedule",
+      "flavour": "config_short_messy",
+      "case_id": 69,
+      "rejected_elements": [
+        {
+          "key": "recipientAction",
+          "value": "rsvp_on_invite",
+          "type": "enum",
+          "evidence_found": false,
+          "judgement_reason": "The only requested action is “Please update the booking on your side,” which does not match replying to confirm, RSVPing on an invite, or requiring no action.",
+          "enum_choice": "not_stated"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_long_clean.json",
+      "scenario": "permissions_change",
+      "flavour": "config_long_clean",
+      "case_id": 50,
+      "rejected_elements": [
+        {
+          "key": "durationType",
+          "value": "temporary",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The subject “Access removal” and the requested moves to Suspended/Removed as part of offboarding indicate a lasting removal of access rather than a time-limited grant.",
+          "enum_choice": "permanent"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_long_clean.json",
+      "scenario": "permissions_change",
+      "flavour": "config_long_clean",
+      "case_id": 62,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states she will be “covering a short assignment” and “stepping in … while the usual owners are out,” indicating she is supporting others’ work during their absence.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_long_messy",
+      "case_id": 25,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email says Laleh “will be covering some shipping coordination tasks” and refers to a shifted “coverage plan,” indicating the access is to cover others’ duties.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_long_messy",
+      "case_id": 50,
+      "rejected_elements": [
+        {
+          "key": "durationType",
+          "value": "temporary",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email requests offboarding changes to Suspended and Removed with no restoration date, indicating a lasting access change rather than a time-limited grant.",
+          "enum_choice": "permanent"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_long_messy",
+      "case_id": 53,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states the reason is “his short-term assignment support” and ties the temporary dates to “that cover period,” indicating he is covering/supporting someone else.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_long_messy",
+      "case_id": 62,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states the access is needed “while I’m covering a short assignment” and because “the team lead is away,” indicating she is supporting someone else’s duties.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_clean.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_clean",
+      "case_id": 37,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "project_need",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "He states he is “taking on ongoing ownership for part of the delivery workflow,” indicating new responsibilities that require broader permissions.",
+          "enum_choice": "role_change"
         }
       ]
     },
@@ -982,22 +1088,232 @@
           "value": "project_need",
           "type": "enum",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "The email only states a “temporary period” with dates for the denied Tableau change and provides no underlying reason such as a project, role change, or temporary assignment.",
+          "enum_choice": "not_stated"
         }
       ]
     },
     {
-      "file": "shift_swap/config_long_messy.json",
-      "scenario": "shift_swap",
-      "flavour": "config_long_messy",
-      "case_id": 5,
+      "file": "permissions_change/config_mid_clean.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_clean",
+      "case_id": 58,
       "rejected_elements": [
         {
-          "key": "shiftEndTime",
-          "value": "17:00",
-          "type": "time",
+          "key": "reasonCode",
+          "value": "project_need",
+          "type": "enum",
           "evidence_found": true,
-          "judgement_reason": "The email text contains '09:00\u0016 7:00', but the expected value is '17:00'. Since '7:00' does not equal '17:00' and there is no indication that it refers to 5 PM, the value is missing."
+          "judgement_reason": "The email says Nina Flores “will be covering active work in the project board during that period,” indicating the access is to cover ongoing work.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_long_messy",
+      "case_id": 11,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states Jae is “covering a short assignment for me” and describes the change as “short-term coverage,” indicating the access is to support another person’s work.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_long_messy",
+      "case_id": 38,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "role_change",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states she needs temporary access because she has “shifted into some different responsibilities for the next couple of weeks,” indicating a time-limited duty outside her usual role.",
+          "enum_choice": "temporary_assignment"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_long_messy",
+      "case_id": 53,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states the access was granted “for the temporary backfill assignment,” indicating Luca is covering/supporting someone else’s duties for a limited period.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_long_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_long_messy",
+      "case_id": 75,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states Nadia needs increased access “while she covers finance tasks” and is “picking up part of the operational finance workload for a few weeks.”",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_messy",
+      "case_id": 10,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "project_need",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email calls it a “coverage window” and says the temporary change was granted “for project coverage,” indicating the access is for covering/supporting duties during that period.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_messy",
+      "case_id": 38,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "role_change",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states “I’ve stepped into a slightly different role for the next couple of weeks” and “Reason is the temporary role shift,” indicating a time-limited duty outside her usual role.",
+          "enum_choice": "temporary_assignment"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_messy",
+      "case_id": 64,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": false,
+          "judgement_reason": "The email only says the denied request was “a temporary change from 07.08.2026 to 27.08.2026” and “User to Admin,” without giving a substantive reason for the access change.",
+          "enum_choice": "not_stated"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_mid_short_clean.json",
+      "scenario": "permissions_change",
+      "flavour": "config_mid_short_clean",
+      "case_id": 38,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "role_change",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email requests “a temporary access update … as I move into expanded duties for the next couple of weeks” and marks it “Temporary only,” indicating a time-limited duty outside her usual role.",
+          "enum_choice": "temporary_assignment"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_short_clean.json",
+      "scenario": "permissions_change",
+      "flavour": "config_short_clean",
+      "case_id": 38,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "role_change",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email states the temporary access is “for my role transition coverage” over a specified date range, indicating support/coverage rather than a permanent role change.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_short_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_short_messy",
+      "case_id": 11,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email says the access is for “a short assignment Jae is covering” and “handoff coverage,” indicating Jae is supporting/covering work rather than changing roles or starting.",
+          "enum_choice": "coverage_support"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_short_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_short_messy",
+      "case_id": 38,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "role_change",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email says “I’m moving into a different role for a couple weeks” and requests the change “for that period only,” indicating a time-limited duty outside her usual role.",
+          "enum_choice": "temporary_assignment"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_short_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_short_messy",
+      "case_id": 50,
+      "rejected_elements": [
+        {
+          "key": "durationType",
+          "value": "temporary",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The request is for offboarding \"account removal\" and to ensure \"his access is shut down cleanly,\" indicating a lasting termination rather than a time-limited grant, while the dated \"change window\" only describes when the change should be made.",
+          "enum_choice": "permanent"
+        }
+      ]
+    },
+    {
+      "file": "permissions_change/config_short_messy.json",
+      "scenario": "permissions_change",
+      "flavour": "config_short_messy",
+      "case_id": 64,
+      "rejected_elements": [
+        {
+          "key": "reasonCode",
+          "value": "temporary_assignment",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The email explicitly cites a “temporary coverage period” as the context for the requested User-to-Admin change.",
+          "enum_choice": "coverage_support"
         }
       ]
     },
@@ -1012,7 +1328,8 @@
           "value": "19:00",
           "type": "time",
           "evidence_found": true,
-          "judgement_reason": "The email text contains '07:00-9:00', but the expected value for shiftEndTime is '19:00' (7 PM), and there is no mention of 7 PM or 19:00 anywhere in the text."
+          "judgement_reason": "The email only indicates a shift ending at 09:00 (from '07:009:00') and contains no direct or unambiguous representation of 19:00.",
+          "enum_choice": null
         }
       ]
     },
@@ -1026,8 +1343,9 @@
           "key": "shiftEndTime",
           "value": "16:00",
           "type": "time",
-          "evidence_found": true,
-          "judgement_reason": "The EMAIL_TEXT contains '136:00' and '15:00', but neither of these values matches the EXPECTED_VALUE of '16:00'."
+          "evidence_found": false,
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
         }
       ]
     },
@@ -1042,7 +1360,40 @@
           "value": "ines.martins@amberfieldevents.com",
           "type": "mail",
           "evidence_found": false,
-          "judgement_reason": "No evidence found in email text"
+          "judgement_reason": "No evidence found in email text",
+          "enum_choice": null
+        }
+      ]
+    },
+    {
+      "file": "visitor_access_notification/config_mid_long_messy.json",
+      "scenario": "visitor_access_notification",
+      "flavour": "config_mid_long_messy",
+      "case_id": 42,
+      "rejected_elements": [
+        {
+          "key": "visit.details.access.areas[0].mode",
+          "value": "escorted",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The request to \"badge her in at Reception only\" and then have her escorted \"from there\" implies she may be in Reception alone before Tariq picks her up.",
+          "enum_choice": "unescorted"
+        }
+      ]
+    },
+    {
+      "file": "visitor_access_notification/config_short_messy.json",
+      "scenario": "visitor_access_notification",
+      "flavour": "config_short_messy",
+      "case_id": 13,
+      "rejected_elements": [
+        {
+          "key": "visit.details.access.areas[0].mode",
+          "value": "escorted",
+          "type": "enum",
+          "evidence_found": true,
+          "judgement_reason": "The escort requirement is described as applying \"beyond the Lobby\" rather than to the Lobby itself, implying the visitor may be in the Lobby without an escort.",
+          "enum_choice": "unescorted"
         }
       ]
     }

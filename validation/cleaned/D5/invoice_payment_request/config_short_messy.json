@@ -1,7 +1,7 @@
 {
   "scenario": "invoice_payment_request",
   "run_name": "D5",
-  "total_cases": 80,
+  "total_cases": 79,
   "cases": [
     {
       "emailText": "To: ap@aureliaproperty.com\nFrom: emma.clarke@northspanfacilities.com\nSubject: NSF-2606-184 - payment chase\n\nHi Accounts Payable,\n\nQuick nudge re Aurelia Property Holdings.\n\nNSF-2606-184, PO-78431, dated 04.05.2026, due 17.06.2026, is unpaid and overdue: HVAC maintenance - June service visit 2 x EUR 420 = EUR 840; Replacement air filters 8 x EUR 32.5 = EUR 260; Emergency call-out labor 1 x EUR 285 = EUR 285. Net EUR 1385, VAT 20% EUR 277, gross EUR 1662, outstanding EUR 1662. A late fee applies: EUR 48.5, payable on 20.07.2026.\n\nAlso open: NSF-2606-201 dated 13.06.2026, due 05.07.2026, unpaid. Electrical inspection of common areas 1 x EUR 690 = EUR 690. Net EUR 690, VAT 20% EUR 138, gross EUR 828, outstanding EUR 828.\n\nPlease pay by bank transfer: account holder NorthSpan Facilities Group, Barclays, IBAN GB12BARC20201544321098, BIC BARCGB22.\n\nEmma\nNorthSpan Facilities Group",
@@ -4264,70 +4264,6 @@
             "lateFeeApplies": true,
             "lateFeeAmount": 31.8,
             "lateFeeDueDate": "17.07.2026"
-          }
-        ]
-      }
-    },
-    {
-      "emailText": "To: hana.kim@freshrootorganics.com\nFrom: owen.thompson@prairiegatedistribution.com\nSubject: PGD-61024 payment request\n\nHi Hana,\n\nQuick note re invoice PGD-61024 for Fresh Root Organics. PO FRO-PO-841, dated 30.05.2026, due 13.07.2026. Status: unpaid. Outstanding: USD 703.\n\nItems: produce crates 7 x 54 = 378; produce liners 10 x 29 = 290; restocking fee reversal adjustment 1 x 35 = 35. Net USD 703. VAT not applicable, rate 0%, VAT amount 0. Gross USD 703.\n\nPlease pay by bank transfer to account holder Prairie Gate Distribution, Royal Bank of Canada, IBAN CA18ROYC00044332211009, BIC ROYCCAT2.\n\nThanks,\nOwen Thompson\nPrairie Gate Distribution",
-      "groundTruth": {
-        "vendor": {
-          "vendorName": "Prairie Gate Distribution",
-          "vendorEmail": "owen.thompson@prairiegatedistribution.com"
-        },
-        "customer": {
-          "customerCompany": "Fresh Root Organics",
-          "recipientName": "Hana Kim",
-          "recipientEmail": "hana.kim@freshrootorganics.com"
-        },
-        "paymentDetails": {
-          "paymentMethod": "bank_transfer",
-          "bankDetails": {
-            "accountHolder": "Prairie Gate Distribution",
-            "bankName": "Royal Bank of Canada",
-            "iban": "CA18ROYC00044332211009",
-            "bic": "ROYCCAT2"
-          },
-          "paymentPortalUrl": null
-        },
-        "invoices": [
-          {
-            "invoiceNumber": "PGD-61024",
-            "poNumber": "FRO-PO-841",
-            "invoiceDate": "30.05.2026",
-            "dueDate": "13.07.2026",
-            "currency": "USD",
-            "lineItems": [
-              {
-                "description": "Bulk order of produce crates",
-                "quantity": 7,
-                "unitPrice": 54,
-                "lineTotal": 378
-              },
-              {
-                "description": "Packaging materials - produce liners",
-                "quantity": 10,
-                "unitPrice": 29,
-                "lineTotal": 290
-              },
-              {
-                "description": "Restocking fee reversal adjustment",
-                "quantity": 1,
-                "unitPrice": 35,
-                "lineTotal": 35
-              }
-            ],
-            "netAmount": 703,
-            "vatTreatment": "not_applicable",
-            "vatRate": 0,
-            "vatAmount": 0,
-            "grossAmount": 703,
-            "paymentStatus": "unpaid",
-            "amountOutstanding": 703,
-            "isOverdue": false,
-            "lateFeeApplies": false,
-            "lateFeeAmount": null,
-            "lateFeeDueDate": null
           }
         ]
       }

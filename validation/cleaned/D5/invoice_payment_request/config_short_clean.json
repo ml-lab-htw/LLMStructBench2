@@ -1404,6 +1404,59 @@
       }
     },
     {
+      "emailText": "To: accountspayable@cedarcoastresorts.com\nFrom: noemi.santos@blueemberhospitality.com\nSubject: Payment request for BEH-50872\n\nHello AP team,\n\nPlease process the balance for Cedar Coast Resorts through our payment portal: https://pay.blueemberhospitality.com.\nInvoice BEH-50872, PO CCR-PO-144, dated 01.06.2026 and due 05.07.2026, remains unpaid with USD 1070 outstanding. Items were Outdoor reception staffing, 5 at USD 110, line total USD 550, and Buffet service equipment rental, 2 at USD 260, line total USD 520. Net USD 1070; VAT not applicable, 0%, VAT USD 0; gross USD 1070.\n\nRegards,\nNoemi Santos\nBlue Ember Hospitality Group",
+      "groundTruth": {
+        "vendor": {
+          "vendorName": "Blue Ember Hospitality Group",
+          "vendorEmail": "noemi.santos@blueemberhospitality.com"
+        },
+        "customer": {
+          "customerCompany": "Cedar Coast Resorts",
+          "recipientName": null,
+          "recipientEmail": "accountspayable@cedarcoastresorts.com"
+        },
+        "paymentDetails": {
+          "paymentMethod": "payment_portal",
+          "bankDetails": null,
+          "paymentPortalUrl": "https://pay.blueemberhospitality.com"
+        },
+        "invoices": [
+          {
+            "invoiceNumber": "BEH-50872",
+            "poNumber": "CCR-PO-144",
+            "invoiceDate": "01.06.2026",
+            "dueDate": "05.07.2026",
+            "currency": "USD",
+            "lineItems": [
+              {
+                "description": "Outdoor reception staffing",
+                "quantity": 5,
+                "unitPrice": 110,
+                "lineTotal": 550
+              },
+              {
+                "description": "Buffet service equipment rental",
+                "quantity": 2,
+                "unitPrice": 260,
+                "lineTotal": 520
+              }
+            ],
+            "netAmount": 1070,
+            "vatTreatment": "not_applicable",
+            "vatRate": 0,
+            "vatAmount": 0,
+            "grossAmount": 1070,
+            "paymentStatus": "unpaid",
+            "amountOutstanding": 1070,
+            "isOverdue": false,
+            "lateFeeApplies": false,
+            "lateFeeAmount": null,
+            "lateFeeDueDate": null
+          }
+        ]
+      }
+    },
+    {
       "emailText": "To: aria.singh@poppyhillmart.com\nFrom: jonah.brown@crestlineretail.com\nSubject: Re: CRS-44711 outstanding balance\n\nHi Aria,\n\nA quick follow-up for Poppy Hill Mart on invoice CRS-44711.\nIssued 30.04.2026, due 02.06.2026, status partially paid, and it is now overdue. PO PHM-PO-931.\n\nItems:\n- Bulk order of thermal receipt rolls: 12 x USD 26 = USD 312\n- Store cleaning consumables: 9 x USD 37 = USD 333\n\nNet USD 645. VAT not applicable, 0%, VAT USD 0. Gross USD 645. Amount still outstanding: USD 145.\nA late fee applies: USD 14, payable on 29.07.2026.\n\nPlease remit by bank transfer to Account Holder Crestline Retail Supply, TD Canada Trust, IBAN CA77TDOM00055667788990, BIC TDOMCATTTOR.\n\nThanks,\nJonah Brown\nCrestline Retail Supply",
       "groundTruth": {
         "vendor": {
@@ -2371,64 +2424,6 @@
             "lateFeeApplies": true,
             "lateFeeAmount": 81,
             "lateFeeDueDate": "24.07.2026"
-          }
-        ]
-      }
-    },
-    {
-      "emailText": "To: emma.lewis@townsquaregrocers.com\nFrom: felix.schroder@brookfieldmerchants.com\nSubject: BMS-30672 payment details\n\nHi Emma,\n\nJust sending over the payment details for TownSquare Grocers.\n\nInvoice BMS-30672, PO TSG-PO-643, issued 15.06.2026, due 19.07.2026, status unpaid. Shelf labels 12 x EUR 25 = EUR 300; Cleaning consumables 7 x EUR 39 = EUR 273. Net EUR 573, VAT 19% EUR 108.87, gross EUR 681.87. Amount outstanding is EUR 681.87.\n\nPlease pay by bank transfer to Brookfield Merchants Supply, Sparkasse, IBAN DE55760501010012345678, BIC BYLADEM1NRS.\n\nThanks,\nFelix\nBrookfield Merchants Supply",
-      "groundTruth": {
-        "vendor": {
-          "vendorName": "Brookfield Merchants Supply",
-          "vendorEmail": "felix.schroder@brookfieldmerchants.com"
-        },
-        "customer": {
-          "customerCompany": "TownSquare Grocers",
-          "recipientName": "Emma Lewis",
-          "recipientEmail": "emma.lewis@townsquaregrocers.com"
-        },
-        "paymentDetails": {
-          "paymentMethod": "bank_transfer",
-          "bankDetails": {
-            "accountHolder": "Brookfield Merchants Supply",
-            "bankName": "Sparkasse",
-            "iban": "DE55760501010012345678",
-            "bic": "BYLADEM1NRS"
-          },
-          "paymentPortalUrl": null
-        },
-        "invoices": [
-          {
-            "invoiceNumber": "BMS-30672",
-            "poNumber": "TSG-PO-643",
-            "invoiceDate": "15.06.2026",
-            "dueDate": "19.07.2026",
-            "currency": "EUR",
-            "lineItems": [
-              {
-                "description": "Bulk order of shelf labels",
-                "quantity": 12,
-                "unitPrice": 25,
-                "lineTotal": 300
-              },
-              {
-                "description": "Cleaning consumables",
-                "quantity": 7,
-                "unitPrice": 39,
-                "lineTotal": 273
-              }
-            ],
-            "netAmount": 573,
-            "vatTreatment": "standard",
-            "vatRate": 19,
-            "vatAmount": 108.87,
-            "grossAmount": 681.87,
-            "paymentStatus": "unpaid",
-            "amountOutstanding": 681.87,
-            "isOverdue": false,
-            "lateFeeApplies": false,
-            "lateFeeAmount": null,
-            "lateFeeDueDate": null
           }
         ]
       }

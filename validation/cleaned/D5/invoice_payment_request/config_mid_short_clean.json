@@ -433,64 +433,6 @@
       }
     },
     {
-      "emailText": "To: ap@villagepantrygroup.com\nFrom: adrian.lee@northorchardsupply.com\nSubject: Re: NOS-33018 payment record\n\nHello AP team,\n\nA quick note on invoice NOS-33018 for Village Pantry Group. It was issued on 28.04.2026, due 27.05.2026, under PO VPG-PO-703. The items were 12 x paper napkins at USD 28 = USD 336, and 10 x packaging materials - sandwich wraps at USD 33 = USD 330. Net USD 666; VAT not applicable, VAT 0%, VAT amount USD 0; gross USD 666. Status is paid and the outstanding balance is USD 0.\n\nFor your file, payment method on our side is bank transfer. Account holder: North Orchard Supply House. Bank: Bank of New Zealand. IBAN: NZ62BNZC010012345678900. BIC: BKNZNZ22.\n\nRegards,\nAdrian Lee\nBilling\nNorth Orchard Supply House",
-      "groundTruth": {
-        "vendor": {
-          "vendorName": "North Orchard Supply House",
-          "vendorEmail": "adrian.lee@northorchardsupply.com"
-        },
-        "customer": {
-          "customerCompany": "Village Pantry Group",
-          "recipientName": null,
-          "recipientEmail": "ap@villagepantrygroup.com"
-        },
-        "paymentDetails": {
-          "paymentMethod": "bank_transfer",
-          "bankDetails": {
-            "accountHolder": "North Orchard Supply House",
-            "bankName": "Bank of New Zealand",
-            "iban": "NZ62BNZC010012345678900",
-            "bic": "BKNZNZ22"
-          },
-          "paymentPortalUrl": null
-        },
-        "invoices": [
-          {
-            "invoiceNumber": "NOS-33018",
-            "poNumber": "VPG-PO-703",
-            "invoiceDate": "28.04.2026",
-            "dueDate": "27.05.2026",
-            "currency": "USD",
-            "lineItems": [
-              {
-                "description": "Bulk order of paper napkins",
-                "quantity": 12,
-                "unitPrice": 28,
-                "lineTotal": 336
-              },
-              {
-                "description": "Packaging materials - sandwich wraps",
-                "quantity": 10,
-                "unitPrice": 33,
-                "lineTotal": 330
-              }
-            ],
-            "netAmount": 666,
-            "vatTreatment": "not_applicable",
-            "vatRate": 0,
-            "vatAmount": 0,
-            "grossAmount": 666,
-            "paymentStatus": "paid",
-            "amountOutstanding": 0,
-            "isOverdue": false,
-            "lateFeeApplies": false,
-            "lateFeeAmount": null,
-            "lateFeeDueDate": null
-          }
-        ]
-      }
-    },
-    {
       "emailText": "To: samuel.wright@harborglenvineyards.com\nFrom: alessia.ricci@vividtrailcreative.com\nSubject: VTC-77014 and additional invoice details\n\nHi Samuel,\n\nI’m following up on two invoices for Harbor Glen Vineyards.\n\nInvoice VTC-77014\nIssued: 16.05.2026 | Due: 15.06.2026 | PO: HGV-PO-499\nStatus: partially paid | Amount still outstanding: EUR 806\nItems:\n- Campaign management for tasting season — 1 x EUR 1760 = EUR 1760\n- Bottle neck-tag print production — 4 x EUR 135 = EUR 540\nNet EUR 2300\nVAT treatment: standard\nVAT 22% = EUR 506\nGross EUR 2806\nThis invoice is overdue, with the due date 15.06.2026.\n\nInvoice VTC-77045\nIssued: 20.06.2026 | Due: 26.07.2026 | PO: HGV-PO-503\nStatus: unpaid | Amount outstanding: EUR 439.2\nItems:\n- Point-of-sale poster adaptation — 2 x EUR 180 = EUR 360\nNet EUR 360\nVAT treatment: standard\nVAT 22% = EUR 79.2\nGross EUR 439.2\n\nYou can pay either by bank transfer or via portal:\nAccount holder: Vivid Trail Creative Partners\nBank: Intesa Sanpaolo\nIBAN: IT23P0306909606100000123456\nBIC: BCITITMM\nPortal: https://pay.vividtrailcreative.com\n\nThanks,\nAlessia Ricci\nFinance Team\nVivid Trail Creative Partners",
       "groundTruth": {
         "vendor": {
@@ -3785,6 +3727,85 @@
             "grossAmount": 591,
             "paymentStatus": "unpaid",
             "amountOutstanding": 591,
+            "isOverdue": false,
+            "lateFeeApplies": false,
+            "lateFeeAmount": null,
+            "lateFeeDueDate": null
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: finance@everbrooklearningpress.com\nFrom: renata.sousa@paperkitemarketing.com\nSubject: FW: PKM-27088 payment follow-up\n\nHello Finance team,\n\nI’m following up on two recent invoices for Everbrook Learning Press through our payment portal: https://portal.paperkitemarketing.com/pay.\n\nInvoice PKM-27088\nPO ELP-PO-502\nIssued 13.04.2026\nDue 19.05.2026\nStatus: unpaid\n- Campaign management for summer catalog: 1 x EUR 1680 = EUR 1680\n- Print production - poster series: 5 x EUR 120 = EUR 600\nNet EUR 2280\nVAT 20%: EUR 456\nGross EUR 2736\nAmount outstanding: EUR 2736\nThis invoice is overdue. A late fee applies: EUR 63.2, payable on 21.07.2026.\n\nInvoice PKM-27111\nPO ELP-PO-517\nIssued 22.06.2026\nDue 28.07.2026\nStatus: paid\n- Social media creative adaptation: 2 x EUR 245 = EUR 490\nNet EUR 490\nVAT 20%: EUR 98\nGross EUR 588\nAmount outstanding: EUR 0\n\nPlease use the portal above for settlement of the open balance on PKM-27088.\n\nKind regards,\nRenata Sousa\nClient Billing\nPaper Kite Marketing House",
+      "groundTruth": {
+        "vendor": {
+          "vendorName": "Paper Kite Marketing House",
+          "vendorEmail": "renata.sousa@paperkitemarketing.com"
+        },
+        "customer": {
+          "customerCompany": "Everbrook Learning Press",
+          "recipientName": null,
+          "recipientEmail": "finance@everbrooklearningpress.com"
+        },
+        "paymentDetails": {
+          "paymentMethod": "payment_portal",
+          "bankDetails": null,
+          "paymentPortalUrl": "https://portal.paperkitemarketing.com/pay"
+        },
+        "invoices": [
+          {
+            "invoiceNumber": "PKM-27088",
+            "poNumber": "ELP-PO-502",
+            "invoiceDate": "13.04.2026",
+            "dueDate": "19.05.2026",
+            "currency": "EUR",
+            "lineItems": [
+              {
+                "description": "Campaign management for summer catalog",
+                "quantity": 1,
+                "unitPrice": 1680,
+                "lineTotal": 1680
+              },
+              {
+                "description": "Print production - poster series",
+                "quantity": 5,
+                "unitPrice": 120,
+                "lineTotal": 600
+              }
+            ],
+            "netAmount": 2280,
+            "vatTreatment": "standard",
+            "vatRate": 20,
+            "vatAmount": 456,
+            "grossAmount": 2736,
+            "paymentStatus": "unpaid",
+            "amountOutstanding": 2736,
+            "isOverdue": true,
+            "lateFeeApplies": true,
+            "lateFeeAmount": 63.2,
+            "lateFeeDueDate": "21.07.2026"
+          },
+          {
+            "invoiceNumber": "PKM-27111",
+            "poNumber": "ELP-PO-517",
+            "invoiceDate": "22.06.2026",
+            "dueDate": "28.07.2026",
+            "currency": "EUR",
+            "lineItems": [
+              {
+                "description": "Social media creative adaptation",
+                "quantity": 2,
+                "unitPrice": 245,
+                "lineTotal": 490
+              }
+            ],
+            "netAmount": 490,
+            "vatTreatment": "standard",
+            "vatRate": 20,
+            "vatAmount": 98,
+            "grossAmount": 588,
+            "paymentStatus": "paid",
+            "amountOutstanding": 0,
             "isOverdue": false,
             "lateFeeApplies": false,
             "lateFeeAmount": null,

@@ -1,7 +1,7 @@
 {
   "scenario": "borrowed_item_reminder",
   "run_name": "D5",
-  "total_cases": 79,
+  "total_cases": 80,
   "cases": [
     {
       "emailText": "To: amina.diallo@lumenforge.ai\nFrom: toolcrib@lumenforge.ai\nSubject: Thermal camera + kit still out\n\nHi Amina,\n\nQuick nudge from LumenForge Robotics — for Field Engineering, we still have these checked out under your name:\n- Thermal Imaging Camera, 1 unit, taken 18.06.2026, originally due 03.07.2026\n- Calibration Toolkit, 1 unit, taken 20.06.2026, originally due 01.07.2026\n\nThese are now behind schedule. We’ve extended the return cutoff to 14.07.2026. There’s also a late charge of USD 86 due by 17.07.2026. Please drop both items at the equipment room today if possible.\n\nThanks,\nMarta\nEquipment Control\nLumenForge Robotics",
@@ -1795,6 +1795,36 @@
         "pendingLateFees": false,
         "feeAmount": null,
         "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: fatima.noor@granitemaplogistics.com\nFrom: warehouse.assets@granitemaplogistics.com\nSubject: pls return scanners/tablet\n\nHi Fatima,\n\nFollowing up because these are still out under Warehouse Systems. We have 2 Barcode Scanners borrowed 20.06.2026, first due back 28.06.2026, plus 1 Inventory Tablet borrowed 21.06.2026, originally due 04.07.2026. We extended the return deadline to 17.07.2026.\n\nA late fee of $28 is currently on the record, due 10.07.2026. Please bring the gear to the warehouse equipment desk when you’re in next, or send a note if one of the units is misplaced etc.\n\nThanks,\nJules\nAsset Control\nGraniteMap Logistics",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": "Fatima Noor",
+          "recipientEmail": "fatima.noor@granitemaplogistics.com",
+          "department": "Warehouse Systems",
+          "company": "GraniteMap Logistics"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Barcode Scanner",
+            "quantity": 2,
+            "borrowedDate": "20.06.2026",
+            "expectedReturnDate": "28.06.2026"
+          },
+          {
+            "itemName": "Inventory Tablet",
+            "quantity": 1,
+            "borrowedDate": "21.06.2026",
+            "expectedReturnDate": "04.07.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "17.07.2026",
+        "pendingLateFees": true,
+        "feeAmount": 28,
+        "feeDueDate": "10.07.2026"
       }
     },
     {

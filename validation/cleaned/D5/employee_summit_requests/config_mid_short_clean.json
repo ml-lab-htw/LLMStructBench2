@@ -1,7 +1,7 @@
 {
   "scenario": "employee_summit_requests",
   "run_name": "D5",
-  "total_cases": 72,
+  "total_cases": 73,
   "cases": [
     {
       "emailText": "To: approvals@quantumbloom.io\nFrom: amina.okafor@quantumbloom.io\nSubject: Attendance approval request for upcoming engineering summits\n\nHello,\n\nI’d like to request approval for two upcoming events relevant to Engineering. First is the AI Systems & Robotics Congress in Berlin, 14.10.2026 to 16.10.2026, which I plan to attend on-site with Daniel Weber, so we would need travel arrangements. I’d also like to join the Cloud Infrastructure Strategy Forum in Singapore from 08.01.2027 to 10.01.2027, but that one is online and just for me, so no travel needed.\n\nPlease let me know if you need anything else from my side.\n\nBest,\nAmina Okafor",
@@ -80,6 +80,27 @@
             "virtual_attendance": false,
             "needs_travel": true,
             "participants_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: peopleops@silverpineworks.com\nFrom: mateo.alvarez@silverpineworks.com\nSubject: Request for online attendance approval\n\nHello,\n\nI’m writing to request approval for the Workforce Culture & Talent Summit in Amsterdam, running from 28.09.2026 to 30.09.2026. This would be online attendance only, with no travel needed, for two of us from Human Resources.\n\nIt looks closely aligned with a few initiatives we’re already working on, so it would be helpful to join. If approved, I can coordinate the registration right away.\n\nBest regards,\nMateo Alvarez",
+      "groundTruth": {
+        "employee": {
+          "senderName": "Mateo Alvarez",
+          "department": "Human Resources",
+          "senderEmail": "mateo.alvarez@silverpineworks.com"
+        },
+        "summits": [
+          {
+            "summit_name": "Workforce Culture & Talent Summit",
+            "summit_city": "Amsterdam",
+            "summit_start_date": "28.09.2026",
+            "summit_end_date": "30.09.2026",
+            "virtual_attendance": true,
+            "needs_travel": false,
+            "participants_count": 2
           }
         ]
       }

@@ -1,7 +1,7 @@
 {
   "scenario": "visitor_access_notification",
   "run_name": "D5",
-  "total_cases": 71,
+  "total_cases": 70,
   "cases": [
     {
       "emailText": "To: reception@northquayanalytics.com\nFrom: aisha.khan@northquayanalytics.com\nSubject: Visitor in on 05/07 - Hiro Tanaka\n\nHi reception,\n\nPlease expect Hiro Tanaka on 05.07.2026, arriving for a 09:00 to 11:30 visit. He’ll be using a passport ending 4821 for check-in. Just flagging this ahead of time so there’s no hold-up at the desk when he gets in.\n\nImportant bit: he will need to be escorted for the visit. Access is only for Reception and Conference Room A, and both of those are on an escorted basis. I’ll escort him myself after he signs in, so if he comes a few mins early that’s fine, I can come down.\n\nCould you please issue whatever temporary visitor pass is standard and note that he should not proceed unaccompanied beyond reception.\n\nThanks,\nAisha Khan",
@@ -1826,53 +1826,6 @@
                 {
                   "area": "Meeting Room 5C",
                   "mode": "unescorted"
-                }
-              ]
-            }
-          }
-        }
-      }
-    },
-    {
-      "emailText": "To: security@glacierbaymotors.com\nFrom: tariq.rahman@glacierbaymotors.com\nSubject: Re: Sofia Rossi visit 21.07\n\nSofia Rossi | 21.07.2026 | 13:30-17:00 | id card ending 3612\nPlease badge her in at Reception only; from there she will need to be escorted for the full visit.\nAssembly Floor Viewing Deck - escorted access only\nConference Room D - escorted access only\nEscort on record: Tariq Rahman, I'll pick her up. yeah sorry sending this a bit rough.\n\nBest,\nTariq Rahman",
-      "groundTruth": {
-        "sender": {
-          "name": "Tariq Rahman",
-          "email": "tariq.rahman@glacierbaymotors.com"
-        },
-        "visit": {
-          "who": {
-            "visitor": "Sofia Rossi",
-            "id": {
-              "type": "id_card",
-              "last4": "3612"
-            }
-          },
-          "details": {
-            "when": {
-              "date": "21.07.2026",
-              "time": {
-                "start": "13:30",
-                "end": "17:00"
-              }
-            },
-            "access": {
-              "escort": {
-                "required": true,
-                "name": "Tariq Rahman"
-              },
-              "areas": [
-                {
-                  "area": "Reception",
-                  "mode": "escorted"
-                },
-                {
-                  "area": "Assembly Floor Viewing Deck",
-                  "mode": "escorted"
-                },
-                {
-                  "area": "Conference Room D",
-                  "mode": "escorted"
                 }
               ]
             }

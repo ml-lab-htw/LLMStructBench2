@@ -1324,6 +1324,30 @@
       }
     },
     {
+      "emailText": "To: admin@silverpinesecurity.com\nFrom: Facilities Office <facilities@silverpinesecurity.com>\nSubject: Master Key Fob return extension\n\nHello,\n\nFor the Administration team at Silver Pine Security, we’re still waiting on 1 Master Key Fob checked out on 17.06.2026. Its original return date was 25.06.2026, so it does need to come back as soon as possible.\n\nWe’ve noted an extension through 18.07.2026, and no late fee is being charged at this time. Please leave the fob with reception or the facilities office before that date.\n\nThank you,\nFacilities Office\nSilver Pine Security",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "admin@silverpinesecurity.com",
+          "department": "Administration",
+          "company": "Silver Pine Security"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Master Key Fob",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "25.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "18.07.2026",
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
       "emailText": "To: mei.lin@redcanopydesign.com\nFrom: Studio Admin <studioadmin@redcanopydesign.com>\nSubject: Friendly reminder: borrowed kit due soon\n\nHi Mei,\n\nSending a quick reminder from Studio Admin for the Creative Technology team. We still have 1 Drawing Tablet checked out to you from 22.06.2026, due on 05.07.2026, and 1 Color Calibration Device checked out from 24.06.2026, due on 18.07.2026.\n\nPlease return them to the equipment shelf at reception once you're done, or by each listed due date.\n\nThanks,\nStudio Admin\nRed Canopy Design",
       "groundTruth": {
         "sentTo": {
@@ -1447,30 +1471,6 @@
         "pendingLateFees": true,
         "feeAmount": 154.75,
         "feeDueDate": "21.07.2026"
-      }
-    },
-    {
-      "emailText": "To: nadia.elmansouri@brightshorehealth.com\nFrom: clinical.assets@brightshorehealth.com\nSubject: Reminder: ultrasound probe due on 11.07.2026\n\nHi Nadia,\n\nFor the Clinical Operations team at BrightShore Health, this is a reminder that the Portable Ultrasound Probe (1) checked out on 29.06.2026 is due back on 11.07.2026.\n\nPlease return it to the clinical equipment desk once your use is complete.\n\nBest regards,\nLeah Morgan\nEquipment Coordination\nBrightShore Health",
-      "groundTruth": {
-        "sentTo": {
-          "recipientName": "Nadia El Mansouri",
-          "recipientEmail": "nadia.elmansouri@brightshorehealth.com",
-          "department": "Clinical Operations",
-          "company": "BrightShore Health"
-        },
-        "borrowedItems": [
-          {
-            "itemName": "Portable Ultrasound Probe",
-            "quantity": 1,
-            "borrowedDate": "29.06.2026",
-            "expectedReturnDate": "11.07.2026"
-          }
-        ],
-        "isOverdue": false,
-        "newReturnDate": null,
-        "pendingLateFees": false,
-        "feeAmount": null,
-        "feeDueDate": null
       }
     },
     {

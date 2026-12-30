@@ -1,7 +1,7 @@
 {
   "scenario": "invoice_payment_request",
   "run_name": "D5",
-  "total_cases": 79,
+  "total_cases": 80,
   "cases": [
     {
       "emailText": "To: ap@aureliaproperty.com\nFrom: emma.clarke@northspanfacilities.com\nSubject: Chasing NSF-2606-184 and related invoices\n\nHello AP team,\n\nQuick follow-up on two open items for Aurelia Property Holdings. One is now overdue and needs clearing, the other is still open on normal terms.\n\nInvoice NSF-2606-184, PO PO-78431, issued 04.05.2026, due 17.06.2026, status unpaid, outstanding EUR 1662.00 — yes, this one is overdue. Lines were: HVAC maintenance - June service visit, qty 2 at EUR 420.00, line total EUR 840.00; Replacement air filters, qty 8 at EUR 32.5, line total EUR 260.00; Emergency call-out labor, qty 1 at EUR 285.00, line total EUR 285.00. Net EUR 1385.00, VAT standard at 20%, VAT EUR 277.00, gross EUR 1662.00. A late fee applies already: EUR 48.5, payable on 20.07.2026.\n\nInvoice NSF-2606-201, issued 13.06.2026, due 05.07.2026, status unpaid, outstanding EUR 828.00. Line: Electrical inspection of common areas, qty 1 at EUR 690.00, line total EUR 690.00. Net EUR 690.00, VAT standard at 20%, VAT EUR 138.00, gross EUR 828.00.\n\nPlease remit by bank transfer to Account Holder: NorthSpan Facilities Group, Bank: Barclays, IBAN: GB12BARC20201544321098, BIC: BARCGB22. If payment has crossed already, just ignore this nudge.\n\nEmma Clarke\nAccounts Receivable\nNorthSpan Facilities Group",
@@ -4726,6 +4726,85 @@
             "paymentStatus": "partially_paid",
             "amountOutstanding": 940,
             "isOverdue": true,
+            "lateFeeApplies": false,
+            "lateFeeAmount": null,
+            "lateFeeDueDate": null
+          }
+        ]
+      }
+    },
+    {
+      "emailText": "To: ap@grandpierhospitality.com\nFrom: claire.lefebvre@maplehallevents.com\nSubject: FW: MHE-66042 and other open invoice\n\nHello AP team,\n\nI’m sending this over because there are multiple open balances for Grand Pier Hospitality and one of them has already gone past due.\n\nInvoice MHE-66042\nIssued: 02.05.2026\nDue: 31.05.2026\nPO: GPH-PO-501\nStatus: unpaid\nThis one is overdue, and the amount outstanding is GBP 3108.\nItems:\n- Venue rental - breakout hall, qty 1, unit price GBP 1950, line total GBP 1950\n- AV technician support, qty 2, unit price GBP 320, line total GBP 640\nTotals: net GBP 2590, standard VAT 20%, VAT GBP 518, gross GBP 3108.\nA late fee applies already: GBP 72.4, payable on 11.07.2026.\n\nInvoice MHE-66091\nIssued: 28.06.2026\nDue: 22.07.2026\nStatus: unpaid\nAmount outstanding: GBP 422.4\nItem:\n- Event staffing - ushers, qty 4, unit price GBP 88, line total GBP 352\nTotals: net GBP 352, standard VAT 20%, VAT GBP 70.4, gross GBP 422.4.\n\nPayment method on our side is through the portal only:\nhttps://portal.maplehallevents.com/pay\n\nIf your team needs matching copies sent again, I can resend them. Sorry for the extra chase.\n\nClaire\nReceivables desk\nMaple Hall Event Services",
+      "groundTruth": {
+        "vendor": {
+          "vendorName": "Maple Hall Event Services",
+          "vendorEmail": "claire.lefebvre@maplehallevents.com"
+        },
+        "customer": {
+          "customerCompany": "Grand Pier Hospitality",
+          "recipientName": null,
+          "recipientEmail": "ap@grandpierhospitality.com"
+        },
+        "paymentDetails": {
+          "paymentMethod": "payment_portal",
+          "bankDetails": null,
+          "paymentPortalUrl": "https://portal.maplehallevents.com/pay"
+        },
+        "invoices": [
+          {
+            "invoiceNumber": "MHE-66042",
+            "poNumber": "GPH-PO-501",
+            "invoiceDate": "02.05.2026",
+            "dueDate": "31.05.2026",
+            "currency": "GBP",
+            "lineItems": [
+              {
+                "description": "Venue rental - breakout hall",
+                "quantity": 1,
+                "unitPrice": 1950,
+                "lineTotal": 1950
+              },
+              {
+                "description": "AV technician support",
+                "quantity": 2,
+                "unitPrice": 320,
+                "lineTotal": 640
+              }
+            ],
+            "netAmount": 2590,
+            "vatTreatment": "standard",
+            "vatRate": 20,
+            "vatAmount": 518,
+            "grossAmount": 3108,
+            "paymentStatus": "unpaid",
+            "amountOutstanding": 3108,
+            "isOverdue": true,
+            "lateFeeApplies": true,
+            "lateFeeAmount": 72.4,
+            "lateFeeDueDate": "11.07.2026"
+          },
+          {
+            "invoiceNumber": "MHE-66091",
+            "poNumber": null,
+            "invoiceDate": "28.06.2026",
+            "dueDate": "22.07.2026",
+            "currency": "GBP",
+            "lineItems": [
+              {
+                "description": "Event staffing - ushers",
+                "quantity": 4,
+                "unitPrice": 88,
+                "lineTotal": 352
+              }
+            ],
+            "netAmount": 352,
+            "vatTreatment": "standard",
+            "vatRate": 20,
+            "vatAmount": 70.4,
+            "grossAmount": 422.4,
+            "paymentStatus": "unpaid",
+            "amountOutstanding": 422.4,
+            "isOverdue": false,
             "lateFeeApplies": false,
             "lateFeeAmount": null,
             "lateFeeDueDate": null

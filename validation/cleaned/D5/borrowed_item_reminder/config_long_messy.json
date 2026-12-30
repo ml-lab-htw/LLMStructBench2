@@ -1,7 +1,7 @@
 {
   "scenario": "borrowed_item_reminder",
   "run_name": "D5",
-  "total_cases": 79,
+  "total_cases": 80,
   "cases": [
     {
       "emailText": "To: amina.diallo@lumenforge.ai\nFrom: tools.room@lumenforge.ai\nSubject: Re: thermal camera + calibration kit still out\n\nHi Amina,\n\nTrying to close the loop on a couple of Field Engineering items that are still checked out under your name at LumenForge Robotics.\n\nWhat I have here is:\n- 1 Thermal Imaging Camera, checked out on 18.06.2026, originally due back 03.07.2026\n- 1 Calibration Toolkit, checked out on 20.06.2026, originally due back 01.07.2026\n\nBoth are now outstanding past the original return dates. We noted the extension on our side, so the revised return deadline is 14.07.2026.\n\nAlso, there is a late charge attached to this checkout now: USD 86, payable by 17.07.2026. Admin will clear it once payment posts; if there’s something we missed and the gear was already dropped off, just send over a quick note and we’ll reconcile it. Happens.\n\nPlease return the camera and toolkit to the equipment room on the ground floor, or leave them with reception if you’re coming in after hours and they’ll log it for us in the morning. If either item is still needed for a live site job, let us know before end of day so we can update the record instead of chasing you again.\n\nSorry for the nag, but we’ve had a queue on thermal gear this week and another team is waiting on this unit.\n\nThanks,\nMarta\nEquipment Control\nLumenForge Robotics",
@@ -1318,6 +1318,30 @@
         ],
         "isOverdue": false,
         "newReturnDate": null,
+        "pendingLateFees": false,
+        "feeAmount": null,
+        "feeDueDate": null
+      }
+    },
+    {
+      "emailText": "To: admin@silverpinesecurity.com\nFrom: Facilities Control <facilities@silverpinesecurity.com>\nSubject: FW: Master key fob still outstanding\n\nHello,\n\nFollowing up from Facilities because the master access fob checked out by Administration is still not back with us.\n\nThe record shows:\n- 1 Master Key Fob, taken on 17.06.2026\n- original return date was 25.06.2026\n\nWe’ve put in an extension and the revised hand-back date is 18.07.2026. For now, no late charge is being added — please treat this as a courtesy extension so we can close it cleanly without dragging security access logs into it.\n\nPlease return the fob to the front desk or directly to Facilities Control before end of day on 18.07.2026. If it’s currently with another admin colleague, night supervisor, or site lead, just let us know who has physical possession of it. We mainly need the item back and the chain of custody clear; that sounds dramatic but it’s really just because master credentials are audited separately here at Silver Pine Security.\n\nOne more thing, if the fob is damaged, inactive, or not reading properly, don’t leave that out of the reply. Bring it back anyway and mention the issue. We’d rather know than keep guessing whether it’s missing, dead battery, or sitting in somebody’s drawer under a stack of visitor logs.\n\nPlease confirm once sent over.\n\nRegards,\nElaine\nFacilities Control\nSilver Pine Security",
+      "groundTruth": {
+        "sentTo": {
+          "recipientName": null,
+          "recipientEmail": "admin@silverpinesecurity.com",
+          "department": "Administration",
+          "company": "Silver Pine Security"
+        },
+        "borrowedItems": [
+          {
+            "itemName": "Master Key Fob",
+            "quantity": 1,
+            "borrowedDate": "17.06.2026",
+            "expectedReturnDate": "25.06.2026"
+          }
+        ],
+        "isOverdue": true,
+        "newReturnDate": "18.07.2026",
         "pendingLateFees": false,
         "feeAmount": null,
         "feeDueDate": null

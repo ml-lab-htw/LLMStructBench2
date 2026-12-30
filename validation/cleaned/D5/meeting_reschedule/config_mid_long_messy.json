@@ -1,7 +1,7 @@
 {
   "scenario": "meeting_reschedule",
   "run_name": "D5",
-  "total_cases": 81,
+  "total_cases": 82,
   "cases": [
     {
       "emailText": "To: finance@northforge.io\nFrom: aisha.khan@northforge.io\nSubject: Re: Q3 budget sync moved to 11:15 today\n\nHi Finance team,\n\nQuick heads-up from Product: I had to push our Q3 budget sync (Ref: MTG-482913) from 09.07.2026 at 10:00 to 09.07.2026 at 11:15. Noah is still on it with me, no other changes.\n\nThis is still a Zoom meeting, and the same link applies:\nhttps://northforge.zoom.us/j/8349201745\n\nPlease just respond on the updated invite when it hits your inbox. Sorry for the last-minute shuffle — my morning got a bit sideways.\n\nThanks,\nAisha Khan\nProduct\nNorthForge Labs",
@@ -1131,6 +1131,45 @@
         "zoomLink": "https://pinecrestadvisory.zoom.us/j/8123456709",
         "linkChanged": false,
         "recipientAction": "confirm_by_reply"
+      }
+    },
+    {
+      "emailText": "To: ryan.cooper@bluehollow.com\nFrom: sara.jafari@bluehollow.com\nSubject: Webinar planning sync - pushed back a bit\n\nHi Ryan,\n\nJust moving our Webinar planning sync later the same day. Instead of 06.07.2026 at 16:00, let’s do 06.07.2026 at 17:30.\n\nSame Zoom details, no other changes:\nhttps://bluehollow.zoom.us/j/8789012456\n\nMeeting ID: MTG-433870\n\nI figured this was easier than trying to squeeze it in between the Marketing review and the Sales pipeline call. BlueHollow calendar has been... not cute this week.\n\nNo action needed from you, I just wanted to make sure Ryan Cooper sees it before the reminder fires.\n\nBest,\nSara Jafari\nMarketing, BlueHollow",
+      "groundTruth": {
+        "sentFrom": {
+          "senderName": "Sara Jafari",
+          "senderEmail": "sara.jafari@bluehollow.com",
+          "department": "Marketing",
+          "company": "BlueHollow"
+        },
+        "sentTo": {
+          "recipientName": "Ryan Cooper",
+          "recipientEmail": "ryan.cooper@bluehollow.com",
+          "department": "Sales",
+          "company": "BlueHollow"
+        },
+        "meetingId": "MTG-433870",
+        "meetingTitle": "Webinar planning sync",
+        "attendees": [
+          "Sara Jafari",
+          "Ryan Cooper"
+        ],
+        "oldStart": {
+          "date": "06.07.2026",
+          "time": "16:00"
+        },
+        "isCancelled": false,
+        "newDateStatus": "confirmed",
+        "newStart": {
+          "date": "06.07.2026",
+          "time": "17:30"
+        },
+        "proposedStarts": [],
+        "isVirtual": true,
+        "physicalLocation": null,
+        "zoomLink": "https://bluehollow.zoom.us/j/8789012456",
+        "linkChanged": false,
+        "recipientAction": "none"
       }
     },
     {
