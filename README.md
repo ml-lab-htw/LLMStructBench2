@@ -16,7 +16,7 @@ This allows controlled experiments on information extraction from realistic but 
 
 ## Dataset
 
-The dataset is published at <https://huggingface.co/datasets/HTW-KI-Werkstatt/LlmStructBench2>. It holds 6,054 emails rendered from 610 ground-truth objects in 8 business scenarios. Each object is rendered in up to 10 variants, which combine 5 length tiers with 2 formatting conditions (clean and messy).
+The dataset is published at <https://huggingface.co/datasets/HTW-KI-Werkstatt/LlmStructBench2>. It holds 6,037 emails rendered from 610 ground-truth objects in 8 business scenarios. Each object is rendered in up to 10 variants, which combine 5 length tiers with 2 formatting conditions (clean and messy).
 
 ```python
 import json
@@ -88,9 +88,10 @@ LLMStructBench2/
 ├── validation/
 │   ├── configurations/
 │   │   ├── config.json            (field types per use case)
-│   │   └── boolean_semantics.toml (meaning of every boolean field)
+│   │   ├── boolean_semantics.toml (meaning of every boolean field)
+│   │   └── enum_semantics.toml    (meaning of every enum field and of its values)
 │   ├── template/              (prompts of the LLM validator)
-│   ├── utils/                 (rule-based validator, LLM validator, Ollama client)
+│   ├── utils/                 (rule-based validator, LLM validator, client of the LLM service)
 │   ├── reports/
 │   ├── cleaned/
 │   ├── main.py
@@ -103,6 +104,10 @@ LLMStructBench2/
 │   ├── tables/
 │   ├── requirements.txt
 │   └── README.md
+│
+├── dataset-exporter/
+│   ├── template/              (dataset card of the Hugging Face repository)
+│   └── main.py
 │
 ├── .env.example
 ├── requirements.txt
@@ -133,7 +138,7 @@ LLMStructBench2 requires Python and the dependencies listed in `requirements.txt
 The pipeline uses two model backends:
 
 - **OpenAI API** for generating ground-truth JSON objects and emails. An API key must be provided through an `.env` file. The model (`gpt-5.4`) is set in `gt-generator/utils/openAI_api.py` and `json-to-mail-generator/utils/openAI_api.py`.
-- **Ollama** for the LLM part of the validation, with the model `gemma4:31b`. The host, the port, and the bearer token of the server are read from the `.env` file. Without them the validator uses a local Ollama server at `http://localhost:11434` and sends no authorization header.
+- **An OpenAI-compatible chat API** for the LLM part of the validation, with the model `qwen3.8-27b`. The released run used a LiteLLM service in front of vLLM at HTW Berlin, which is reachable only inside the HTW network. The address, the model, and the bearer token are read from the `.env` file, so any other OpenAI-compatible server that supports schema-constrained JSON output can be used instead.
 
 ### Installation
 
@@ -155,15 +160,16 @@ Create a `.env` file in the project root directory, for example by copying `.env
 ```env
 OPENAI_API_KEY=your_api_key_here
 RUN_NAME=D5
-OLLAMA_API_HOST=http://localhost
-OLLAMA_API_PORT=11434
-OLLAMA_API_KEY=
+LITE_LLM_API=your_llm_api_key_here
+LITE_LLM_BASE_URL=https://your-server.example.org/v1
+LITE_LLM_MODEL=qwen3.8-27b
 ```
 
 - **`OPENAI_API_KEY`** is the key for ground-truth and email generation.
 - **`RUN_NAME`** selects the dataset that all pipeline stages and the evaluation notebooks process.
-- **`OLLAMA_API_HOST`** and **`OLLAMA_API_PORT`** are the address of the Ollama server used by the validation.
-- **`OLLAMA_API_KEY`** is the bearer token of that server. Leave it empty for a server without authentication.
+- **`LITE_LLM_API`** is the bearer token of the LLM server used by the validation.
+- **`LITE_LLM_BASE_URL`** is the address of that server up to `/v1`. Without it the validator uses the HTW service of the released run.
+- **`LITE_LLM_MODEL`** is the model id on that server. Without it the validator uses `qwen3.8-27b`.
 
 The `.env` file is ignored by git, so keys and tokens stay out of the repository.
 
@@ -173,7 +179,8 @@ The `.env` file is ignored by git, so keys and tokens stay out of the repository
 - `jinja2` for prompt templating
 - `pyyaml` and `tomli` for configuration files (`tomli` is only needed below Python 3.11)
 - `python-dotenv` for loading environment variables
-- `requests` and `ftfy` for the Ollama client of the validation
+- `requests` and `ftfy` for the client of the LLM service of the validation
+- `jsonschema` for the schema check of the dataset exporter
 
 The dataset quality evaluation has additional, heavier dependencies, which are listed in `dataset-eval/requirements.txt`.
 
@@ -283,7 +290,14 @@ cd ../validation
 python3 main.py
 ```
 
-`validation/main.py` sets the Ollama model (`ollama_model`) and the reference date `BASE_DATE`, which must match `base_date` in `gt-generator/configurations/general.yaml`.
+`validation/main.py` sets the reference date `BASE_DATE`, which must match `base_date` in `gt-generator/configurations/general.yaml`. Its options select what is validated and how:
+
+- `--run` selects the generator output under `json-to-mail-generator/output/<run>`. Without it the validator uses `RUN_NAME`.
+- `--tag` names the report files, so that a second validation run of the same emails does not overwrite the first. Without it the reports carry the run name.
+- `--workers` sets how many cases are validated in parallel (default 5).
+- `--scenarios`, `--flavours`, and `--max-cases` restrict the run for tests, and `--model` overrides the model id.
+
+An interrupted run continues where it stopped when it is started again with the same options. The verdicts of every finished case are kept in `validation/reports/cache/<tag>/` and reused as long as the model, the prompts, the configuration, and the validator code stay the same.
 
 The validator reads generated emails from:
 
@@ -306,7 +320,7 @@ validation/reports/
 └── D5_decisions.json      (every decision of the LLM validator with its reason)
 ```
 
-The validation works in two steps. Rule-based matching first searches every value of the ground truth in the email, in all the forms the value may take in text. The values the rules cannot match, and all boolean values, are then judged by the LLM validator. A case fails when at least one of its values is rejected.
+The validation works in two steps. Rule-based matching first searches every value of the ground truth in the email, in all the forms the value may take in text. The values the rules cannot match, and all boolean and enum values, are then judged by the LLM validator. Booleans and enums are judged without showing the expected value to the model. The model reports the state of a boolean condition or names the enum value that the email states, and the code compares that answer with the ground truth. A case fails when at least one of its values is rejected.
 
 ### 4. Clean the Dataset
 
@@ -314,7 +328,7 @@ The validation works in two steps. Rule-based matching first searches every valu
 python3 clean.py
 ```
 
-The cleaner reads the failed cases of the validation run and writes a cleaned copy of the dataset to:
+The cleaner reads the failed cases of the validation run and writes a cleaned copy of the dataset to the folder of the run, or of the tag given with `--tag`:
 
 ```text
 validation/cleaned/<run_name>/<use_case>/config_*.json
@@ -328,11 +342,11 @@ The constant `MODE` in `validation/clean.py` selects how failed cases are handle
 
 Independently of the mode, cleaning replaces control characters in the email text by the intended characters. The generator model sometimes writes a broken escape for a typographic character in its JSON answer, for example `\u0019` where `\u2019` was meant, and the JSON parser turns such an escape into a control character. The rules in `validation/utils/text_repair.py` put the apostrophe, dash, quotation mark, or accented letter back and never touch the ground truth. The email generator applies the same rules to every new run, so the repair in the cleaning step only matters for runs that were generated before.
 
-The generated emails under `json-to-mail-generator/output/` are never modified. The manifest lists every removed case, every nulled field, and every text repair. For the run `D5`, cleaning removed 46 of 6,100 emails, nulled 25 fields, and repaired the text of 62 emails, which leaves the 6,054 emails of the released dataset.
+The generated emails under `json-to-mail-generator/output/` are never modified. The manifest lists every removed case, every nulled field, and every text repair. For the run `D5`, cleaning removed 63 of 6,100 emails, nulled 25 fields, and repaired the text of 63 emails, which leaves the 6,037 emails of the released dataset.
 
 ### 5. Publish the Dataset
 
-The cleaned run is published as the Hugging Face dataset [HTW-KI-Werkstatt/LlmStructBench2](https://huggingface.co/datasets/HTW-KI-Werkstatt/LlmStructBench2), with one JSONL file per scenario and the schema of one ground-truth object per scenario. The folder `dataset/` is ignored by this repository because it is the local checkout of that Hugging Face repository.
+The cleaned run is published as the Hugging Face dataset [HTW-KI-Werkstatt/LlmStructBench2](https://huggingface.co/datasets/HTW-KI-Werkstatt/LlmStructBench2), with one JSONL file per scenario and the schema of one ground-truth object per scenario. `python3 dataset-exporter/main.py --code-url https://github.com/ml-lab-htw/LLMStructBench2` writes the cleaned run into the folder `dataset/`, together with the dataset card and the license of the data. The exporter checks every ground truth against its schema and aborts when the renderings of one object disagree. The folder `dataset/` is ignored by this repository because it is the local checkout of that Hugging Face repository.
 
 ### Dataset Quality Evaluation
 
@@ -410,14 +424,16 @@ Important files and directories:
 ```text
 validation/configurations/config.json
 validation/configurations/boolean_semantics.toml
+validation/configurations/enum_semantics.toml
 validation/template/
 ```
 
 - **`config.json`** assigns a type to the fields of each use case (`name`, `mail`, `date`, `time`, `price`, `number`, `count`, `currency`, `iban`, `enum`, `boolean`). The type selects the matching rules. Fields without a type are matched as plain text.
 - **`boolean_semantics.toml`** describes the meaning of every boolean field for the LLM validator.
+- **`enum_semantics.toml`** describes the meaning of every enum field and of each of its values for the LLM validator.
 - **`template/`** contains the prompts of the LLM validator.
 
-The validator checks generated emails against the corresponding ground-truth data. Validation is scenario-specific because each use case has different fields, optional values, and logical dependencies. Before a run starts, the validator compares `config.json` with the schemas in `gt-generator/schemas/` and aborts when they do not match.
+The validator checks generated emails against the corresponding ground-truth data. Validation is scenario-specific because each use case has different fields, optional values, and logical dependencies. Before a run starts, the validator compares `config.json` and `enum_semantics.toml` with the schemas in `gt-generator/schemas/` and aborts when they do not match.
 
 Typical checks include:
 
@@ -617,7 +633,7 @@ All stages read the run name from `RUN_NAME` in the `.env` file of the project r
 
 ### Validation Cannot Reach the Model
 
-The LLM validator sends its requests to the Ollama server configured in the `.env` file. If the requests fail, check `OLLAMA_API_HOST`, `OLLAMA_API_PORT`, and `OLLAMA_API_KEY` there, and that the model named in `validation/main.py` is available on the server. A value whose LLM call failed is reported as inconclusive and treated as rejected.
+The LLM validator sends its requests to the server configured in the `.env` file and checks at the start that the server answers. If the requests fail, check `LITE_LLM_BASE_URL`, `LITE_LLM_MODEL`, and `LITE_LLM_API` there, and that the model is available on the server. A value whose LLM call failed is reported as inconclusive and treated as rejected.
 
 ### Generated Emails Miss Required Values
 
