@@ -1,7 +1,8 @@
 """Load the sanitized dataset into a per-case DataFrame plus schema and audit data.
 
 The dataset evaluated here is the validation pipeline output under
-``validation/cleaned/<level>/<scenario>/<flavour>.json``. Each flavour file holds
+``validation/cleaned/<tag>/<scenario>/<flavour>.json``, where the tag names the
+validation run of a level (``constants.VALIDATION_TAGS``). Each flavour file holds
 ``{scenario, run_name, total_cases, cases: [{emailText, groundTruth}]}``.
 
 While ``validation/cleaned`` is still being generated the loader falls back to the
@@ -108,6 +109,23 @@ def _restore_leaves(gt, edits):
     return gt
 
 
+def _level_dirs(root, label, levels=None):
+    """(level, directory) pairs under a source root.
+
+    The cleaned dataset holds one directory per validation run, named by its tag
+    (``C.validation_tag``), the generator output one directory per level. Rows are
+    labelled with the level in both cases.
+    """
+    present = {d for d in os.listdir(root) if os.path.isdir(os.path.join(root, d))}
+    if label == "cleaned":
+        wanted = levels if levels is not None else [lv for lv in C.LEVELS if C.validation_tag(lv) in present]
+        pairs = [(lv, C.validation_tag(lv)) for lv in wanted]
+    else:
+        wanted = levels if levels is not None else sorted(present)
+        pairs = [(lv, lv) for lv in wanted]
+    return [(lv, d) for lv, d in pairs if d in present]
+
+
 def load_dataset(levels=None, source_root=None):
     """Read every flavour file into one row per email.
 
@@ -121,13 +139,9 @@ def load_dataset(levels=None, source_root=None):
         raise FileNotFoundError(f"Dataset source not found: {root}")
 
     rows = []
-    level_dirs = sorted(
-        d for d in os.listdir(root)
-        if os.path.isdir(os.path.join(root, d)) and (levels is None or d in levels)
-    )
-    for level in level_dirs:
-        repairs = _repair_index(root, level)
-        for path in sorted(glob(os.path.join(root, level, "*", "*.json"))):
+    for level, run_dir in _level_dirs(root, label, levels):
+        repairs = _repair_index(root, run_dir)
+        for path in sorted(glob(os.path.join(root, run_dir, "*", "*.json"))):
             base = os.path.basename(path)
             if base.startswith("_"):
                 continue  # skip manifests and other underscore-prefixed files
@@ -196,8 +210,8 @@ def load_validation_config():
 
 
 def load_clean_manifest(level):
-    """The cleaning manifest for a level, or None if cleaning has not run yet."""
-    path = os.path.join(C.CLEANED_ROOT, level, "_clean_manifest.json")
+    """The cleaning manifest of the validation run of a level, or None if cleaning has not run yet."""
+    path = os.path.join(C.CLEANED_ROOT, C.validation_tag(level), "_clean_manifest.json")
     if not os.path.isfile(path):
         return None
     with open(path, "r", encoding="utf-8") as fh:
@@ -205,8 +219,8 @@ def load_clean_manifest(level):
 
 
 def load_failed_cases(level):
-    """The failed-case audit log for a level, or None if not present."""
-    path = os.path.join(C.REPORTS_DIR, f"{level}_failed_cases.json")
+    """The failed-case audit log of the validation run of a level, or None if not present."""
+    path = os.path.join(C.REPORTS_DIR, f"{C.validation_tag(level)}_failed_cases.json")
     if not os.path.isfile(path):
         return None
     with open(path, "r", encoding="utf-8") as fh:
@@ -214,8 +228,8 @@ def load_failed_cases(level):
 
 
 def load_decisions(level):
-    """The decision log of the model stage for a level, or None if not present."""
-    path = os.path.join(C.REPORTS_DIR, f"{level}_decisions.json")
+    """The decision log of the model stage of the validation run of a level, or None if not present."""
+    path = os.path.join(C.REPORTS_DIR, f"{C.validation_tag(level)}_decisions.json")
     if not os.path.isfile(path):
         return None
     with open(path, "r", encoding="utf-8") as fh:
@@ -224,10 +238,7 @@ def load_decisions(level):
 
 def available_levels(source_root=None):
     """Levels present under the resolved dataset source."""
-    root, _ = resolve_source_root(source_root)
+    root, label = resolve_source_root(source_root)
     if not os.path.isdir(root):
         return []
-    return sorted(
-        d for d in os.listdir(root)
-        if os.path.isdir(os.path.join(root, d))
-    )
+    return [lv for lv, _ in _level_dirs(root, label)]

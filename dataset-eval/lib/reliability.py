@@ -6,10 +6,10 @@ the email fails to express its object. The validation pipeline checks every case
 removes or repairs an email that fails. This module reads the audit artifacts the
 pipeline writes and reports the share of cases it acted on. It also runs a negative
 control of the rule stage, which measures how often the rules accept a value that
-the email was not written from.
+the email was not written from, the provoked mismatches.
 
-    validation/cleaned/<level>/_clean_manifest.json   what was removed or nulled
-    validation/reports/<level>_failed_cases.json      every rejected element
+    validation/cleaned/<tag>/_clean_manifest.json     what was removed or nulled
+    validation/reports/<tag>_failed_cases.json        every rejected element
 
 Both functions accept the already-loaded JSON (see loader.load_clean_manifest and
 loader.load_failed_cases) and tolerate None when the pipeline has not run yet.
@@ -18,6 +18,7 @@ loader.load_failed_cases) and tolerate None when the pipeline has not run yet.
 import importlib.util
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -189,6 +190,9 @@ def stage_shares(decisions, n_values):
     false_boolean_evidence_only_share is the share of the Booleans with the expected
     value false that the evidence pass accepted on its own, because it found no
     asserting language, so that the state judge was never called for them.
+    enum_first_match_share is the share of the enums for which the first blind read
+    of the enum judge named the expected value, and enum_rejected counts the enums
+    that the judge still did not confirm after its recovery read.
     """
     if not decisions or not n_values:
         return None
@@ -196,6 +200,8 @@ def stage_shares(decisions, n_values):
     booleans = [r for r in rows if r.get("type") == "boolean"]
     expected_false = [r for r in booleans if r.get("value") is False]
     evidence_only = [r for r in expected_false if r.get("accepted") and not r.get("evidence_found")]
+    enums = [r for r in rows if r.get("type") == "enum"]
+    enum_first_match = [r for r in enums if str(r.get("enum_first_choice")) == str(r.get("value")).strip()]
     return {
         "values": int(n_values),
         "model_decided": len(rows),
@@ -205,13 +211,18 @@ def stage_shares(decisions, n_values):
         "false_booleans": len(expected_false),
         "false_boolean_evidence_only": len(evidence_only),
         "false_boolean_evidence_only_share": len(evidence_only) / len(expected_false) if expected_false else 0.0,
+        "enums": len(enums),
+        "enum_first_match": len(enum_first_match),
+        "enum_first_match_share": len(enum_first_match) / len(enums) if enums else 0.0,
+        "enum_rejected": sum(1 for r in enums if not r.get("accepted")),
     }
 
 
-# Value types of the validation config in the order of their priority. Booleans are left
-# out, because the rule stage never matches a Boolean.
+# Value types that the rule stage decides, in the order of their priority. Booleans and
+# enums are left out, because the validator passes them to the model without any rule
+# (MODEL_DECIDED_TYPES of the validation handler).
 RULE_TYPES = ["name", "mail", "date", "time", "price", "number", "count",
-              "currency", "iban", "enum", "text"]
+              "currency", "iban", "text"]
 
 
 def _rule_validator_class():
@@ -242,6 +253,79 @@ def _scalar_values(node, out):
     return out
 
 
+def _field_values(node, out, field=None):
+    """Map every field name to the non-null scalar values it holds in ``node``.
+
+    A scalar item of an array belongs to the field of its array, as in the
+    validator, so ``attendees`` collects the names of all attendees.
+    """
+    if isinstance(node, dict):
+        for k, v in node.items():
+            _field_values(v, out, str(k))
+    elif isinstance(node, list):
+        for v in node:
+            _field_values(v, out, field)
+    elif node is not None and field is not None:
+        out.setdefault(field, []).append(node)
+    return out
+
+
+def _words(value):
+    """The lower-case words of a value, split at every character that is not a letter or digit."""
+    return {w for w in re.split(r"[\W_]+", str(value).lower()) if w}
+
+
+# Value types whose values are words, for which a shared word already counts as an
+# overlap. For the other types, such as dates or prices, a shared digit group is
+# common and harmless, so only an equal value counts.
+WORD_TYPES = {"text"}
+
+
+def _overlaps(candidate, value_type, own_values, own_field_values):
+    """Whether a candidate value overlaps the own target of an email.
+
+    A candidate overlaps when it equals any value of the own target, compared without
+    regard to case. For a text field it also overlaps when it shares a word with a
+    value that the own target holds in the same field. Such a value could be stated in
+    the email without being wrong, so it cannot serve as a provoked mismatch.
+    """
+    if json.dumps(candidate, ensure_ascii=False).lower() in own_values:
+        return True
+    if value_type in WORD_TYPES:
+        own_words = set().union(*(_words(v) for v in own_field_values)) if own_field_values else set()
+        if _words(candidate) & own_words:
+            return True
+    return False
+
+
+def _mismatch_target(node, handler, pools, own_values, own_fields, rng, dropped, field=None):
+    """A copy of ``node`` in which every non-null value that the rules decide is replaced.
+
+    Each value is replaced by a value drawn at random from ``pools[field]``, the values
+    that the same field takes in the objects of the scenario, among those that do not
+    overlap the own target. A value without such a candidate becomes ``None`` and is
+    counted in ``dropped``. Values of the types that the validator passes to the model
+    stay as they are.
+    """
+    if isinstance(node, dict):
+        return {k: _mismatch_target(v, handler, pools, own_values, own_fields, rng, dropped, str(k))
+                for k, v in node.items()}
+    if isinstance(node, list):
+        return [_mismatch_target(v, handler, pools, own_values, own_fields, rng, dropped, field) for v in node]
+    if node is None or isinstance(node, bool) or field is None:
+        return node
+    value_type = handler.get_key_type(field)
+    if value_type not in RULE_TYPES:
+        return node
+    own_field_values = own_fields.get(field, [])
+    candidates = [c for c in pools.get(field, [])
+                  if not _overlaps(c, value_type, own_values, own_field_values)]
+    if not candidates:
+        dropped[value_type] = dropped.get(value_type, 0) + 1
+        return None
+    return candidates[int(rng.integers(len(candidates)))]
+
+
 def negative_control(df, validation_config, seed=0):
     """Positive and negative control of the rule stage, per value type.
 
@@ -249,35 +333,47 @@ def negative_control(df, validation_config, seed=0):
     field-type map of the validator. Every email is checked twice with the rule stage
     of the pipeline.
 
-    The positive control checks the email against its own target. ``own_matched``
-    counts the non-null, non-Boolean values of the target that the rules match in
-    the email. The remaining values are the ones the pipeline passes to the model.
+    Only the value types of ``RULE_TYPES`` are counted. Booleans and enums are left
+    out, because the validator passes them to the model without any rule.
 
-    The negative control checks the same email against the target of another object
-    of its scenario, drawn at random with ``seed``. A value of that object is foreign
-    when it does not occur among the values of the own target of the email, compared
-    without regard to case. The email was not written from a foreign value, so the
-    rules should not match it. ``foreign_accepted`` counts the foreign values that
-    the rules match nevertheless. A foreign value can occur in an email by
-    coincidence, for example a common department name or a round clock time, so the
-    accepted share is an upper bound of the false acceptance rate of the rules.
+    The positive control checks the email against its own target. ``own_matched``
+    counts the non-null values of the target that the rules match in the email, the
+    true positives of the rules. The remaining values are the ones the pipeline passes
+    to the model.
+
+    The negative control checks the same email against a mismatch target. It keeps
+    the structure of the own target and replaces every counted value by a provoked
+    mismatch, a value drawn at random with ``seed`` from the values that the same
+    field takes in the other objects of the scenario. Only candidates that do not overlap the own target are
+    drawn (see ``_overlaps``), so the email was not written from any value of the
+    mismatch target, and the rules should match none of them. ``mismatch_accepted``
+    counts the mismatches that the rules match nevertheless, the false positives of
+    the rules. A mismatch can occur in an email by coincidence, for example a common
+    department name or a round clock time, so the accepted share is an upper bound of
+    the false acceptance rate of the rules. A value for which no candidate exists is
+    left out and counted in ``n_no_mismatch``.
 
     Returns one row per value type with n_own, own_matched, own_matched_share,
-    n_foreign, foreign_accepted, and foreign_accepted_share, in the order of
-    ``RULE_TYPES``.
+    n_mismatch, mismatch_accepted, mismatch_accepted_share, and n_no_mismatch, in the
+    order of ``RULE_TYPES``.
     """
     handler_cls = _rule_validator_class()
+    model_decided = set(getattr(handler_cls, "MODEL_DECIDED_TYPES", {"boolean"}))
+    if model_decided & set(RULE_TYPES):
+        raise ValueError(f"RULE_TYPES holds types the validator passes to the model: {model_decided & set(RULE_TYPES)}")
     rng = np.random.default_rng(seed)
-    counts = {t: {"n_own": 0, "own_matched": 0, "n_foreign": 0, "foreign_accepted": 0} for t in RULE_TYPES}
+    counts = {t: {"n_own": 0, "own_matched": 0, "n_mismatch": 0, "mismatch_accepted": 0}
+              for t in RULE_TYPES}
+    dropped = {}
 
     def checked_leaves(handler, target, email):
-        """(type, value, matched) of every non-null, non-Boolean leaf of ``target``."""
+        """(type, value, matched) of every non-null leaf of ``target`` that the rules decide."""
         handler.validate_recursive(target, email, mask_output=False)
         missing = {m.key for m in handler.missing_elements}
         leaves = []
         handler._collect_leaves(target, leaves)
         return [(t, v, key not in missing) for key, v, t, _ in leaves
-                if v is not None and t != "boolean"]
+                if v is not None and t in counts]
 
     order = df.sort_values(["scenario", "flavour", "case_idx"])
     for scenario, group in order.groupby("scenario", sort=True, observed=True):
@@ -285,23 +381,24 @@ def negative_control(df, validation_config, seed=0):
         objects = {}
         for key, gt in zip(group["object_key"], group["ground_truth"]):
             objects.setdefault(key, gt)
-        keys = sorted(objects)
-        for key, gt, email in zip(group["object_key"], group["ground_truth"], group["email_text"]):
+        pools = {}
+        for gt in objects.values():
+            for field, values in _field_values(gt, {}).items():
+                pools.setdefault(field, set()).update(json.dumps(v, ensure_ascii=False) for v in values)
+        pools = {f: [json.loads(v) for v in sorted(vs)] for f, vs in pools.items()}
+        for gt, email in zip(group["ground_truth"], group["email_text"]):
             for t, _, matched in checked_leaves(handler, gt, email):
                 counts[t]["n_own"] += 1
                 counts[t]["own_matched"] += int(matched)
-            donor = keys[int(rng.integers(len(keys) - 1))]
-            if donor == key:
-                donor = keys[-1]
-            own_values = _scalar_values(gt, set())
-            for t, v, matched in checked_leaves(handler, objects[donor], email):
-                if json.dumps(v, ensure_ascii=False).lower() in own_values:
-                    continue
-                counts[t]["n_foreign"] += 1
-                counts[t]["foreign_accepted"] += int(matched)
+            mismatch = _mismatch_target(gt, handler, pools, _scalar_values(gt, set()),
+                                        _field_values(gt, {}), rng, dropped)
+            for t, _, matched in checked_leaves(handler, mismatch, email):
+                counts[t]["n_mismatch"] += 1
+                counts[t]["mismatch_accepted"] += int(matched)
 
     frame = pd.DataFrame.from_dict(counts, orient="index").rename_axis("type").reset_index()
-    frame = frame[frame["n_own"] + frame["n_foreign"] > 0].reset_index(drop=True)
+    frame["n_no_mismatch"] = frame["type"].map(dropped).fillna(0).astype(int)
+    frame = frame[frame["n_own"] + frame["n_mismatch"] > 0].reset_index(drop=True)
     frame["own_matched_share"] = frame["own_matched"] / frame["n_own"].where(frame["n_own"] > 0)
-    frame["foreign_accepted_share"] = frame["foreign_accepted"] / frame["n_foreign"].where(frame["n_foreign"] > 0)
+    frame["mismatch_accepted_share"] = frame["mismatch_accepted"] / frame["n_mismatch"].where(frame["n_mismatch"] > 0)
     return frame

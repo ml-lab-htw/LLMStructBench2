@@ -22,6 +22,12 @@ being generated the loader falls back to the generator output under
 `json-to-mail-generator/output/<level>/`, which has the identical shape. Set
 `DQ_SOURCE_ROOT` to force a specific root.
 
+A validation run that was written under its own tag (`--tag` of `validation/main.py`
+and `validation/clean.py`) is read by setting `DQ_TAG` to that tag, or by assigning
+the tag to its level in `VALIDATION_TAGS` of `lib/constants.py`. The cleaned dataset
+and the reports are then read from `validation/cleaned/<tag>/` and
+`validation/reports/<tag>_*.json`.
+
 Label-reliability reads `validation/cleaned/<level>/_clean_manifest.json` (and, for
 the supplementary error breakdown, `validation/reports/<level>_failed_cases.json`).
 It reports two quantities, the share of cases the pipeline

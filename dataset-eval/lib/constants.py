@@ -23,6 +23,8 @@ VALIDATION_RULES = os.path.join(REPO_ROOT, "validation", "utils", "validation_ha
 # Environment overrides let a notebook point at live data without editing code.
 # DQ_SOURCE_ROOT overrides where the per-case dataset is read from.
 SOURCE_ROOT_ENV = "DQ_SOURCE_ROOT"
+# DQ_TAG overrides which validation run of a level is read (see VALIDATION_TAGS).
+VALIDATION_TAG_ENV = "DQ_TAG"
 
 # The dataset level to report on is the run name of the pipeline, RUN_NAME in the
 # .env file of the project root. DQ_LEVEL overrides it for the evaluation only.
@@ -48,6 +50,17 @@ SCENARIOS = [
 # Released dataset versions. The loader auto-discovers whichever levels are
 # present on disk.
 LEVELS = ["D2", "D3", "D5"]
+
+# Validation run that belongs to each level. The cleaned dataset lives under
+# validation/cleaned/<tag> and the reports under validation/reports/<tag>_*.json,
+# so several validation runs of the same generated level can sit side by side.
+# A level without an entry uses its own name as tag, as the released run D5 does.
+VALIDATION_TAGS = {}
+
+
+def validation_tag(level):
+    """The validation run tag for a level, DQ_TAG first, then VALIDATION_TAGS."""
+    return os.environ.get(VALIDATION_TAG_ENV) or VALIDATION_TAGS.get(level, level)
 
 # --- presentational flavour axis ----------------------------------------------
 # Flavour file names look like ``config_<length>_<chaos>``. The length token is one
