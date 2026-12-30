@@ -30,6 +30,14 @@ configurations/boolean_semantics.toml; a `reference_date` grounds temporal condi
 (e.g. isOverdue) so the model never invents a "today". A rejected boolean gets one polarity-safe
 recovery pass that can rescue a false rejection while re-confirming a real mismatch.
 
+ENUMS take a dedicated path as well (`_judge_enum`). The rules never decide an enum,
+because a single word of a value name occurs in many emails for other reasons. The
+enum judge reads the full email and names the allowed value that the email states,
+again WITHOUT seeing the expected value, and Python compares that value with the
+expected one. It skips the evidence pass, which would show the expected value. The
+meaning of every enum field and of each of its values is loaded from
+configurations/enum_semantics.toml. A mismatch gets one recovery pass, as for booleans.
+
 Each pass requests schema-enforced JSON (Ollama `format`) so an unparseable reply
 becomes an explicit `error` (inconclusive) result rather than a silent rejection.
 Thinking is configurable per pass: off for the verbatim pass-1 extraction, on for
@@ -40,6 +48,7 @@ Prompt templates live in the validation/ folder as .jinja files:
   - Validate_Judgement.jinja   (pass 2, non-boolean)
   - Validate_Tiebreaker.jinja  (pass 3, non-boolean)
   - Validate_Boolean.jinja     (boolean judge + recovery)
+  - Validate_Enum.jinja        (enum judge + recovery)
 """
 
 import inspect
@@ -86,6 +95,33 @@ def _load_boolean_semantics(path=None) -> Dict[str, str]:
         return tomllib.load(f).get("boolean_semantics", {})
 
 
+_DEFAULT_ENUM_SEMANTICS_PATH = (
+    Path(__file__).resolve().parent.parent / "configurations" / "enum_semantics.toml"
+)
+
+
+def load_enum_semantics(path=None) -> Dict[str, Dict[str, Any]]:
+    """Load the enum-field semantics map from the TOML config.
+
+    Returns the dict under the [enum_semantics] table, keyed by leaf field name.
+    Every entry holds ``meaning`` (str) and ``values`` (value -> meaning). Raises
+    FileNotFoundError when the config is missing, so a run never judges enums
+    without the meaning of their values.
+    """
+    p = Path(path) if path else _DEFAULT_ENUM_SEMANTICS_PATH
+    if not p.exists():
+        raise FileNotFoundError(
+            f"Enum semantics config not found: {p}. Expected a TOML file with an "
+            f"[enum_semantics] table (see configurations/enum_semantics.toml)."
+        )
+    with open(p, "rb") as f:
+        return tomllib.load(f).get("enum_semantics", {})
+
+
+# The answer of the enum judge when the email says nothing about the field.
+ENUM_NOT_STATED = "not_stated"
+
+
 # ---------------------------------------------------------------------------
 # Result types
 # ---------------------------------------------------------------------------
@@ -110,6 +146,12 @@ class LLMValidationResult:
     # report distinguish "accepted false because nothing was mentioned" from
     # "accepted false because the email confirmed the opposite". None for non-booleans.
     condition_state: Optional[str] = None
+    # Enums only: the allowed value that the enum judge read from the email, first
+    # in its first pass and then the value that drove the final verdict (the
+    # recovery value when a recovery pass ran). "not_stated" when the email says
+    # nothing about the field. None for other types.
+    enum_first_choice: Optional[str] = None
+    enum_choice: Optional[str] = None
     # Tiebreaker (if used)
     tiebreaker_used: bool = False
     tiebreaker_valid: Optional[bool] = None
@@ -137,7 +179,7 @@ class LLMValidator:
             llm_fn(prompt: str) -> dict
         Must return a dict with at least:
             {"result": <dict or str>, "time": float, "token": int}
-        Compatible with OllamaApi.completion() return format.
+        Compatible with the LiteLlmApi.completion() return format.
 
     template_dir : str | Path
         Directory containing the Jinja prompt templates.
@@ -155,6 +197,7 @@ class LLMValidator:
     _TPL_JUDGEMENT   = "Validate_Judgement.jinja"
     _TPL_TIEBREAKER  = "Validate_Tiebreaker.jinja"
     _TPL_BOOLEAN     = "Validate_Boolean.jinja"
+    _TPL_ENUM        = "Validate_Enum.jinja"
 
     # JSON schemas passed to Ollama's `format` so each pass returns guaranteed
     # parseable structured output (kills the "unparseable response -> reject"
@@ -205,6 +248,7 @@ class LLMValidator:
         think_tiebreaker: bool = True,
         reference_date: Optional[str] = None,
         boolean_semantics_path: Optional[str] = None,
+        enum_semantics_path: Optional[str] = None,
     ):
         self.llm_fn = llm_fn
         self.use_tiebreaker = use_tiebreaker
@@ -217,6 +261,9 @@ class LLMValidator:
         # Per-field boolean meanings/signals, loaded from configurations/
         # boolean_semantics.toml (override the path for tests/alt configs).
         self._boolean_semantics_map = _load_boolean_semantics(boolean_semantics_path)
+        # Per-field enum meanings and value meanings, loaded from configurations/
+        # enum_semantics.toml.
+        self._enum_semantics_map = load_enum_semantics(enum_semantics_path)
 
         # Per-pass thinking. Pass 1 is a copy-paste extraction task where a
         # reasoning model tends to paraphrase rather than quote verbatim, so it
@@ -246,6 +293,7 @@ class LLMValidator:
         self._tpl_judgement  = self._env.get_template(self._TPL_JUDGEMENT)
         self._tpl_tiebreaker = self._env.get_template(self._TPL_TIEBREAKER)
         self._tpl_boolean    = self._env.get_template(self._TPL_BOOLEAN)
+        self._tpl_enum       = self._env.get_template(self._TPL_ENUM)
 
     # ------------------------------------------------------------------
     # LLM interaction
@@ -416,6 +464,43 @@ class LLMValidator:
             RECHECK=recheck,
         )
 
+    def _enum_values(self, key: str, enum_options: str) -> List[Tuple[str, str]]:
+        """(value, meaning) of every allowed value of an enum field, in config order.
+
+        The allowed values come from the validation config (``enum_options``); the
+        meanings come from enum_semantics.toml. A value without a meaning keeps an
+        empty one, but check_config_alignment aborts a run before that can happen.
+        """
+        allowed = [v.strip() for v in str(enum_options or "").split(",") if v.strip()]
+        meanings = (self._enum_semantics_map.get(self._leaf_field_name(key), {}) or {}).get("values", {}) or {}
+        return [(v, str(meanings.get(v, "")).strip()) for v in allowed]
+
+    def _render_enum(self, key: str, email_text: str, values: List[Tuple[str, str]],
+                     parent_context: str = "", recheck: bool = False) -> str:
+        """Render the neutral enum prompt. The expected value is never passed in."""
+        leaf = self._leaf_field_name(key)
+        return self._tpl_enum.render(
+            FIELD_KEY=leaf,
+            FIELD_MEANING=str((self._enum_semantics_map.get(leaf, {}) or {}).get("meaning", "")).strip(),
+            VALUES=values,
+            EMAIL_TEXT=email_text,
+            PARENT_CONTEXT=parent_context,
+            RECHECK=recheck,
+        )
+
+    @staticmethod
+    def _enum_schema(values: List[Tuple[str, str]]) -> Dict:
+        """Answer schema of the enum judge, restricted to the allowed values."""
+        return {
+            "type": "object",
+            "properties": {
+                "value": {"type": "string", "enum": [v for v, _ in values] + [ENUM_NOT_STATED]},
+                "confidence": {"type": "number"},
+                "reason": {"type": "string"},
+            },
+            "required": ["value", "confidence", "reason"],
+        }
+
     @staticmethod
     def _expected_bool_true(expected_value: Any) -> bool:
         """True if the expected boolean value represents truthiness."""
@@ -493,6 +578,15 @@ class LLMValidator:
                 accepted=False, error=True,
             )
 
+        # ---- Enums take a dedicated, blind path without the evidence pass ----
+        # The evidence pass shows the expected value, so the enum judge replaces it
+        # and reads the whole email itself.
+        if val_type == "enum":
+            return self._judge_enum(
+                key=key, expected_value=expected_value, email_text=email_text,
+                enum_options=enum_options, parent_context=ctx_str,
+            )
+
         # ---- PASS 1: Evidence extraction ----
         p1_prompt = self._render_evidence(
             key, val_type, ev_str, email_text,
@@ -540,19 +634,6 @@ class LLMValidator:
             )
 
         if not evidence_found or evidence_quote.upper() == "NONE" or not evidence_quote:
-            # Special case: some enum values are intentionally represented by the
-            # absence of a request or replacement state in the email.
-            if val_type == "enum" and str(expected_value).lower() in ("none", "no_action", "none_required"):
-                if self._log:
-                    self._log(f"        LLM P1 → no evidence for enum={expected_value} → ACCEPTED (correct absence)")
-                return LLMValidationResult(
-                    key=key, expected_value=expected_value, val_type=val_type,
-                    evidence_found=False, evidence_quote="",
-                    judgement_valid=True, judgement_confidence=100,
-                    judgement_reason=f"No explicit evidence found — correct for enum value '{expected_value}'",
-                    accepted=True, total_tokens=total_tokens, total_time=total_time,
-                )
-
             if self._log:
                 self._log(f"        LLM P1 → no evidence, skipping P2", level="warn")
             return LLMValidationResult(
@@ -808,6 +889,105 @@ class LLMValidator:
             accepted=valid3,
             condition_state=state3,  # the recovery state that drove the final verdict
             tiebreaker_used=True, tiebreaker_valid=valid3,
+            total_tokens=total_tokens, total_time=total_time,
+        )
+
+    def _judge_enum(
+        self,
+        key: str,
+        expected_value: Any,
+        email_text: str,
+        enum_options: str,
+        parent_context: str,
+    ) -> LLMValidationResult:
+        """Blind enum validation.
+
+        Flow:
+          1. Enum judge: the model names the allowed value that the full email
+             states, or "not_stated", without seeing the expected value. Python
+             accepts when that value equals the expected value.
+          2. Recovery: when the first value differs, a second, independent pass
+             re-derives the value. The element is accepted only when the recovery
+             value equals the expected value.
+
+        ``evidence_found`` is False only when the final answer is "not_stated", so
+        that clean.py nulls an enum only when the email omits it and never when it
+        states a different value.
+        """
+        values = self._enum_values(key, enum_options)
+        expected = str(expected_value).strip()
+        if not values:
+            if self._log:
+                self._log(f"        ENUM → no allowed values configured for {key}", level="error")
+            return LLMValidationResult(
+                key=key, expected_value=expected_value, val_type="enum",
+                evidence_found=False, evidence_quote="",
+                judgement_valid=False, judgement_confidence=0,
+                judgement_reason="No allowed enum values configured",
+                accepted=False, error=True,
+            )
+        schema = self._enum_schema(values)
+
+        def ask(recheck: bool):
+            prompt = self._render_enum(key, email_text, values, parent_context=parent_context, recheck=recheck)
+            think = self.think_tiebreaker if recheck else self.think_judgement
+            result, t, tok = self._call_llm(prompt, schema=schema, think=think)
+            if result is None:
+                return None, 0.0, "", t, tok
+            return (str(result.get("value", "")).strip(), float(result.get("confidence", 0) or 0),
+                    str(result.get("reason", "")), t, tok)
+
+        choice1, conf1, reason1, t1, k1 = ask(recheck=False)
+        total_time, total_tokens = t1, k1
+        if choice1 is None:
+            if self._log:
+                self._log(f"        ENUM judge → FAILED: no parseable response (time={t1:.1f}s)", level="error")
+            return LLMValidationResult(
+                key=key, expected_value=expected_value, val_type="enum",
+                evidence_found=False, evidence_quote="",
+                judgement_valid=False, judgement_confidence=0,
+                judgement_reason="Enum judge LLM call failed",
+                accepted=False, error=True, total_tokens=total_tokens, total_time=total_time,
+            )
+        valid1 = choice1 == expected
+        if self._log:
+            self._log(f"        ENUM judge → value={choice1} → {'VALID' if valid1 else 'INVALID'} "
+                      f"conf={conf1:.0f}% ({t1:.1f}s)")
+        if valid1 or not self.use_tiebreaker:
+            return LLMValidationResult(
+                key=key, expected_value=expected_value, val_type="enum",
+                evidence_found=choice1 != ENUM_NOT_STATED, evidence_quote="",
+                judgement_valid=valid1, judgement_confidence=conf1, judgement_reason=reason1,
+                accepted=valid1, enum_first_choice=choice1, enum_choice=choice1,
+                total_tokens=total_tokens, total_time=total_time,
+            )
+
+        if self._log:
+            self._log(f"        ENUM → recovery (judge value={choice1} differs from expected={expected})...")
+        choice2, conf2, reason2, t2, k2 = ask(recheck=True)
+        total_time += t2
+        total_tokens += k2
+        if choice2 is None:
+            if self._log:
+                self._log(f"        ENUM recovery → FAILED ({t2:.1f}s)", level="error")
+            return LLMValidationResult(
+                key=key, expected_value=expected_value, val_type="enum",
+                evidence_found=choice1 != ENUM_NOT_STATED, evidence_quote="",
+                judgement_valid=False, judgement_confidence=conf1, judgement_reason=reason1,
+                accepted=False, enum_first_choice=choice1, enum_choice=choice1,
+                tiebreaker_used=True, tiebreaker_valid=None, error=True,
+                total_tokens=total_tokens, total_time=total_time,
+            )
+        valid2 = choice2 == expected
+        if self._log:
+            self._log(f"        ENUM recovery → value={choice2} → {'VALID (rescued)' if valid2 else 'INVALID (upheld)'} ({t2:.1f}s)")
+        return LLMValidationResult(
+            key=key, expected_value=expected_value, val_type="enum",
+            evidence_found=choice2 != ENUM_NOT_STATED, evidence_quote="",
+            judgement_valid=False, judgement_confidence=conf1,
+            judgement_reason=(reason2 or reason1),
+            accepted=valid2, enum_first_choice=choice1, enum_choice=choice2,
+            tiebreaker_used=True, tiebreaker_valid=valid2,
             total_tokens=total_tokens, total_time=total_time,
         )
 

@@ -76,6 +76,10 @@ class ValidationHandler:
         "boolean", "currency", "iban", "text",
     ]
 
+    # Types that the rules never decide. Their leaves always go to the LLM stage,
+    # which has a blind judge for each (see utils/llm_validator.py).
+    MODEL_DECIDED_TYPES = {"boolean", "enum"}
+
     # Regions that "own" characters and block simpler types from matching inside
     STRUCTURED_TYPES = {"date", "time", "price", "mail", "name"}
 
@@ -716,7 +720,8 @@ class ValidationHandler:
         Validate all GT leaf values against the email message.
 
         Phase 1: structured types (date, time, price, mail, name) — claims spans.
-        Phase 2: simple types (number, enum, text, boolean) — respects spans.
+        Phase 2: simple types (number, text) — respects spans. Booleans and enums
+                 are not matched; they are flagged for the LLM judges.
         Phase 3: counts (deferred to last) — resolved against their sibling item.
                  A count only matches a digit that sits next to the item it belongs
                  to (e.g. "2 oscilloscopes"), not just any digit in the email. When
@@ -751,8 +756,11 @@ class ValidationHandler:
             # Booleans can't be regex-matched (no literal "true"/"false" in emails).
             # They are expressed through presence/absence of semantic content
             # (e.g. "a late fee applies" for lateFeeApplies=true).
-            # Skip regex, flag directly for LLM validation.
-            if val_type == "boolean":
+            # Enums are not decided by the rules either: a single word of a value
+            # name ("on" of rsvp_on_invite, "payment" of payment_portal) occurs in
+            # many emails for other reasons, so a regex hit is no evidence of the
+            # value. Both skip the regex and go directly to the LLM judges.
+            if val_type in self.MODEL_DECIDED_TYPES:
                 self.missing_elements.append(
                     MissingElement(
                         case_id=self.current_case_id,

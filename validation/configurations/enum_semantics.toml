@@ -1,0 +1,88 @@
+# Enum field semantics for the enum judge of the LLM validator.
+#
+# Every enum field of configurations/config.json is decided by the model, in the
+# same way as a Boolean. The judge reads the whole email and names the allowed
+# value that the email states, without seeing the expected value. Python then
+# compares its answer with the expected value.
+#
+# One table per enum leaf field. `meaning` says what the field describes, and
+# `values` gives the meaning of every allowed value, written from the scenario
+# schemas and the generation rules of gt-generator/configurations/use-case.
+# Keys must match the leaf field names and the allowed values of config.json.
+# validation_helper.check_config_alignment aborts a run when a field or a value
+# has no entry here. Edit the wording here, no code change needed.
+
+# ---------------------------------------------------------------- invoice
+
+[enum_semantics.paymentMethod]
+meaning = '''The payment channels that the email offers for paying the invoices. Judge by the payment details the email gives, not by single words such as "payment".'''
+values.bank_transfer = '''Only a bank transfer is offered: the email gives bank details (an IBAN, a BIC, an account holder or a bank name) and no online payment portal or payment link.'''
+values.payment_portal = '''Only an online payment portal is offered: the email gives a payment link or portal URL and no bank details for a transfer.'''
+values.both = '''Both channels are offered: the email gives bank details for a transfer AND a payment portal or payment link.'''
+
+[enum_semantics.vatTreatment]
+meaning = '''How value added tax (VAT) applies to this invoice.'''
+values.standard = '''VAT is charged at a normal positive rate, such as 19, 20 or 21 percent, and a VAT amount above zero is added to the net amount.'''
+values.zero_rated = '''VAT applies but at a rate of zero percent: the invoice is zero-rated or shows 0 percent VAT, for example for an exempt or intra-community supply, without saying that VAT does not apply at all.'''
+values.not_applicable = '''VAT does not apply to this invoice: the email states that VAT is not applicable, not charged, or outside the scope of VAT.'''
+
+[enum_semantics.paymentStatus]
+meaning = '''How much of this invoice has been paid so far.'''
+values.unpaid = '''Nothing has been paid yet: the full gross amount is still outstanding.'''
+values.partially_paid = '''Part of the invoice has been paid: some amount was received and a remaining balance below the gross amount is still outstanding.'''
+values.paid = '''The invoice has been paid in full: it is settled, cleared or has no outstanding balance.'''
+
+# ---------------------------------------------------------------- meeting reschedule
+
+[enum_semantics.newDateStatus]
+meaning = '''Whether the email gives a new date and time for the meeting, and how final it is.'''
+values.none = '''The email gives no new time for the meeting, typically because the meeting is cancelled without a replacement.'''
+values.proposed = '''The email suggests one or more possible new times that still have to be agreed on, for example by asking which option works.'''
+values.confirmed = '''The email states one new date and time as fixed, for example "the meeting is moved to" or "the new time is".'''
+
+[enum_semantics.recipientAction]
+meaning = '''What the email asks the recipient to do about the change of the meeting.'''
+values.none = '''The email asks the recipient for no action, for example a cancellation or a confirmed new time that needs no reply.'''
+values.confirm_by_reply = '''The recipient is asked to reply to the email, for example to pick or confirm one of the proposed times.'''
+values.rsvp_on_invite = '''The recipient is asked to respond to the updated calendar invitation, for example to accept or RSVP on the invite, rather than to reply to the email.'''
+
+# ---------------------------------------------------------------- permissions change
+
+[enum_semantics.emailType]
+meaning = '''Whether the email asks for an access change or answers such a request.'''
+values.request = '''The email asks for an access change: the sender requests access or a change of access rights for themselves or for another person.'''
+values.decision = '''The email answers an access request: an access-management contact informs the requester that the change has been granted or denied. A reference to the earlier request does not make it a request.'''
+
+[enum_semantics.durationType]
+meaning = '''How long the requested or decided access change is meant to last.'''
+values.temporary = '''The access is limited in time: it has an end date or is granted only for a period, for example "until 30.09." or "for two weeks".'''
+values.permanent = '''The access has no end date: it is a lasting or ongoing change without a time limit.'''
+
+[enum_semantics.decisionStatus]
+meaning = '''The outcome of the access decision that the email reports.'''
+values.granted = '''The requested access change was approved, granted or has been set up.'''
+values.denied = '''The requested access change was rejected, denied or declined.'''
+
+[enum_semantics.reasonCode]
+meaning = '''The main reason that the email gives for the access change. Pick the value that best matches the stated reason. Words that only describe the request, such as "change" or "need", are not a reason on their own.'''
+values.project_need = '''The access is needed for work on a specific project, initiative or deliverable.'''
+values.role_change = '''The person has moved into a new role, position or team, and the access must follow the new responsibilities.'''
+values.onboarding = '''The person is new and joins the company or a team, so the access is part of setting them up.'''
+values.offboarding = '''The person leaves the company or a team, so access is removed or reduced.'''
+values.coverage_support = '''The person covers or supports someone else, for example during an absence, a vacation or a workload peak.'''
+values.audit_requirement = '''The access is needed for an audit, a compliance review or another control requirement.'''
+values.incident_response = '''The access is needed to handle an incident, an outage, a security issue or another urgent problem.'''
+values.temporary_assignment = '''The person takes on a temporary assignment or secondment, a time-limited duty outside their usual role.'''
+
+# ---------------------------------------------------------------- visitor access
+
+[enum_semantics.type]
+meaning = '''The kind of identity document the visitor will show.'''
+values.passport = '''A passport.'''
+values.id_card = '''A national identity card or another ID card, not a passport and not a driving licence.'''
+values.drivers_license = '''A driving licence (driver's license).'''
+
+[enum_semantics.mode]
+meaning = '''Whether the visitor may be in this area only with an escort or also alone.'''
+values.escorted = '''The visitor may be in this area only when accompanied by an escort or host.'''
+values.unescorted = '''The visitor may be in this area without an escort, on their own.'''

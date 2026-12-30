@@ -110,8 +110,50 @@ def _suggest_type(leaf: str, fmt: Optional[str], is_enum: bool) -> Optional[str]
     return None
 
 
+def check_enum_semantics(
+    config: Dict[str, Any], enum_semantics: Dict[str, Dict[str, Any]]
+) -> List[str]:
+    """
+    Compare the enum fields of the validation config with enum_semantics.toml.
+
+    The enum judge describes every allowed value to the model, so every enum field
+    needs a meaning, and every allowed value a meaning of its own. The semantics are
+    keyed by leaf field name, so a field name that is an enum in two scenarios must
+    allow the same values in both. Returns the hard issues, empty when aligned.
+    """
+    hard: List[str] = []
+    seen: Dict[str, Tuple[str, Set[str]]] = {}
+    for scenario, scenario_cfg in config.items():
+        if not isinstance(scenario_cfg, dict):
+            continue
+        _, cfg_enums = _config_leaf_keys(scenario_cfg)
+        for field, values in sorted(cfg_enums.items()):
+            allowed = {str(v) for v in values}
+            if field in seen and seen[field][1] != allowed:
+                hard.append(
+                    f"[{scenario}] enum '{field}' allows {sorted(allowed)} but is also an enum in "
+                    f"[{seen[field][0]}] with {sorted(seen[field][1])}; enum_semantics.toml is keyed by "
+                    f"field name, so rename one of them"
+                )
+            seen.setdefault(field, (scenario, allowed))
+            entry = enum_semantics.get(field)
+            if not isinstance(entry, dict):
+                hard.append(f"[{scenario}] enum '{field}' has no entry in enum_semantics.toml")
+                continue
+            if not str(entry.get("meaning", "")).strip():
+                hard.append(f"[{scenario}] enum '{field}' has no meaning in enum_semantics.toml")
+            meanings = entry.get("values", {}) or {}
+            for value in sorted(allowed):
+                if not str(meanings.get(value, "")).strip():
+                    hard.append(f"[{scenario}] enum '{field}' value '{value}' has no meaning in enum_semantics.toml")
+            for value in sorted(set(meanings) - allowed):
+                hard.append(f"[{scenario}] enum_semantics.toml describes '{field}' value '{value}', which the config does not allow")
+    return hard
+
+
 def check_config_alignment(
-    config: Dict[str, Any], schemas_dir: Path = DEFAULT_SCHEMAS_DIR
+    config: Dict[str, Any], schemas_dir: Path = DEFAULT_SCHEMAS_DIR,
+    enum_semantics: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> Tuple[List[str], List[str]]:
     """
     Compare the validation config against the gt-generator schemas.
@@ -119,7 +161,9 @@ def check_config_alignment(
     Returns (hard_issues, info_notes):
       hard_issues -- non-empty means config<->schema drift; the run should abort.
                      Covers: missing schema, config keys absent from the schema,
-                     enum value-set mismatches, and schema enums typed as non-enum.
+                     enum value-set mismatches, schema enums typed as non-enum,
+                     and enum fields or values without a meaning in
+                     enum_semantics.toml (see check_enum_semantics).
       info_notes  -- advisory only: schema leaves that fall back to 'text', each
                      with a heuristic type suggestion. Never a reason to abort.
     """
@@ -183,5 +227,11 @@ def check_config_alignment(
             if suggestion:
                 note += f"  (suggest: {suggestion})"
             info.append(note)
+
+    # (hard) every enum field and value needs a meaning for the enum judge
+    if enum_semantics is None:
+        from utils.llm_validator import load_enum_semantics
+        enum_semantics = load_enum_semantics()
+    hard.extend(check_enum_semantics(config, enum_semantics))
 
     return hard, info

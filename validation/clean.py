@@ -1,3 +1,4 @@
+import argparse
 import json
 import os
 import re
@@ -38,10 +39,10 @@ from utils.text_repair import repair_text, has_control_chars
 # action is traceable.
 # ============================================================================
 
-# The run name is set once for all pipeline stages, as RUN_NAME in the .env file of
-# the project root (see .env.example).
+# The default generator run is set once for all pipeline stages, as RUN_NAME in the
+# .env file of the project root (see .env.example). --run overrides it.
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
-OUTPUT_RUN = os.getenv("RUN_NAME")
+DEFAULT_RUN = os.getenv("RUN_NAME")
 MODE = "null"  # "remove" or "null"
 
 SCHEMAS_DIR = Path("../gt-generator/schemas")
@@ -151,22 +152,35 @@ def safe_null_specs(case_id: int, rejected_elements: list, gt: dict, item_schema
     return specs
 
 
+def parse_args():
+    p = argparse.ArgumentParser(description="Clean a generated dataset from the failed cases of a validation run.")
+    p.add_argument("--run", default=DEFAULT_RUN,
+                   help="generator run under json-to-mail-generator/output (default: %(default)s)")
+    p.add_argument("--tag", default=None,
+                   help="validation run tag: reads reports/<tag>_failed_cases.json and writes "
+                        "cleaned/<tag> (default: the run name)")
+    return p.parse_args()
+
+
 if __name__ == "__main__":
 
-    if not OUTPUT_RUN:
-        cli.error("RUN_NAME is not set. Set it in the .env file of the project root (see .env.example).")
+    args = parse_args()
+    run = args.run
+    if not run:
+        cli.error("RUN_NAME is not set. Set it in the .env file of the project root (see .env.example) or pass --run.")
         exit(1)
+    tag = args.tag or run
 
     if MODE not in ("remove", "null"):
         cli.error(f"Unknown MODE: {MODE} (expected 'remove' or 'null')")
         exit(1)
 
     # Source dataset produced by json-to-mail-generator (read-only)
-    outputs_root = Path("../json-to-mail-generator/output") / OUTPUT_RUN
-    # Failed cases JSON written by main.py
-    failed_path = Path("reports") / f"{OUTPUT_RUN}_failed_cases.json"
+    outputs_root = Path("../json-to-mail-generator/output") / run
+    # Failed cases JSON written by main.py under the same tag
+    failed_path = Path("reports") / f"{tag}_failed_cases.json"
     # Destination for the cleaned dataset (same structure as the source)
-    cleaned_root = Path("cleaned") / OUTPUT_RUN
+    cleaned_root = Path("cleaned") / tag
 
     if not outputs_root.exists():
         cli.error(f"Output directory not found: {outputs_root}")
@@ -176,7 +190,7 @@ if __name__ == "__main__":
         cli.error(f"Failed cases file not found: {failed_path} — run main.py first")
         exit(1)
 
-    cli.headline(f"Cleaning dataset: {OUTPUT_RUN}  (mode: {MODE})")
+    cli.headline(f"Cleaning dataset: {run} with validation {tag}  (mode: {MODE})")
     print(f"Source: {outputs_root}")
     print(f"Failed cases: {failed_path}")
     print(f"Destination: {cleaned_root}")
@@ -294,7 +308,8 @@ if __name__ == "__main__":
 
     # ---- Manifest of every change (traceability) ----
     manifest = {
-        "run_id": OUTPUT_RUN,
+        "run_id": tag,
+        "source_run": run,
         "mode": MODE,
         "source": str(outputs_root),
         "failed_cases_report": str(failed_path),
